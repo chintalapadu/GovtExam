@@ -63,6 +63,12 @@ const repairEnglish = (s) =>
 function replaceFiller(rows) {
   // Removed questions that were checked afterwards and found good enough to keep.
   const restore = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content', 'group-2', 'restore.json'), 'utf8')))
+  // New wording and explanations for restored questions: id -> [question, Telugu, explanation, Telugu].
+  const rewrite = JSON.parse(fs.readFileSync(path.join(root, 'content', 'group-2', 'rewrite.json'), 'utf8'))
+  for (const r of rows) {
+    const text = rewrite[r.id]
+    if (text) r.question = { ...r.question, q: text[0], qt: text[1], e: text[2], et: text[3] }
+  }
   const isFiller = (q) =>
     /^(According to the (text|passage|textbook)|Which statement|What does the (text|textbook|passage))/.test(q.q) ||
     /^The (text|passage) /.test(q.e)
