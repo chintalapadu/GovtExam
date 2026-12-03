@@ -85,3 +85,51 @@ It is too quick | చాలా వేగంగా ఉంది
 It is free of paperwork | కాగితాల పని లేదు
 It is closed to individuals | వ్యక్తులకు అవకాశం లేదు
 Consumers often need lawyers. | తరచూ న్యాయవాదులు అవసరమవుతారు.
+
+Consumer redressal | వినియోగదారు పరిహారం
+Claims of up to what amount are heard by the District Consumer Disputes Redressal Commission, as per the textbook? | పాఠ్యపుస్తకం ప్రకారం జిల్లా కమిషన్ ఎంత మొత్తం వరకు ఉన్న దావాలను విచారిస్తుంది?
+Rs 1 crore | రూ. 1 కోటి
+Rs 10 crore | రూ. 10 కోట్లు
+Rs 20 lakh | రూ. 20 లక్షలు
+Rs 5 lakh | రూ. 5 లక్షలు
+The textbook gives the district limit as claims up to Rs 1 crore. | జిల్లా స్థాయి పరిమితి రూ. 1 కోటి వరకు అని పాఠ్యపుస్తకం చెబుతుంది.
+
+Consumer redressal | వినియోగదారు పరిహారం
+Claims between Rs 1 crore and Rs 10 crore go to which body, as per the textbook? | పాఠ్యపుస్తకం ప్రకారం రూ. 1 కోటి నుండి రూ. 10 కోట్ల మధ్య దావాలు ఎక్కడికి వెళ్తాయి?
+State Commission | రాష్ట్ర కమిషన్
+District Commission | జిల్లా కమిషన్
+National Commission | జాతీయ కమిషన్
+Consumer protection council | వినియోగదారుల రక్షణ మండలి
+The State Commission is the middle tier of the three-level system. | మూడంచెల వ్యవస్థలో రాష్ట్ర కమిషన్ మధ్య స్థాయి.
+
+Consumer redressal | వినియోగదారు పరిహారం
+A consumer whose case is dismissed by the District Commission may next appeal to which body? | జిల్లా కమిషన్ కేసును కొట్టివేస్తే వినియోగదారు తర్వాత ఎక్కడ అప్పీలు చేయవచ్చు?
+State Commission | రాష్ట్ర కమిషన్
+Gram panchayat | గ్రామ పంచాయతీ
+Consumers International | కన్స్యూమర్స్ ఇంటర్నేషనల్
+Residents' Welfare Association | నివాసుల సంక్షేమ సంఘం
+Appeals move from the district to the State and then the National Commission. | అప్పీళ్లు జిల్లా నుండి రాష్ట్ర, తర్వాత జాతీయ కమిషన్‌కు వెళ్తాయి.
+
+Consumer redressal | వినియోగదారు పరిహారం
+In the clock case study, what did the commission finally order the dealer to do? | గడియారం ఉదాహరణలో కమిషన్ చివరకు డీలర్‌ను ఏమి చేయమని ఆదేశించింది?
+Replace the clock with a new one at no extra cost | అదనపు ఖర్చు లేకుండా కొత్త గడియారం ఇవ్వాలని
+Repair it for a fee | రుసుము తీసుకొని మరమ్మతు చేయాలని
+Close the shop | దుకాణం మూసివేయాలని
+Return half the price | సగం ధర తిరిగివ్వాలని
+The buyer won a free replacement after showing the bill and warranty. | బిల్లు, వారంటీ చూపిన తర్వాత కొనుగోలుదారుకు ఉచిత మార్పిడి లభించింది.
+
+Consumer redressal | వినియోగదారు పరిహారం
+Which of these must be certified by standardisation bodies before it can be sold? | వీటిలో దేనిని అమ్మే ముందు ప్రమాణీకరణ సంస్థల ధ్రువీకరణ తప్పనిసరి?
+Packaged drinking water | ప్యాక్ చేసిన తాగునీరు
+Greeting cards | శుభాకాంక్షల కార్డులు
+Wooden toys made at home | ఇంట్లో చేసిన కొయ్య బొమ్మలు
+Fresh vegetables | తాజా కూరగాయలు
+Certification is mandatory for products affecting health and safety, such as packaged water and cement. | ప్యాక్ చేసిన నీరు, సిమెంట్ వంటి ఆరోగ్యం, భద్రతకు సంబంధించిన వాటికి ధ్రువీకరణ తప్పనిసరి.
+
+Consumer redressal | వినియోగదారు పరిహారం
+Which law's enactment led to separate Departments of Consumer Affairs in central and state governments? | ఏ చట్టం రావడంతో కేంద్ర, రాష్ట్ర ప్రభుత్వాలలో ప్రత్యేక వినియోగదారుల వ్యవహారాల శాఖలు ఏర్పడ్డాయి?
+COPRA | కోప్రా
+RTI Act | సమాచార హక్కు చట్టం
+Minimum Wages Act | కనీస వేతన చట్టం
+Right to Education Act | విద్యా హక్కు చట్టం
+The Consumer Protection Act led to these departments. | వినియోగదారుల రక్షణ చట్టం ఈ శాఖలకు దారితీసింది.

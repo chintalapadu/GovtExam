@@ -93,3 +93,35 @@ They are not given cards | వారికి కార్డులు ఇవ్
 Shops sell only to officials | అధికారులకే అమ్ముతారు
 Grain is free in the market | మార్కెట్‌లో ధాన్యం ఉచితం
 They get very little discount. | వారికి రాయితీ చాలా తక్కువ.
+
+Criticism of PDS | పీడీఎస్‌పై విమర్శలు
+In which years was AAY expanded twice, adding 50 lakh BPL families each time? | 50 లక్షల చొప్పున బిపిఎల్ కుటుంబాలను చేర్చిన ఎఎవై రెండు విస్తరణలు ఏ సంవత్సరాలలో జరిగాయి?
+2003 and 2004 | 2003, 2004
+2000 and 2002 | 2000, 2002
+1992 and 1997 | 1992, 1997
+2009 and 2013 | 2009, 2013
+The expansions were in June 2003 and August 2004. | విస్తరణలు 2003 జూన్, 2004 ఆగస్టులో జరిగాయి.
+
+Criticism of PDS | పీడీఎస్‌పై విమర్శలు
+Which of these is a result of storing massive foodgrain stocks? | భారీగా ఆహారధాన్యాలు నిల్వ చేయడం వల్ల కలిగే ఫలితం వీటిలో ఏది?
+High carrying costs, wastage and loss of quality | అధిక నిల్వ ఖర్చు, వృథా, నాణ్యత క్షీణత
+Lower transport costs | రవాణా ఖర్చు తగ్గడం
+Better grain quality | ధాన్యం నాణ్యత పెరగడం
+An end to all hunger | ఆకలి పూర్తిగా అంతమవడం
+This is why very high buffer stocks are considered undesirable. | అందుకే మితిమీరిన బఫర్ నిల్వలు అవాంఛనీయమని భావిస్తారు.
+
+Criticism of PDS | పీడీఎస్‌పై విమర్శలు
+In which parts of India is the role of cooperatives in food security especially important? | భారతదేశంలో ఏ ప్రాంతాలలో ఆహార భద్రతలో సహకార సంఘాల పాత్ర ప్రత్యేకంగా ముఖ్యం?
+Southern and western | దక్షిణ, పశ్చిమ
+Northern and eastern | ఉత్తర, తూర్పు
+Only the north-eastern hills | ఈశాన్య కొండ ప్రాంతాలు మాత్రమే
+Only the Himalayan region | హిమాలయ ప్రాంతం మాత్రమే
+Cooperative societies there run shops selling low-priced goods. | అక్కడ సహకార సంఘాలు తక్కువ ధరలకు అమ్మే దుకాణాలు నడుపుతాయి.
+
+Criticism of PDS | పీడీఎస్‌పై విమర్శలు
+Food security of a nation requires enough food to be available, affordable to all, and what else? | దేశ ఆహార భద్రతకు తగినంత ఆహారం అందుబాటులో ఉండటం, అందరూ కొనగలగడంతో పాటు ఇంకేమి అవసరం?
+No barrier on access to food | ఆహార లభ్యతకు ఏ అడ్డంకీ లేకపోవడం
+Export of all surplus food | మిగులు ఆహారమంతా ఎగుమతి చేయడం
+A ban on private shops | ప్రైవేటు దుకాణాల నిషేధం
+Imports of all foodgrains | ఆహారధాన్యాలన్నీ దిగుమతి చేయడం
+Availability, affordability and access must all be present. | లభ్యత, కొనుగోలు శక్తి, ప్రాప్యత మూడూ ఉండాలి.

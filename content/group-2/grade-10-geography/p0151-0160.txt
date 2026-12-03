@@ -69,3 +69,51 @@ What is the length of India's inland navigation waterways, as given? | భార
 45,000 km | 45,000 కి.మీ.
 1,450 km | 1,450 కి.మీ.
 Only 5,685 km are navigable by mechanised vessels. | యాంత్రిక నౌకలకు 5,685 కి.మీ. మాత్రమే అనుకూలం.
+
+Waterways | జలమార్గాలు
+Into how many zones had the Indian Railways been reorganised, as per the textbook? | పాఠ్యపుస్తకం ప్రకారం భారతీయ రైల్వేను ఎన్ని మండలాలుగా పునర్వ్యవస్థీకరించారు?
+16 | 16
+9 | 9
+12 | 12
+22 | 22
+The book gives 16 railway zones. | పుస్తకం 16 రైల్వే మండలాలు అని చెబుతుంది.
+
+Waterways | జలమార్గాలు
+What distance did India's first train cover in 1853? | 1853లో భారతదేశ తొలి రైలు ఎంత దూరం ప్రయాణించింది?
+34 km | 34 కి.మీ.
+54 km | 54 కి.మీ.
+100 km | 100 కి.మీ.
+12 km | 12 కి.మీ.
+It ran from Mumbai to Thane. | అది ముంబై నుండి థానే వరకు నడిచింది.
+
+Waterways | జలమార్గాలు
+Which recent railway line along the west coast has faced track sinking and landslides? | పశ్చిమ తీరం వెంబడి ఏ కొత్త రైలు మార్గం పట్టాలు కుంగడం, కొండచరియలు విరిగిపడటం ఎదుర్కొంది?
+Konkan railway | కొంకణ్ రైల్వే
+Darjeeling railway | డార్జిలింగ్ రైల్వే
+Nilgiri railway | నీలగిరి రైల్వే
+Kalka–Shimla railway | కాల్కా–సిమ్లా రైల్వే
+The Konkan railway eased movement in an important economic region despite these problems. | ఈ సమస్యలున్నా కొంకణ్ రైల్వే కీలక ఆర్థిక ప్రాంతంలో రవాణాను సులభం చేసింది.
+
+Waterways | జలమార్గాలు
+Why are the Himalayan mountain regions unfavourable for railway construction? | హిమాలయ పర్వత ప్రాంతాలు రైలు మార్గాల నిర్మాణానికి ఎందుకు అనుకూలం కావు?
+High relief, sparse population and lack of economic opportunities | ఎత్తైన భూస్వరూపం, తక్కువ జనాభా, ఆర్థిక అవకాశాల కొరత
+Level land and dense population | సమతల భూమి, అధిక జనాభా
+Too many seaports | అధిక ఓడరేవులు
+Sandy plains and low rainfall | ఇసుక మైదానాలు, తక్కువ వర్షపాతం
+Physiography and economics both limit railways there. | భూస్వరూపం, ఆర్థిక పరిస్థితులు రెండూ అక్కడ రైల్వేలను పరిమితం చేస్తాయి.
+
+Waterways | జలమార్గాలు
+Which transport was used in the past to carry water to cities and industries and now carries crude oil and gas? | గతంలో నగరాలకు, పరిశ్రమలకు నీరు చేరవేసి, ఇప్పుడు ముడి చమురు, గ్యాస్ రవాణా చేసేది ఏది?
+Pipelines | పైప్‌లైన్లు
+Ropeways | రోప్‌వేలు
+Inland waterways | అంతర్గత జలమార్గాలు
+Narrow-gauge railways | నారో గేజ్ రైల్వేలు
+Pipelines have a high initial cost but low running cost. | పైప్‌లైన్లకు తొలి ఖర్చు ఎక్కువ, నిర్వహణ ఖర్చు తక్కువ.
+
+Waterways | జలమార్గాలు
+Of India's inland navigation waterways, how many kilometres are navigable by mechanised vessels? | భారతదేశ అంతర్గత జలమార్గాలలో యంత్ర నౌకలు నడవగలిగేవి ఎన్ని కిలోమీటర్లు?
+5,685 km | 5,685 కి.మీ.
+14,500 km | 14,500 కి.మీ.
+7,516 km | 7,516 కి.మీ.
+1,700 km | 1,700 కి.మీ.
+Only 5,685 km of the 14,500 km can be used by mechanised vessels. | 14,500 కి.మీ.లో 5,685 కి.మీ. మాత్రమే యంత్ర నౌకలకు అనువు.

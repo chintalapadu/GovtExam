@@ -93,3 +93,35 @@ The price of a house | ఇంటి ధర
 Her bank balance | బ్యాంకు నిల్వ
 A court's judgment on land | భూమిపై కోర్టు తీర్పు
 She later received her call letter. | తర్వాత ఆమెకు నియామక లేఖ వచ్చింది.
+
+Right to information | సమాచార హక్కు
+Where did Reji's father first file the complaint claiming compensation? | రెజి తండ్రి నష్టపరిహారం కోరుతూ మొదట ఎక్కడ ఫిర్యాదు చేశాడు?
+State Consumer Disputes Redressal Commission | రాష్ట్ర వినియోగదారుల వివాదాల పరిష్కార కమిషన్
+National Consumer Disputes Redressal Commission | జాతీయ వినియోగదారుల వివాదాల పరిష్కార కమిషన్
+District Consumer Disputes Redressal Commission | జిల్లా వినియోగదారుల వివాదాల పరిష్కార కమిషన్
+Supreme Court | సుప్రీంకోర్టు
+The State Commission dismissed it for lack of evidence, and he then appealed to the National Commission. | ఆధారాలు చాలవని రాష్ట్ర కమిషన్ కొట్టివేయగా, ఆయన జాతీయ కమిషన్‌కు అప్పీలు చేశాడు.
+
+Right to information | సమాచార హక్కు
+Which right protects consumers against goods and services hazardous to life and property? | ప్రాణానికి, ఆస్తికి ప్రమాదకరమైన వస్తువులు, సేవల నుండి వినియోగదారులను ఏ హక్కు కాపాడుతుంది?
+Right to safety | భద్రత హక్కు
+Right to choice | ఎంపిక హక్కు
+Right to representation | ప్రాతినిధ్య హక్కు
+Right to consumer education | వినియోగదారు విద్య హక్కు
+Producers must follow safety rules because consumers have a right to be protected from hazards. | ప్రమాదాల నుండి రక్షణ వినియోగదారుల హక్కు కాబట్టి ఉత్పత్తిదారులు భద్రతా నియమాలు పాటించాలి.
+
+Right to information | సమాచార హక్కు
+Why must manufacturers print details such as price, batch number and expiry date on a pack? | ధర, బ్యాచ్ సంఖ్య, గడువు తేదీ వంటి వివరాలను తయారీదారులు ప్యాకెట్‌పై ఎందుకు ముద్రించాలి?
+Consumers have the right to be informed | సమాచారం పొందే హక్కు వినియోగదారులకు ఉంది
+To increase the sale price | అమ్మకం ధర పెంచడానికి
+To make the pack attractive | ప్యాకెట్ ఆకర్షణీయంగా కనిపించడానికి
+To avoid paying taxes | పన్నులు తప్పించుకోవడానికి
+The right to be informed covers particulars of goods and services bought. | కొనే వస్తువులు, సేవల వివరాలు తెలుసుకోవడం సమాచార హక్కులో భాగం.
+
+Right to information | సమాచార హక్కు
+In Abirami's case, how much did she pay as a lump sum for the two-year course? | అభిరామి కేసులో రెండేళ్ల కోర్సుకు ఆమె ఒకేసారి ఎంత చెల్లించింది?
+Rs 61,020 | రూ. 61,020
+Rs 28,000 | రూ. 28,000
+Rs 25,000 | రూ. 25,000
+Rs 7,000 | రూ. 7,000
+She paid the whole fee in advance and later sought a refund for one year. | ఆమె మొత్తం రుసుము ముందే చెల్లించి, తర్వాత ఒక ఏడాది రుసుము వాపసు కోరింది.

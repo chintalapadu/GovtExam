@@ -61,3 +61,51 @@ Air India | ఎయిర్ ఇండియా
 HAL | హెచ్‌ఏఎల్
 Indigo | ఇండిగో
 It also serves difficult terrain. | కష్టతరమైన ప్రాంతాలకూ సేవలందిస్తుంది.
+
+Airways | వాయుమార్గాలు
+How many major ports does India have, as per the textbook? | పాఠ్యపుస్తకం ప్రకారం భారతదేశంలో ఎన్ని ప్రధాన ఓడరేవులు ఉన్నాయి?
+12 | 12
+7 | 7
+20 | 20
+200 | 200
+There are 12 major ports and about 200 notified non-major ports. | 12 ప్రధాన, సుమారు 200 ఇతర నోటిఫైడ్ ఓడరేవులు ఉన్నాయి.
+
+Airways | వాయుమార్గాలు
+Which is the biggest port of India, with a spacious natural and well-sheltered harbour? | విశాలమైన సహజ, సురక్షిత హార్బర్ గల భారతదేశపు అతి పెద్ద ఓడరేవు ఏది?
+Mumbai | ముంబై
+Kochchi | కొచ్చి
+Tuticorin | ట్యుటికోరిన్
+Kandla | కాండ్లా
+Jawaharlal Nehru port was planned to relieve its congestion. | దీని రద్దీ తగ్గించడానికి జవహర్‌లాల్ నెహ్రూ ఓడరేవును ప్రణాళిక చేశారు.
+
+Airways | వాయుమార్గాలు
+Which port is located at the entrance of a lagoon with a natural harbour on the extreme south-west? | నైరుతి చివర లాగూన్ ముఖద్వారంలో సహజ హార్బర్‌తో ఉన్న ఓడరేవు ఏది?
+Kochchi | కొచ్చి
+Paradip | పారాదీప్
+Chennai | చెన్నై
+New Mangalore | న్యూ మంగళూరు
+Kochchi is the extreme south-western port. | కొచ్చి నైరుతి చివరి ఓడరేవు.
+
+Airways | వాయుమార్గాలు
+Which are treated as first-class mail by the Indian postal network? | భారత తపాలా వ్యవస్థలో ఫస్ట్ క్లాస్ మెయిల్‌గా పరిగణించేవి ఏవి?
+Cards and envelopes | కార్డులు, కవర్లు
+Book packets | పుస్తక ప్యాకెట్లు
+Registered newspapers | రిజిస్టర్డ్ వార్తాపత్రికలు
+Periodicals | పత్రికలు
+Book packets, registered newspapers and periodicals are second-class mail. | పుస్తక ప్యాకెట్లు, వార్తాపత్రికలు, పత్రికలు సెకండ్ క్లాస్ మెయిల్.
+
+Airways | వాయుమార్గాలు
+Which body is the authority to certify both Indian and foreign films? | భారతీయ, విదేశీ చిత్రాలకు ధ్రువీకరణ ఇచ్చే అధికార సంస్థ ఏది?
+Central Board of Film Certification | కేంద్ర చలనచిత్ర ధ్రువీకరణ మండలి
+All India Radio | ఆకాశవాణి
+Doordarshan | దూరదర్శన్
+Press Council of India | ప్రెస్ కౌన్సిల్ ఆఫ్ ఇండియా
+India is the largest producer of feature films. | భారతదేశం అత్యధిక చలనచిత్రాలు నిర్మించే దేశం.
+
+Airways | వాయుమార్గాలు
+What is the balance of trade of a country? | ఒక దేశపు వాణిజ్య శేషం అంటే ఏమిటి?
+The difference between its exports and imports | ఎగుమతులు, దిగుమతుల మధ్య తేడా
+The total of its taxes | మొత్తం పన్నులు
+Its foreign loans | విదేశీ రుణాలు
+The value of goods sold within the country | దేశంలో అమ్మిన వస్తువుల విలువ
+Exports exceeding imports make it favourable. | దిగుమతుల కంటే ఎగుమతులు ఎక్కువైతే అనుకూలం.

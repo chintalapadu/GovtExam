@@ -53,3 +53,27 @@ Releasing hot water into rivers | వేడినీటిని నదుల్
 Overdrawing groundwater | భూగర్భ జలాలను అధికంగా తోడటం
 Dumping effluents untreated | శుద్ధి చేయకుండా వదలడం
 Rainwater harvesting is also suggested. | వర్షపునీటి సంరక్షణ కూడా సూచించారు.
+
+Industrial pollution | పారిశ్రామిక కాలుష్యం
+Wastes from nuclear power plants and weapon production facilities can cause which of these? | అణు విద్యుత్ కేంద్రాలు, ఆయుధ తయారీ కేంద్రాల వ్యర్థాలు వీటిలో దేనికి కారణమవుతాయి?
+Cancers and birth defects | క్యాన్సర్లు, పుట్టుక లోపాలు
+Scurvy | స్కర్వీ
+Night blindness | రేచీకటి
+Rickets | రికెట్స్
+They can also lead to miscarriages. | ఇవి గర్భస్రావాలకు కూడా దారితీస్తాయి.
+
+Industrial pollution | పారిశ్రామిక కాలుష్యం
+How do pollutants in dumped wastes reach groundwater? | పారవేసిన వ్యర్థాలలోని కాలుష్య కారకాలు భూగర్భ జలాన్ని ఎలా చేరతాయి?
+Rainwater percolating through the soil carries them down | నేలలోకి ఇంకే వర్షపు నీరు వాటిని కిందకు తీసుకెళ్తుంది
+Wind lifts them into clouds | గాలి వాటిని మేఘాలలోకి తీసుకెళ్తుంది
+Plants pump them upward | మొక్కలు వాటిని పైకి లాగుతాయి
+Sunlight melts them into rock | సూర్యకాంతి వాటిని రాతిలో కరిగిస్తుంది
+This is why soil and water pollution are closely related. | అందుకే నేల, నీటి కాలుష్యాలకు దగ్గరి సంబంధం ఉంది.
+
+Industrial pollution | పారిశ్రామిక కాలుష్యం
+Which fuel switch is suggested for reducing smoke from factories? | కర్మాగారాల పొగ తగ్గించడానికి సూచించిన ఇంధన మార్పు ఏది?
+Using oil or gas instead of coal | బొగ్గుకు బదులు నూనె లేదా గ్యాస్
+Using coal instead of gas | గ్యాస్‌కు బదులు బొగ్గు
+Using firewood instead of oil | నూనెకు బదులు కట్టెలు
+Using coke instead of gas | గ్యాస్‌కు బదులు కోక్
+Oil and gas produce less smoke than coal. | బొగ్గు కంటే నూనె, గ్యాస్ తక్కువ పొగ ఇస్తాయి.
