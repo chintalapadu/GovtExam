@@ -124,6 +124,19 @@ function replaceFiller(rows) {
 const banks = []
 /** rows: [{section, sectionTe, topic, topicTe, ...question}] in display order */
 function addBank(meta, rows, extra = {}) {
+  // content/extra/<paper>.json adds questions to thin topics. The right option is listed first.
+  // Ids follow file order, so add new entries at the end only.
+  const file = path.join(root, 'content', 'extra', `${meta.id}.json`)
+  if (fs.existsSync(file)) {
+    JSON.parse(fs.readFileSync(file, 'utf8')).forEach(({ section, topic, q, qt, o, ot }, n) => {
+      const like = rows.find((r) => r.section === section && r.topic === topic)
+      if (!like) throw new Error(`No topic ${section} / ${topic} in ${meta.id}`)
+      const id = 8000000 + n
+      const a = (id * 7 + Math.floor(id / 4)) % 4
+      const place = (list) => [...list.slice(1, a + 1), list[0], ...list.slice(a + 1)]
+      rows.push({ ...like, id, question: { q, o: place(o), a, ...(qt && { qt, ot: place(ot) }) } })
+    })
+  }
   const sections = new Map()
   for (const r of rows) {
     if (!sections.has(r.section))
