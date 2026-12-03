@@ -1,0 +1,206 @@
+// Turns the standalone quiz HTML files into the JSON the app loads.
+// Usage: npm run import-content -- "path/to/folder with the HTML files"
+import fs from 'node:fs'
+import path from 'node:path'
+
+const src = process.argv[2]
+if (!src) {
+  console.error('Usage: npm run import-content -- "<folder with the HTML files>"')
+  process.exit(1)
+}
+const root = path.resolve(import.meta.dirname, '..')
+const outDir = path.join(root, 'public', 'data')
+
+const read = (file) => fs.readFileSync(path.join(src, file), 'utf8').replace(/^\uFEFF/, '')
+
+/** JSON inside <script id="quiz-data">. */
+const embedded = (file) =>
+  JSON.parse(read(file).match(/<script id="quiz-data" type="application\/json">([\s\S]*?)<\/script>/)[1])
+
+/** JSON assigned to a JS variable on a single line. */
+const assigned = (file, name) => {
+  const marker = `${name} = `
+  const line = read(file).split('\n').find((l) => l.includes(marker + '['))
+  const json = line.slice(line.indexOf(marker) + marker.length)
+  return JSON.parse(json.slice(0, json.lastIndexOf(']') + 1))
+}
+
+const TELUGU = /[\u0C00-\u0C7F]/
+const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+
+// ---------- Bilingual "English / తెలుగు" strings (Group 2 file) ----------
+const splitPair = (text) => {
+  const parts = text.split(' / ')
+  if (parts.length === 1) return [text, text]
+  const firstTelugu = parts.findIndex((p) => TELUGU.test(p))
+  const at = firstTelugu > 0 ? firstTelugu : Math.ceil(parts.length / 2)
+  return [parts.slice(0, at).join(' / '), parts.slice(at).join(' / ')]
+}
+const splitOption = (text) => {
+  // Combined questions hold two answers: "en / te ; en / te"
+  const bits = text.split(' ; ')
+  if (bits.length > 1 && bits.every((b) => b.includes(' / '))) {
+    const pairs = bits.map(splitPair)
+    return [pairs.map((p) => p[0]).join(' ; '), pairs.map((p) => p[1]).join(' ; ')]
+  }
+  return splitPair(text)
+}
+// In damaged source rows, curly punctuation became "?". Put back only the unambiguous cases.
+const repairEnglish = (s) =>
+  s
+    .replace(/(\d)\?(\d)/g, '$1–$2')
+    .replace(/([A-Za-z])\?(s|t|re|ve|ll)\b/g, '$1’$2')
+    .replace(/(^|[\s(])\?([^?]{1,80}?)\?(?=[\s,.;:)]|$)/g, '$1“$2”')
+    .replace(/(\d)\?C\b/g, '$1°C')
+    .replace(/El Ni\?o/g, 'El Niño')
+    .replace(/([a-z])\?([A-Z])/g, '$1–$2')
+    .replace(/([a-z]s)\?(?= [a-z])/g, '$1’')
+    .replace(/ \?([A-Za-z ]+)\?\?$/, ' “$1”?')
+    .replace(/(\s)\?(\s)/g, '$1–$2')
+
+const banks = []
+/** rows: [{section, sectionTe, topic, topicTe, ...question}] in display order */
+function addBank(meta, rows, extra = {}) {
+  const sections = new Map()
+  for (const r of rows) {
+    if (!sections.has(r.section))
+      sections.set(r.section, { id: slug(r.section), name: r.section, nameTe: r.sectionTe, ...r.sectionMeta, topics: new Map(), questions: [] })
+    const s = sections.get(r.section)
+    if (!s.topics.has(r.topic)) s.topics.set(r.topic, { name: r.topic, nameTe: r.topicTe, count: 0 })
+    s.topics.get(r.topic).count++
+    s.questions.push({ i: r.id, t: [...s.topics.keys()].indexOf(r.topic), ...r.question })
+  }
+  fs.mkdirSync(path.join(outDir, meta.id), { recursive: true })
+  const list = [...sections.values()].map((s) => {
+    for (const q of s.questions) {
+      const ok = q.q && q.o.length === 4 && Number.isInteger(q.a) && q.a >= 0 && q.a < 4
+      if (!ok || (q.ot && q.ot.length !== 4)) throw new Error(`Bad question ${meta.id}/${s.id}/${q.i}`)
+    }
+    if (new Set(s.questions.map((q) => q.i)).size !== s.questions.length) throw new Error(`Duplicate id in ${meta.id}/${s.id}`)
+    fs.writeFileSync(path.join(outDir, meta.id, `${s.id}.json`), JSON.stringify(s.questions))
+    return {
+      id: s.id, name: s.name, nameTe: s.nameTe, subtitle: s.subtitle,
+      count: s.questions.length, topics: [...s.topics.values()],
+    }
+  })
+  if (new Set(list.map((s) => s.id)).size !== list.length) throw new Error(`Duplicate section in ${meta.id}`)
+  banks.push({ ...meta, count: rows.length, ...extra, sections: list })
+  console.log(meta.id.padEnd(16), String(rows.length).padStart(5), 'questions', list.length, 'sections')
+}
+
+fs.rmSync(outDir, { recursive: true, force: true })
+
+// ---------- Group 2 ----------
+{
+  const data = assigned('Group 2 Related.html', 'window.QUIZ_DATA')
+  const order = ['Grade 8 - History', 'Grade 8 - Geography', 'Grade 8 - Politics', 'Grade 9 - Economics',
+    'Grade 10 - History', 'Grade 10 - Geography', 'Grade 10 - Politics', 'Grade 10 - Economics']
+  const rank = (s) => (order.indexOf(s) + 1 || 99)
+  let englishOnly = 0
+  const rows = data
+    .sort((a, b) => rank(a.source) - rank(b.source) || a.pageStart - b.pageStart || a.id - b.id)
+    .map((q) => {
+      const opts = q.options.map(splitOption)
+      const pair = /^The correct pair is /.test(q.explanation)
+      let [e, et] = splitPair(q.explanation)
+      if (pair) {
+        e = `The correct pair is: ${opts[q.answerIndex][0]}.`
+        et = `సరైన జత: ${opts[q.answerIndex][1]}.`
+      }
+      const question = { q: q.q_en, o: opts.map((o) => o[0]), a: q.answerIndex, e, p: q.pages }
+      if (TELUGU.test(q.q_te) && !/\?{3,}/.test(q.q_te)) {
+        Object.assign(question, { qt: q.q_te, ot: opts.map((o) => o[1]), et })
+      } else {
+        englishOnly++
+        question.q = repairEnglish(question.q)
+        question.o = question.o.map(repairEnglish)
+        question.e = repairEnglish(question.e)
+      }
+      const supplement = q.source.startsWith('Supplemental')
+      return {
+        id: q.id,
+        section: supplement ? 'AP Geography Supplement' : q.source.replace(' - ', ' '),
+        topic: q.topic.replace(/ - combined facts$/, ''),
+        question,
+      }
+    })
+  addBank({
+    id: 'group-2', title: 'Group 2', tag: 'APPSC', bilingual: true,
+    blurb: 'Social studies from Class 8 to 10 textbooks, plus Andhra Pradesh geography.',
+    sectionLabel: 'Books', hasPages: true,
+  }, rows)
+  console.log('   shown in English only (Telugu damaged in source):', englishOnly)
+}
+
+// ---------- Polity, Society, S&T, APPSC ----------
+{
+  const d = embedded('Polity_Society_ST_APPSC.html')
+  addBank({
+    id: 'polity-society', title: 'Polity, Society, S&T', tag: 'APPSC', bilingual: true,
+    blurb: 'Indian polity, society, science and technology, and the APPSC Group 1 paper of 2024.',
+    sectionLabel: 'Subjects',
+  }, d.questions.map((q) => {
+    const t = d.topics[q.t]
+    return {
+      id: q.id, section: d.sources[t.s].en, sectionTe: d.sources[t.s].te, topic: t.en, topicTe: t.te,
+      question: { q: q.en[0], o: q.en[1], qt: q.te[0], ot: q.te[1], a: q.a },
+    }
+  }))
+}
+
+// ---------- "Section: Topic" banks ----------
+const simple = (file, meta, fallback) => {
+  const d = embedded(file)
+  addBank(meta, d.questions.map((q) => {
+    const name = d.topics[q.t]
+    const at = name.indexOf(': ')
+    return {
+      id: q.id,
+      section: at > 0 ? name.slice(0, at) : fallback,
+      topic: at > 0 ? name.slice(at + 2) : name,
+      question: { q: q.q, o: q.o, a: q.a },
+    }
+  }))
+}
+simple('History_GK.html', {
+  id: 'history-gk', title: 'History & Geography GK', tag: 'General knowledge',
+  blurb: 'Ancient, medieval and modern India, with human geography and transport.', sectionLabel: 'Periods',
+})
+simple('Parmar_GK.html', {
+  id: 'parmar-gk', title: 'Parmar GK', tag: 'General knowledge',
+  blurb: 'Geography, economy, physics, chemistry, biology, environment and static GK.', sectionLabel: 'Subjects',
+})
+simple('Science_Technology.html', {
+  id: 'science-tech', title: 'Science & Technology', tag: 'General knowledge',
+  blurb: 'Space, defence, nuclear energy, ecology, climate, health and national missions.', sectionLabel: 'Subjects',
+}, 'Science & Technology')
+
+// ---------- UGC NET ----------
+{
+  const d = assigned('UGC_Net.html', 'QUIZ_DATA')
+  addBank({
+    id: 'ugc-net', title: 'UGC NET History', tag: 'Paper II',
+    blurb: 'Matching, assertion and reason, chronology and statement questions, all with explanations.',
+    sectionLabel: 'Units', types: [...new Set(d.map((q) => q.type))],
+  }, d.map((q) => ({
+    id: q.id, section: q.category, topic: q.topic,
+    question: { q: q.q, o: q.options, a: q.answerIndex, e: q.explanation, k: q.type },
+  })))
+}
+
+// ---------- Field Officer mock tests ----------
+{
+  const mocks = assigned('Field_Officer_Level.html', 'MOCK_TESTS')
+  addBank({
+    id: 'field-officer', title: 'Field Officer (Level 4)', tag: 'Coconut Development Board',
+    blurb: 'Five full mock tests: general awareness and coconut sector, 90 minutes each.',
+    sectionLabel: 'Mock tests',
+    mock: { minutes: 90, parts: { A: 'General Awareness', B: 'Coconut Cultivation, CDB & CPCRI' } },
+  }, mocks.flatMap((m) => m.questions.map((q) => ({
+    id: q.id, section: m.title, sectionMeta: { subtitle: m.subtitle }, topic: q.topic,
+    question: { q: q.q, o: q.options, a: q.answer, e: q.explanation, k: q.part },
+  }))))
+}
+
+fs.writeFileSync(path.join(root, 'src', 'manifest.json'), JSON.stringify(banks))
+console.log('total', banks.reduce((n, b) => n + b.count, 0))

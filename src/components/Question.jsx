@@ -1,0 +1,60 @@
+import Icon from './Icon.jsx'
+
+export const LETTERS = ['A', 'B', 'C', 'D']
+
+/** Texts to show for a question in the chosen language. Falls back to English. */
+function texts(en, te, lang) {
+  if (!te || lang === 'en') return [{ text: en, lang: 'en' }]
+  if (lang === 'te') return [{ text: te, lang: 'te' }]
+  return te === en ? [{ text: en, lang: 'en' }] : [{ text: en, lang: 'en' }, { text: te, lang: 'te' }]
+}
+
+function Text({ en, te, lang }) {
+  return texts(en, te, lang).map((t) => (
+    <span key={t.lang} className={`t t-${t.lang}`} lang={t.lang}>{t.text}</span>
+  ))
+}
+
+/**
+ * One question with its options.
+ * reveal: show the right answer. chosen: option index the student picked.
+ */
+export default function Question({ q, label, meta, lang, chosen, reveal, onChoose, saved, onSave, children }) {
+  return (
+    <article className="q">
+      <div className="q-head">
+        <span className="q-no">{label}</span>
+        <span className="q-meta">{meta}</span>
+        {onSave && (
+          <button className="icon-btn" aria-pressed={!!saved} aria-label={saved ? 'Remove from saved' : 'Save question'}
+            title={saved ? 'Remove from saved' : 'Save question'} onClick={onSave}>
+            <Icon name="bookmark" filled={saved} />
+          </button>
+        )}
+      </div>
+      <div className="q-text"><Text en={q.q} te={q.qt} lang={lang} /></div>
+      <ul className="opts">
+        {q.o.map((o, i) => {
+          let cls = 'opt'
+          let mark = ''
+          if (reveal && i === q.a) { cls += ' right'; mark = 'Right answer' }
+          else if (reveal && i === chosen) { cls += ' wrong'; mark = 'Your answer' }
+          else if (!reveal && i === chosen) cls += ' picked'
+          return (
+            <li key={i}>
+              <button className={cls} aria-pressed={chosen === i} disabled={reveal || !onChoose} onClick={() => onChoose(i)}>
+                <span className="bub">{LETTERS[i]}</span>
+                <span className="opt-t"><Text en={o} te={q.ot?.[i]} lang={lang} /></span>
+                {mark && <span className="opt-mark">{mark}</span>}
+              </button>
+            </li>
+          )
+        })}
+      </ul>
+      {reveal && q.e && (
+        <div className="why"><b>Why</b><Text en={q.e} te={q.et} lang={lang} /></div>
+      )}
+      {children}
+    </article>
+  )
+}
