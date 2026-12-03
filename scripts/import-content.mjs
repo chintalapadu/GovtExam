@@ -58,6 +58,52 @@ const repairEnglish = (s) =>
     .replace(/ \?([A-Za-z ]+)\?\?$/, ' “$1”?')
     .replace(/(\s)\?(\s)/g, '$1–$2')
 
+// ---------- Hand-written replacements for weak Group 2 questions ----------
+// content/group-2/<section>/p<from>-<to>.txt replaces the mechanical questions of those PDF pages.
+function replaceFiller(rows) {
+  const isFiller = (q) =>
+    /^(According to the (text|passage|textbook)|Which statement|What does the (text|textbook|passage))/.test(q.q) ||
+    /^The (text|passage) /.test(q.e)
+  const dir = path.join(root, 'content', 'group-2')
+  if (!fs.existsSync(dir)) return
+  let nextId = 100000
+  for (const section of fs.readdirSync(dir).sort()) {
+    for (const file of fs.readdirSync(path.join(dir, section)).sort()) {
+      const [, from, to] = file.match(/^p([0-9]+)-([0-9]+)[.]txt$/)
+      const pages = `${+from}-${+to}`
+      const here = (r) => slug(r.section) === section && r.question.p === pages
+      const blocks = [[]]
+      for (const raw of fs.readFileSync(path.join(dir, section, file), 'utf8').split(String.fromCharCode(10))) {
+        const l = raw.trim()
+        if (!l) blocks.push([])
+        else if (!l.startsWith('#')) blocks.at(-1).push(l)
+      }
+      const added = blocks.filter((x) => x.length)
+        .map((lines) => {
+          const pairs = lines.map((l) => l.split(' | '))
+          if (pairs.length !== 7 || pairs.some((x) => x.length !== 2)) throw new Error(`Bad block in ${section}/${file}: ${lines[1]}`)
+          const [topic, q, ...rest] = pairs
+          const options = rest.slice(0, 4)
+          if (new Set(options.map((o) => o[0])).size !== 4) throw new Error(`Repeated option: ${q[0]}`)
+          const id = nextId++
+          const answer = (id * 7 + Math.floor(id / 4)) % 4 // the file lists the right option first
+          const placed = options.slice(1)
+          placed.splice(answer, 0, options[0])
+          return {
+            id, section: rows.find((r) => slug(r.section) === section).section, topic: topic[0],
+            question: { q: q[0], qt: q[1], o: placed.map((o) => o[0]), ot: placed.map((o) => o[1]), a: answer,
+              e: rest[4][0], et: rest[4][1], p: pages },
+          }
+        })
+      const kept = rows.filter((r) => !(here(r) && isFiller(r.question)))
+      const at = kept.findIndex((r) => slug(r.section) === section && parseInt(r.question.p) > +from)
+      kept.splice(at < 0 ? kept.findLastIndex((r) => slug(r.section) === section) + 1 : at, 0, ...added)
+      console.log(`   ${section} ${pages}: removed ${rows.length - kept.length + added.length}, added ${added.length}`)
+      rows.splice(0, rows.length, ...kept)
+    }
+  }
+}
+
 const banks = []
 /** rows: [{section, sectionTe, topic, topicTe, ...question}] in display order */
 function addBank(meta, rows, extra = {}) {
@@ -124,6 +170,7 @@ fs.rmSync(outDir, { recursive: true, force: true })
         question,
       }
     })
+  replaceFiller(rows)
   addBank({
     id: 'group-2', title: 'Group 2', tag: 'APPSC', bilingual: true,
     blurb: 'Social studies from Class 8 to 10 textbooks, plus Andhra Pradesh geography.',

@@ -1,10 +1,10 @@
 # Govt Exam Practice
 
-A React app for students preparing for government exams. It has 20,750 questions in 7 papers. Two papers are in English and Telugu.
+A React app for students preparing for government exams. It has 20,555 questions in 7 papers. Two papers are in English and Telugu.
 
 | Paper | Questions |
 | --- | --- |
-| Group 2 (English and Telugu) | 8,000 |
+| Group 2 (English and Telugu) | 7,805 |
 | History & Geography GK | 5,000 |
 | Parmar GK | 4,000 |
 | UGC NET History, Paper II | 1,500 |
@@ -49,3 +49,10 @@ npm run import-content -- "path/to/that/folder"
 ```
 
 This rebuilds `public/data` and `src/manifest.json`.
+
+## Replacement questions for Group 2
+
+Files in `content/group-2/<section>/p<from>-<to>.txt` replace the mechanically made
+questions of those PDF pages during the import. Each question is a block of seven
+lines, `English | Telugu`: topic, question, correct option, three wrong options,
+explanation. The import shuffles the option order.

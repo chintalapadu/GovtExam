@@ -1,0 +1,89 @@
+# Format: topic / question / correct option / 3 wrong options / explanation. Each line "English | Telugu".
+
+Orientalism | ప్రాచ్యవాదం
+Who set up the Asiatic Society of Bengal along with other British scholars? | ఇతర బ్రిటిష్ పండితులతో కలిసి ఏషియాటిక్ సొసైటీ ఆఫ్ బెంగాల్‌ను ఎవరు స్థాపించారు?
+William Jones | విలియం జోన్స్
+James Mill | జేమ్స్ మిల్
+Thomas Macaulay | థామస్ మెకాలే
+Charles Wood | చార్లెస్ వుడ్
+Jones set up the Society with scholars such as Colebrooke. | కోల్‌బ్రూక్ వంటి పండితులతో కలిసి జోన్స్ ఈ సంస్థను స్థాపించాడు.
+
+Orientalism | ప్రాచ్యవాదం
+What was the name of the journal started by the Asiatic Society of Bengal? | ఏషియాటిక్ సొసైటీ ఆఫ్ బెంగాల్ ప్రారంభించిన పత్రిక పేరు ఏమిటి?
+Asiatick Researches | ఏషియాటిక్ రీసెర్చెస్
+Bengal Gazette | బెంగాల్ గెజిట్
+The Oriental Despatch | ది ఓరియంటల్ డిస్పాచ్
+Calcutta Review | కలకత్తా రివ్యూ
+The Society published the journal Asiatick Researches. | ఈ సంస్థ ఏషియాటిక్ రీసెర్చెస్ పత్రికను ప్రచురించింది.
+
+Orientalism | ప్రాచ్యవాదం
+In which year was a madrasa set up in Calcutta to promote Arabic, Persian and Islamic law? | అరబిక్, పర్షియన్, ఇస్లామిక్ చట్ట అధ్యయనం కోసం కలకత్తాలో మదరసాను ఏ సంవత్సరంలో స్థాపించారు?
+1781 | 1781
+1791 | 1791
+1813 | 1813
+1835 | 1835
+The Calcutta Madrasa was set up in 1781. | కలకత్తా మదరసా 1781లో స్థాపించబడింది.
+
+Orientalism | ప్రాచ్యవాదం
+Where was the Hindu College set up in 1791 to encourage the study of Sanskrit texts? | సంస్కృత గ్రంథాల అధ్యయనం కోసం 1791లో హిందూ కళాశాలను ఎక్కడ స్థాపించారు?
+Benaras | బనారస్
+Calcutta | కలకత్తా
+Madras | మద్రాస్
+Serampore | సెరాంపూర్
+The Hindu College was established in Benaras. | హిందూ కళాశాల బనారస్‌లో స్థాపించబడింది.
+
+Orientalism | ప్రాచ్యవాదం
+Why did the Orientalists want ancient texts to be studied? | ప్రాచీన గ్రంథాలను అధ్యయనం చేయాలని ప్రాచ్యవాదులు ఎందుకు కోరుకున్నారు?
+They believed the texts revealed the real ideas and laws of Hindus and Muslims | హిందువులు, ముస్లింల నిజమైన భావాలు, చట్టాలు ఆ గ్రంథాల ద్వారానే తెలుస్తాయని నమ్మారు
+They wanted to prove the texts had no value | ఆ గ్రంథాలకు విలువ లేదని నిరూపించాలనుకున్నారు
+They wanted Indians to stop using Indian languages | భారతీయులు భారతీయ భాషలు వాడటం మానాలనుకున్నారు
+They wanted to replace them with science textbooks | వాటి స్థానంలో విజ్ఞాన పాఠ్యపుస్తకాలు తేవాలనుకున్నారు
+The Orientalists saw these texts as the basis for future development in India. | భారతదేశ భవిష్యత్ అభివృద్ధికి ఈ గ్రంథాలే ఆధారమని ప్రాచ్యవాదులు భావించారు.
+
+Critics of Orientalism | ప్రాచ్యవాద విమర్శకులు
+According to James Mill, what should be the aim of education? | జేమ్స్ మిల్ ప్రకారం విద్య లక్ష్యం ఏమై ఉండాలి?
+To teach what was useful and practical | ఉపయోగకరమైన, ఆచరణాత్మక విషయాలు బోధించడం
+To teach what the natives respected | స్థానికులు గౌరవించే విషయాలు బోధించడం
+To promote Sanskrit poetry | సంస్కృత కవిత్వాన్ని ప్రోత్సహించడం
+To spread religious literature of the East | తూర్పు దేశాల మత సాహిత్యాన్ని వ్యాప్తి చేయడం
+Mill wanted Indians to learn the scientific and technical advances of the West. | పాశ్చాత్య శాస్త్ర సాంకేతిక ప్రగతిని భారతీయులు నేర్చుకోవాలని మిల్ కోరాడు.
+
+Critics of Orientalism | ప్రాచ్యవాద విమర్శకులు
+Who claimed that a single shelf of a good European library was worth the whole native literature of India and Arabia? | మంచి యూరోపియన్ గ్రంథాలయంలోని ఒక్క అర భారత, అరేబియా దేశాల మొత్తం సాహిత్యంతో సమానమని ఎవరు అన్నారు?
+Thomas Babington Macaulay | థామస్ బాబింగ్టన్ మెకాలే
+William Jones | విలియం జోన్స్
+Warren Hastings | వారెన్ హేస్టింగ్స్
+William Adam | విలియం ఆడమ్
+Macaulay used this claim to argue against funding Oriental learning. | ప్రాచ్య విద్యకు నిధులు వద్దని వాదించడానికి మెకాలే ఇలా అన్నాడు.
+
+English education | ఆంగ్ల విద్య
+What did the English Education Act of 1835 decide? | 1835 ఆంగ్ల విద్యా చట్టం ఏమి నిర్ణయించింది?
+English would be the medium of instruction for higher education | ఉన్నత విద్యకు ఆంగ్లం బోధనా మాధ్యమంగా ఉంటుంది
+Sanskrit would be compulsory in all colleges | అన్ని కళాశాలల్లో సంస్కృతం తప్పనిసరి
+Missionaries could not open schools | మిషనరీలు పాఠశాలలు తెరవకూడదు
+All village pathshalas would be closed | అన్ని గ్రామ పాఠశాలలను మూసివేయాలి
+It also stopped the promotion of Oriental institutions. | ప్రాచ్య విద్యా సంస్థలకు ప్రోత్సాహాన్ని కూడా నిలిపివేసింది.
+
+Wood's Despatch | వుడ్స్ డిస్పాచ్
+In which year was Wood's Despatch sent to the Governor-General in India? | వుడ్స్ డిస్పాచ్‌ను భారత గవర్నర్ జనరల్‌కు ఏ సంవత్సరంలో పంపారు?
+1854 | 1854
+1835 | 1835
+1857 | 1857
+1813 | 1813
+The Court of Directors sent the educational despatch in 1854. | కోర్ట్ ఆఫ్ డైరెక్టర్స్ 1854లో ఈ విద్యా డిస్పాచ్‌ను పంపింది.
+
+Wood's Despatch | వుడ్స్ డిస్పాచ్
+What post did Charles Wood hold when the Despatch was issued? | డిస్పాచ్ జారీ చేసినప్పుడు చార్లెస్ వుడ్ ఏ పదవిలో ఉన్నాడు?
+President of the Board of Control | బోర్డ్ ఆఫ్ కంట్రోల్ అధ్యక్షుడు
+Governor-General of India | భారత గవర్నర్ జనరల్
+Judge of the Supreme Court | సుప్రీంకోర్టు న్యాయమూర్తి
+Principal of Calcutta Madrasa | కలకత్తా మదరసా ప్రిన్సిపాల్
+Wood was President of the Board of Control of the Company. | వుడ్ కంపెనీ బోర్డ్ ఆఫ్ కంట్రోల్ అధ్యక్షుడు.
+
+Wood's Despatch | వుడ్స్ డిస్పాచ్
+What economic benefit did Wood's Despatch expect from European learning? | యూరోపియన్ విద్య వల్ల వుడ్స్ డిస్పాచ్ ఆశించిన ఆర్థిక ప్రయోజనం ఏమిటి?
+It would create a demand for British goods among Indians | భారతీయుల్లో బ్రిటిష్ వస్తువులకు గిరాకీ పెరుగుతుంది
+It would end all imports from Britain | బ్రిటన్ నుండి దిగుమతులు పూర్తిగా ఆగిపోతాయి
+It would abolish land revenue | భూమి శిస్తు రద్దవుతుంది
+It would stop the export of raw materials | ముడిసరుకుల ఎగుమతి ఆగిపోతుంది
+European ways of life would change tastes and create demand for British goods. | యూరోపియన్ జీవన విధానం అభిరుచులను మార్చి బ్రిటిష్ వస్తువులకు గిరాకీ సృష్టిస్తుంది.
