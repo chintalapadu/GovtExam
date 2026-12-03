@@ -61,6 +61,8 @@ const repairEnglish = (s) =>
 // ---------- Hand-written replacements for weak Group 2 questions ----------
 // content/group-2/<section>/p<from>-<to>.txt replaces the mechanical questions of those PDF pages.
 function replaceFiller(rows) {
+  // Removed questions that were checked afterwards and found good enough to keep.
+  const restore = new Set(JSON.parse(fs.readFileSync(path.join(root, 'content', 'group-2', 'restore.json'), 'utf8')))
   const isFiller = (q) =>
     /^(According to the (text|passage|textbook)|Which statement|What does the (text|textbook|passage))/.test(q.q) ||
     /^The (text|passage) /.test(q.e)
@@ -73,7 +75,7 @@ function replaceFiller(rows) {
   let historyId = 100000
   // How many questions each history file had at first. Ones appended later number by page range instead.
   const firstHistory = { 171: 11, 181: 11, 191: 7, 201: 10, 211: 9, 221: 7, 231: 7, 241: 7, 251: 8, 261: 6, 271: 6, 281: 5, 291: 2 }
-  for (const section of fs.readdirSync(dir).sort()) {
+  for (const section of fs.readdirSync(dir).filter((f) => !f.endsWith('.json')).sort()) {
     for (const file of fs.readdirSync(path.join(dir, section)).sort()) {
       const [, from, to] = file.match(/^p([0-9]+)-([0-9]+)[.]txt$/)
       const pages = `${+from}-${+to}`
@@ -104,7 +106,7 @@ function replaceFiller(rows) {
               e: rest[4][0], et: rest[4][1], p: pages },
           }
         })
-      const kept = rows.filter((r) => !(here(r) && isFiller(r.question)))
+      const kept = rows.filter((r) => !(here(r) && isFiller(r.question) && !restore.has(r.id)))
       const at = kept.findIndex((r) => slug(r.section) === section && parseInt(r.question.p) > +from)
       kept.splice(at < 0 ? kept.findLastIndex((r) => slug(r.section) === section) + 1 : at, 0, ...added)
       console.log(`   ${section} ${pages}: removed ${rows.length - kept.length + added.length}, added ${added.length}`)
