@@ -1,0 +1,23 @@
+Food security | ఆహార భద్రత
+Which pandemic is mentioned as having had an adverse impact on food security? | ఆహార భద్రతపై ప్రతికూల ప్రభావం చూపినట్లు పేర్కొన్న మహమ్మారి ఏది?
+Covid-19 | కోవిడ్-19
+Plague | ప్లేగు
+Cholera | కలరా
+Smallpox | మశూచి
+Restrictions on movement hit economic activity. | రాకపోకల ఆంక్షలు ఆర్థిక కార్యకలాపాలను దెబ్బతీశాయి.
+
+Food insecure groups | ఆహార అభద్రత వర్గాలు
+Which group is among the worst affected by food insecurity in rural India? | గ్రామీణ భారత్‌లో ఆహార అభద్రతకు అత్యంత గురయ్యే వారు ఎవరు?
+Landless people | భూమిలేని వారు
+Large landowners | పెద్ద భూస్వాములు
+Salaried officials | వేతన అధికారులు
+Grain wholesalers | ధాన్య టోకు వ్యాపారులు
+Traditional artisans and destitutes are also affected. | సంప్రదాయ వృత్తిదారులు, నిరాశ్రయులు కూడా ప్రభావితులు.
+
+Food insecure groups | ఆహార అభద్రత వర్గాలు
+In urban areas, food-insecure families usually have members working in what kind of jobs? | పట్టణాల్లో ఆహార అభద్రత కుటుంబాల సభ్యులు సాధారణంగా ఎలాంటి పనులు చేస్తారు?
+Ill-paid and casual labour | తక్కువ వేతనాల, దినకూలీ పనులు
+Secure government service | భద్రమైన ప్రభుత్వ ఉద్యోగం
+Large-scale trade | భారీ వ్యాపారం
+Professional practice | వృత్తి నిపుణుల సేవలు
+Much of the work is seasonal. | ఎక్కువ పని కాలానుగుణమైనది.
