@@ -1,0 +1,71 @@
+Migration | వలస
+When a person leaves a country, it is called what? | ఒక వ్యక్తి దేశాన్ని విడిచి వెళ్లడాన్ని ఏమంటారు?
+Emigration | ప్రవాసం (ఎమిగ్రేషన్)
+Immigration | అంతర్వలస (ఇమిగ్రేషన్)
+Urbanisation | పట్టణీకరణ
+Distribution | విస్తరణ
+Entering a new country is immigration. | కొత్త దేశంలోకి ప్రవేశించడం ఇమిగ్రేషన్.
+
+Migration | వలస
+Which country is given as an example of losing population through emigration? | ఎమిగ్రేషన్ వల్ల జనాభా కోల్పోయిన దేశానికి ఉదాహరణ ఏది?
+Sudan | సూడాన్
+Australia | ఆస్ట్రేలియా
+United States of America | అమెరికా సంయుక్త రాష్ట్రాలు
+Japan | జపాన్
+The USA and Australia gained by immigration. | అమెరికా, ఆస్ట్రేలియా ఇమిగ్రేషన్ ద్వారా పెరిగాయి.
+
+Migration | వలస
+What is the general trend of international migration? | అంతర్జాతీయ వలస సాధారణ ధోరణి ఏమిటి?
+From less developed to more developed nations | తక్కువ అభివృద్ధి నుంచి ఎక్కువ అభివృద్ధి చెందిన దేశాలకు
+From more developed to less developed nations | ఎక్కువ అభివృద్ధి నుంచి తక్కువ అభివృద్ధి దేశాలకు
+From cities to forests | నగరాల నుంచి అడవులకు
+From coasts to deserts | తీరాల నుంచి ఎడారులకు
+People seek better employment. | మెరుగైన ఉపాధి కోసం వెళ్తారు.
+
+Population patterns | జనాభా ధోరణులు
+In which country is population growth slowing because both birth and death rates are low? | జనన, మరణ రేట్లు రెండూ తక్కువై జనాభా వృద్ధి నెమ్మదిస్తున్న దేశం ఏది?
+United Kingdom | యునైటెడ్ కింగ్‌డమ్
+Kenya | కెన్యా
+Sudan | సూడాన్
+Nigeria | నైజీరియా
+Kenya has a high growth rate. | కెన్యాలో వృద్ధి రేటు ఎక్కువ.
+
+Population composition | జనాభా సంఘటన
+Which two densely populated countries show that crowding has little to do with development? | జనసాంద్రతకు అభివృద్ధితో పెద్దగా సంబంధం లేదని చూపే రెండు దేశాలు ఏవి?
+Bangladesh and Japan | బంగ్లాదేశ్, జపాన్
+India and Canada | భారత్, కెనడా
+Kenya and Australia | కెన్యా, ఆస్ట్రేలియా
+Egypt and Russia | ఈజిప్టు, రష్యా
+Japan is far more developed. | జపాన్ చాలా ఎక్కువ అభివృద్ధి చెందింది.
+
+Population pyramid | జనాభా పిరమిడ్
+A population pyramid is also called what? | జనాభా పిరమిడ్‌ను ఇంకా ఏమంటారు?
+Age-sex pyramid | వయసు-లింగ పిరమిడ్
+Food pyramid | ఆహార పిరమిడ్
+Income pyramid | ఆదాయ పిరమిడ్
+Density map | సాంద్రత పటం
+It shows males and females by age group. | వయసు వర్గాల వారీగా స్త్రీ పురుషులను చూపుతుంది.
+
+Population pyramid | జనాభా పిరమిడ్
+Who are the elderly dependents in a population pyramid? | జనాభా పిరమిడ్‌లో వృద్ధ ఆధారితులు ఎవరు?
+Those aged over 65 years | 65 ఏళ్లు పైబడినవారు
+Those aged over 50 years | 50 ఏళ్లు పైబడినవారు
+Those aged below 15 years | 15 ఏళ్లలోపు వారు
+Those aged 15 to 65 years | 15 నుంచి 65 ఏళ్లవారు
+Young dependents are below 15. | 15 ఏళ్లలోపు వారు చిన్న ఆధారితులు.
+
+Population pyramid | జనాభా పిరమిడ్
+What shape does the pyramid of a country with high birth and death rates have? | జనన, మరణ రేట్లు అధికంగా ఉన్న దేశ పిరమిడ్ ఆకారం ఎలా ఉంటుంది?
+Broad at the base, narrowing rapidly to the top | అడుగున వెడల్పు, పైకి వేగంగా సన్నబడుతుంది
+Narrow at the base | అడుగున సన్నగా
+Equal width throughout | అంతటా సమాన వెడల్పు
+Broad at the top | పైన వెడల్పు
+Kenya is the example given. | కెన్యాను ఉదాహరణగా ఇచ్చారు.
+
+Population pyramid | జనాభా పిరమిడ్
+Which country's pyramid is narrow at the base because of low birth rates? | తక్కువ జననాల రేటు వల్ల అడుగున సన్నగా ఉన్న పిరమిడ్ ఏ దేశానిది?
+Japan | జపాన్
+India | భారత్
+Kenya | కెన్యా
+Sudan | సూడాన్
+Low death rates let many reach old age. | మరణ రేటు తక్కువ కావడంతో చాలా మంది వృద్ధాప్యం చేరతారు.
