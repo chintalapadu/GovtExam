@@ -177,6 +177,9 @@ fs.rmSync(outDir, { recursive: true, force: true })
       }
     })
   replaceFiller(rows)
+  // The AP supplement also repeats its own questions two at a time. Each half is already asked singly.
+  const paired = (r) => r.section === 'AP Geography Supplement' && r.question.q.startsWith('Which pair of answers')
+  rows.splice(0, rows.length, ...rows.filter((r) => !paired(r)))
   addBank({
     id: 'group-2', title: 'Group 2', tag: 'APPSC', bilingual: true,
     blurb: 'Social studies from Class 8 to 10 textbooks, plus Andhra Pradesh geography.',
