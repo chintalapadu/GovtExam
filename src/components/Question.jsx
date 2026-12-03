@@ -1,4 +1,8 @@
+import { lazy, Suspense } from 'react'
 import Icon from './Icon.jsx'
+
+// The formula library is large, so only papers with formulas load it.
+const MathText = lazy(() => import('./MathText.jsx'))
 
 export const LETTERS = ['A', 'B', 'C', 'D']
 
@@ -9,7 +13,8 @@ function texts(en, te, lang) {
   return te === en ? [{ text: en, lang: 'en' }] : [{ text: en, lang: 'en' }, { text: te, lang: 'te' }]
 }
 
-function Text({ en, te, lang }) {
+function Text({ en, te, lang, math }) {
+  if (math) return <span className="t t-en" lang="en"><Suspense fallback="…"><MathText text={en} /></Suspense></span>
   return texts(en, te, lang).map((t) => (
     <span key={t.lang} className={`t t-${t.lang}`} lang={t.lang}>{t.text}</span>
   ))
@@ -32,7 +37,7 @@ export default function Question({ q, label, meta, lang, chosen, reveal, onChoos
           </button>
         )}
       </div>
-      <div className="q-text"><Text en={q.q} te={q.qt} lang={lang} /></div>
+      <div className="q-text"><Text en={q.q} te={q.qt} lang={lang} math={q.m} /></div>
       <ul className="opts">
         {q.o.map((o, i) => {
           let cls = 'opt'
@@ -44,7 +49,7 @@ export default function Question({ q, label, meta, lang, chosen, reveal, onChoos
             <li key={i}>
               <button className={cls} aria-pressed={chosen === i} disabled={reveal || !onChoose} onClick={() => onChoose(i)}>
                 <span className="bub">{LETTERS[i]}</span>
-                <span className="opt-t"><Text en={o} te={q.ot?.[i]} lang={lang} /></span>
+                <span className="opt-t"><Text en={o} te={q.ot?.[i]} lang={lang} math={q.m} /></span>
                 {mark && <span className="opt-mark">{mark}</span>}
               </button>
             </li>
@@ -52,7 +57,7 @@ export default function Question({ q, label, meta, lang, chosen, reveal, onChoos
         })}
       </ul>
       {reveal && q.e && (
-        <div className="why"><b>Why</b><Text en={q.e} te={q.et} lang={lang} /></div>
+        <div className="why"><b>Why</b><Text en={q.e} te={q.et} lang={lang} math={q.m} /></div>
       )}
       {children}
     </article>

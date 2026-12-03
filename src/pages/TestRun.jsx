@@ -128,7 +128,7 @@ function Runner({ t, leaving }) {
   const q = questions.find((x) => x.s === secId && x.i === qId)
   const answered = Object.keys(t.answers).length
   const blank = t.items.length - answered
-  const meta = bank.mock ? `Part ${q.k}: ${bank.mock.parts[q.k]}` : findSection(bank, secId).topics[q.t].name
+  const meta = bank.mock ? `${bank.mock.partLabel || 'Part'} ${q.k}: ${bank.mock.parts[q.k]}` : findSection(bank, secId).topics[q.t].name
   const mark = () => {
     const marked = { ...t.marked }
     if (marked[t.at]) delete marked[t.at]

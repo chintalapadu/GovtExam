@@ -151,7 +151,7 @@ function Inner({ bank }) {
           </label>
         )}
         {bank.mock && (
-          <label><span>Part</span>
+          <label><span>{bank.mock.partLabel || 'Part'}</span>
             <select value={type} onChange={(e) => change({ type: e.target.value })}>
               <option value="">All</option>
               {Object.entries(bank.mock.parts).map(([k, v]) => <option key={k} value={k}>{k}: {v}</option>)}

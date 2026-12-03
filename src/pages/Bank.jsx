@@ -123,7 +123,7 @@ function Mocks({ bank }) {
     setFailed(false)
     try {
       await startTest({
-        bank, sectionIds: [s.id], minutes: bank.mock.minutes, title: `${bank.title}: ${s.name}`, mock: s.id,
+        bank, sectionIds: [s.id], minutes: bank.mock.minutes, negative: bank.mock.negative, title: `${bank.title}: ${s.name}`, mock: s.id,
       })
       navigate('/test')
     } catch {

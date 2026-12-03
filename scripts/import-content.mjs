@@ -282,5 +282,33 @@ simple('Science_Technology.html', {
   }))))
 }
 
+// ---------- RGUKT Mathematics mock tests ----------
+{
+  const files = ['Set1_v2', 'Set2', 'Set3', 'Set4'].map((s) => `RGUKT_Mathematics_Mock_Tests_${s}.html`)
+  const marker = 'const mockTests = '
+  const tests = files.flatMap((f) => {
+    const text = read(f)
+    const from = text.indexOf(marker) + marker.length
+    return JSON.parse(text.slice(from, text.indexOf('];', text.indexOf('\n]', from)) + 1))
+  })
+  const parts = {}
+  let id = 0
+  const rows = tests.flatMap((t) => t.questions.map((q) => {
+    const [, k, unit] = q.unit.match(/^Unit ([IVX]+): (.+)$/)
+    parts[k] = unit
+    id++
+    // Most source questions have the right answer first, so move it. "None of the above" must stay last.
+    const o = q.opts.filter((_, i) => i !== q.ans)
+    const a = q.opts.some((x) => /^(none|all) of the above/i.test(x)) ? q.ans : (id * 7 + Math.floor(id / 4)) % 4
+    o.splice(a, 0, q.opts[q.ans])
+    return { id, section: t.title, topic: unit, question: { q: q.q, o, a, e: q.exp, k, m: 1 } }
+  }))
+  addBank({
+    id: 'rgukt-maths', title: 'RGUKT Mathematics', tag: 'RGUKT · APPSC',
+    blurb: 'Twenty mock tests covering all ten units, from real analysis to partial differential equations. In a mock test each wrong answer loses 0.33 marks.',
+    sectionLabel: 'Mock tests', mock: { minutes: 45, negative: 0.33, partLabel: 'Unit', parts },
+  }, rows)
+}
+
 fs.writeFileSync(path.join(root, 'src', 'manifest.json'), JSON.stringify(banks))
 console.log('total', banks.reduce((n, b) => n + b.count, 0))

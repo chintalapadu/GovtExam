@@ -40,7 +40,7 @@ function Inner({ test }) {
       return { n, q, chosen, state: chosen === undefined ? 'skipped' : chosen === q.a ? 'right' : 'wrong' }
     })
     for (const r of rows) {
-      const name = bank.mock ? `Part ${r.q.k}: ${bank.mock.parts[r.q.k]}` : findSection(bank, r.q.s).name
+      const name = bank.mock ? `${bank.mock.partLabel || 'Part'} ${r.q.k}: ${bank.mock.parts[r.q.k]}` : findSection(bank, r.q.s).name
       const g = groups.get(name) || { right: 0, total: 0 }
       g.total++
       if (r.state === 'right') g.right++

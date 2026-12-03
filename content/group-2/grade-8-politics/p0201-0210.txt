@@ -93,3 +93,67 @@ Holidays | సెలవులు
 Higher studies | ఉన్నత విద్య
 Pilgrimage | తీర్థయాత్రలు
 The term is defined in the glossary. | పదకోశంలో ఈ నిర్వచనం ఉంది.
+
+Glossary | పదకోశం
+What does ghettoisation refer to? | ఘెట్టోకరణం అంటే ఏమిటి?
+The process by which an area becomes populated largely by one community | ఒక ప్రాంతంలో ఎక్కువగా ఒకే సమాజం నివసించే స్థితికి దారితీసే ప్రక్రియ
+Spreading of a community across many regions | ఒక సమాజం అనేక ప్రాంతాల్లో వ్యాపించడం
+Building of new government housing | కొత్త ప్రభుత్వ గృహాల నిర్మాణం
+Movement of workers to cities for jobs | ఉద్యోగాల కోసం కార్మికులు నగరాలకు వెళ్లడం
+Ghettoisation is the process leading to a locality being populated largely by members of one community. | ఘెట్టోకరణం అంటే ఒక ప్రాంతం ఎక్కువగా ఒకే సమాజ సభ్యులతో నిండిపోయే ప్రక్రియ.
+
+Glossary | పదకోశం
+Why may a community become ghettoised? | ఒక సమాజం ఘెట్టోగా ఎందుకు మారవచ్చు?
+Fear or hostility may make them feel safer living together | భయం లేదా శత్రుత్వం వల్ల కలిసి ఉండడమే సురక్షితమని భావించడం
+Because the government orders it for every community | ప్రతి సమాజానికి ప్రభుత్వం ఆదేశించడం వల్ల
+Because they have many options to move out | బయటకు వెళ్లడానికి అనేక అవకాశాలు ఉండడం వల్ల
+Because they wish to leave their culture | తమ సంస్కృతిని వదిలేయాలనుకోవడం వల్ల
+Fear or hostility may compel a community to group together as they feel more secure among their own. | భయం లేదా శత్రుత్వం వల్ల తమ వారి మధ్యే సురక్షితంగా భావించి సమాజాలు కలిసి ఉంటాయి.
+
+Glossary | పదకోశం
+In the chapter on marginalisation, what does 'mainstream' refer to in a cultural context? | అంచున ఉంచబడిన వర్గాల అధ్యాయంలో సాంస్కృతిక సందర్భంలో 'ప్రధాన స్రవంతి' అంటే ఏమిటి?
+Customs and practices of the dominant community | ఆధిపత్య సమాజ ఆచారాలు మరియు పద్ధతులు
+Customs of tribal communities only | గిరిజన సమాజాల ఆచారాలు మాత్రమే
+Practices of religious minorities | మత మైనారిటీల పద్ధతులు
+Traditions of foreign countries | విదేశాల సంప్రదాయాలు
+Mainstream refers to a context where the customs followed are those of the dominant community. | ప్రధాన స్రవంతి అంటే ఆధిపత్య సమాజ ఆచారాలు అనుసరించే సందర్భం.
+
+Glossary | పదకోశం
+Which term means people forced to move from their homes for big projects such as dams and mining? | ఆనకట్టలు, గనుల వంటి పెద్ద ప్రాజెక్టుల కోసం ఇళ్ల నుంచి వెళ్లగొట్టబడిన వారిని ఏమంటారు?
+Displaced | నిర్వాసితులు
+Malnourished | పోషకాహార లోపం ఉన్నవారు
+Militarised | సైనికీకరణ
+Assertive | దృఢంగా వ్యక్తీకరించేవారు
+Displaced people are those compelled to leave their homes for big development projects. | పెద్ద అభివృద్ధి ప్రాజెక్టుల కోసం ఇళ్లు వదలాల్సి వచ్చిన వారిని నిర్వాసితులు అంటారు.
+
+Glossary | పదకోశం
+Who is a malnourished person? | పోషకాహార లోపం ఉన్న వ్యక్తి అంటే ఎవరు?
+One who does not get adequate nutrition or food | తగినంత పోషణ లేదా ఆహారం పొందని వ్యక్తి
+One who eats only vegetarian food | శాకాహారం మాత్రమే తినే వ్యక్తి
+One who lives near a river | నది దగ్గర నివసించే వ్యక్తి
+One who is employed in farming | వ్యవసాయంలో పనిచేసే వ్యక్తి
+A malnourished person does not get adequate nutrition or food. | తగినంత పోషణ లేదా ఆహారం అందని వ్యక్తిని పోషకాహార లోపం ఉన్నవారు అంటారు.
+
+Glossary | పదకోశం
+In the caste system, who are considered to be at the lowest end of the hierarchy? | కుల వ్యవస్థలో క్రమానుగత శ్రేణిలో అట్టడుగున ఎవరిని భావిస్తారు?
+Dalits | దళితులు
+Brahmins | బ్రాహ్మణులు
+Merchants | వ్యాపారులు
+Rulers | పాలకులు
+The caste system is hierarchical and Dalits are considered to be at the lowest end. | కుల వ్యవస్థ క్రమానుగతమైనది; అందులో దళితులను అట్టడుగున పరిగణిస్తారు.
+
+Glossary | పదకోశం
+Which poet-saint's verses are quoted saying that every body is born from a bloody womb and impurity lies within? | ప్రతి శరీరం రక్తపు గర్భం నుంచే పుడుతుందని, అపవిత్రత లోపలే ఉందని చెప్పే కవిత ఎవరిది?
+Chokha Mahari | చోఖా మహారి
+Kabir | కబీర్
+Tulsidas | తులసీదాస్
+Mirabai | మీరాబాయి
+The verse quoted is by the Mahari poet Chokha, questioning the idea of bodily purity. | ఈ కవిత మహారి కవి చోఖాది; శారీరక పవిత్రత భావనను ఇది ప్రశ్నిస్తుంది.
+
+Glossary | పదకోశం
+According to the text, through what does pollution, as a tool of caste, occur in Soyrabai's view? | సోయరాబాయి దృష్టిలో కులం ఉపయోగించే అపవిత్రత దేని ద్వారా ఏర్పడుతుంది?
+From within, through thoughts, values and beliefs | లోపల నుంచి, ఆలోచనలు, విలువలు, నమ్మకాల ద్వారా
+Through the type of work done | చేసే పని రకం ద్వారా
+Through the place of birth | పుట్టిన ప్రదేశం ద్వారా
+Through the clothes people wear | ధరించే దుస్తుల ద్వారా
+Pollution arises not from the work done but from within, from one's thoughts, values and beliefs. | అపవిత్రత చేసే పని వల్ల కాదు; లోపల నుంచి, ఆలోచనలు, విలువలు, నమ్మకాల నుంచే వస్తుంది.

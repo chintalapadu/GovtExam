@@ -277,3 +277,6 @@ main > .q + .q { margin-top: 14px; }
 .btn .icon, .crumb .icon, .timer .icon { margin-top: -4px; }
 .opt-t { padding-top: 4px; }
 .run-title small { white-space: nowrap; }
+
+.katex { font-size: 1.05em; }
+.t:has(.katex) { overflow-x: auto; overflow-y: hidden; max-width: 100%; display: inline-block; }
