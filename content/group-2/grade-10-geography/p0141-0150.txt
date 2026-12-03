@@ -1,0 +1,39 @@
+Industrial pollution | పారిశ్రామిక కాలుష్యం
+Every litre of waste water discharged by industry pollutes how much freshwater? | పరిశ్రమ విడుదల చేసే ప్రతి లీటరు వ్యర్థజలం ఎంత మంచినీటిని కలుషితం చేస్తుంది?
+Eight times the quantity | ఎనిమిది రెట్లు
+Two times the quantity | రెండు రెట్లు
+An equal quantity | సమాన పరిమాణం
+A hundred times the quantity | వంద రెట్లు
+Reuse and recycling help reduce this. | పునర్వినియోగం, రీసైక్లింగ్ దీనిని తగ్గిస్తాయి.
+
+Effluent treatment | వ్యర్థజల శుద్ధి
+Which phase of effluent treatment is done by a biological process? | పారిశ్రామిక వ్యర్థజల శుద్ధిలో జీవ ప్రక్రియతో చేసే దశ ఏది?
+Secondary treatment | ద్వితీయ శుద్ధి
+Primary treatment | ప్రాథమిక శుద్ధి
+Screening | జల్లెడ పట్టడం
+Sedimentation | అవక్షేపణ
+Primary treatment uses mechanical means. | ప్రాథమిక శుద్ధి యాంత్రిక పద్ధతుల్లో జరుగుతుంది.
+
+Air pollution | వాయు కాలుష్యం
+Which device fitted to smoke stacks reduces particulate matter? | పొగగొట్టాలకు అమర్చి ధూళి కణాలను తగ్గించే పరికరం ఏది?
+Electrostatic precipitator | ఎలక్ట్రోస్టాటిక్ ప్రెసిపిటేటర్
+Transformer | ట్రాన్స్‌ఫార్మర్
+Turbine | టర్బైన్
+Compressor | కంప్రెసర్
+Fabric filters and scrubbers are others. | ఫ్యాబ్రిక్ ఫిల్టర్లు, స్క్రబ్బర్లు కూడా.
+
+NTPC | ఎన్‌టీపీసీ
+NTPC holds ISO certification for which management system? | ఎన్‌టీపీసీకి ఏ నిర్వహణ వ్యవస్థకు ఐఎస్‌ఓ ధ్రువీకరణ ఉంది?
+Environment Management System 14001 | పర్యావరణ నిర్వహణ వ్యవస్థ 14001
+Quality of Tourism 9000 | పర్యాటక నాణ్యత 9000
+Food Safety 22000 | ఆహార భద్రత 22000
+Road Safety 39001 | రహదారి భద్రత 39001
+NTPC is a major power corporation. | ఎన్‌టీపీసీ ప్రధాన విద్యుత్ సంస్థ.
+
+Noise pollution | శబ్ద కాలుష్యం
+Which of these can be caused by noise pollution? | శబ్ద కాలుష్యం వల్ల కలిగేది ఏది?
+Hearing impairment and raised blood pressure | వినికిడి లోపం, రక్తపోటు పెరగడం
+Soil fertility | నేల సారం పెరగడం
+Better sleep | మంచి నిద్ర
+Cleaner water | శుభ్రమైన నీరు
+It also causes irritation and stress. | చిరాకు, ఒత్తిడి కూడా కలుగుతాయి.
