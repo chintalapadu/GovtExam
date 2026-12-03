@@ -69,3 +69,43 @@ India | భారత్
 Kenya | కెన్యా
 Sudan | సూడాన్
 Low death rates let many reach old age. | మరణ రేటు తక్కువ కావడంతో చాలా మంది వృద్ధాప్యం చేరతారు.
+
+Population pyramid | జనాభా పిరమిడ్
+When the birth rate and death rate are the same, the population: | జననాల రేటు, మరణాల రేటు సమానంగా ఉంటే జనాభా:
+Stays the same | స్థిరంగా ఉంటుంది
+Increases rapidly | వేగంగా పెరుగుతుంది
+Decreases rapidly | వేగంగా తగ్గుతుంది
+Doubles | రెట్టింపవుతుంది
+This is the balance of population. | ఇదే జనాభా సమతుల్యత.
+
+Population pyramid | జనాభా పిరమిడ్
+Which of these countries has gained in numbers through immigration? | వలసల రాక వల్ల జనాభా పెరిగిన దేశం వీటిలో ఏది?
+Australia | ఆస్ట్రేలియా
+Sudan | సూడాన్
+Bangladesh | బంగ్లాదేశ్
+Kenya | కెన్యా
+The USA is another example. | అమెరికా మరో ఉదాహరణ.
+
+Population pyramid | జనాభా పిరమిడ్
+Which country is given as an example of high population growth, where death rates fell but birth rates stayed high? | మరణాల రేటు తగ్గినా జననాల రేటు ఎక్కువగా ఉండి అధిక జనాభా వృద్ధి గల ఉదాహరణ దేశం ఏది?
+Kenya | కెన్యా
+United Kingdom | యునైటెడ్ కింగ్‌డమ్
+Japan | జపాన్
+Australia | ఆస్ట్రేలియా
+Improving health care lowered its death rate. | ఆరోగ్య సేవల మెరుగుదలతో మరణాలు తగ్గాయి.
+
+Population pyramid | జనాభా పిరమిడ్
+Young dependents in a population are those below what age? | జనాభాలో బాల ఆధారితులు ఏ వయస్సులోపు వారు?
+15 years | 15 ఏళ్లు
+10 years | 10 ఏళ్లు
+18 years | 18 ఏళ్లు
+21 years | 21 ఏళ్లు
+Those of working age are the economically active. | పని వయస్సు వారు ఆర్థికంగా క్రియాశీలురు.
+
+Population pyramid | జనాభా పిరమిడ్
+What does the broad younger part of India's population pyramid indicate? | భారత జనాభా పిరమిడ్‌లో వెడల్పైన యువ భాగం దేనిని సూచిస్తుంది?
+A strong and expanding labour force | బలమైన, విస్తరిస్తున్న శ్రామిక శక్తి
+Very low infant survival | చాలా తక్కువ శిశు మనుగడ
+A shrinking population | తగ్గుతున్న జనాభా
+Mostly elderly people | ఎక్కువగా వృద్ధులు
+More infants now survive to adulthood. | ఇప్పుడు ఎక్కువ మంది శిశువులు పెద్దవారవుతున్నారు.

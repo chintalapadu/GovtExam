@@ -109,3 +109,51 @@ Osaka | ఒసాకా
 Pittsburgh | పిట్స్‌బర్గ్
 Dhaka | ఢాకా
 Housing, education and health attract people. | గృహ, విద్య, ఆరోగ్య సౌకర్యాలు ఆకర్షిస్తాయి.
+
+Factors of distribution | విస్తరణ కారకాలు
+South of the Equator compared with north of it has: | భూమధ్యరేఖకు ఉత్తరంతో పోలిస్తే దక్షిణాన:
+Fewer people | తక్కువ మంది ఉన్నారు
+More people | ఎక్కువ మంది ఉన్నారు
+Exactly the same number | సరిగ్గా అంతే సంఖ్య
+No people | ఎవరూ లేరు
+Many more people live north of the Equator. | భూమధ్యరేఖకు ఉత్తరాన చాలా ఎక్కువ మంది నివసిస్తారు.
+
+Factors of distribution | విస్తరణ కారకాలు
+What is the average density of population of the whole world, as per the textbook? | పాఠ్యపుస్తకం ప్రకారం ప్రపంచ సగటు జనసాంద్రత ఎంత?
+51 persons per sq km | చ.కి.మీ.కు 51 మంది
+382 persons per sq km | చ.కి.మీ.కు 382 మంది
+100 persons per sq km | చ.కి.మీ.కు 100 మంది
+17 persons per sq km | చ.కి.మీ.కు 17 మంది
+India's average of 382 is far higher. | భారత సగటు 382 చాలా ఎక్కువ.
+
+Factors of distribution | విస్తరణ కారకాలు
+Which region has the highest density of population? | అత్యధిక జనసాంద్రత గల ప్రాంతం ఏది?
+South Central Asia | దక్షిణ మధ్య ఆసియా
+North America | ఉత్తర అమెరికా
+Oceania | ఓషియానియా
+South America | దక్షిణ అమెరికా
+East and South East Asia comes next. | తర్వాతి స్థానం తూర్పు, ఆగ్నేయ ఆసియాది.
+
+Factors of distribution | విస్తరణ కారకాలు
+Discovery of oil led people to settle in which region? | చమురు కనుగొనడంతో ప్రజలు ఏ ప్రాంతంలో స్థిరపడ్డారు?
+Middle East | మధ్యప్రాచ్యం
+Amazon basin | అమెజాన్ పరీవాహకం
+Antarctica | అంటార్కిటికా
+Himalayas | హిమాలయాలు
+Mineral deposits attract population. | ఖనిజ నిల్వలు జనాభాను ఆకర్షిస్తాయి.
+
+Factors of distribution | విస్తరణ కారకాలు
+In which year did the world's population reach three billion? | ప్రపంచ జనాభా మూడు వందల కోట్లకు ఏ సంవత్సరంలో చేరింది?
+1959 | 1959
+1929 | 1929
+1975 | 1975
+1999 | 1999
+It was one billion in 1804 and six billion in 1999. | 1804లో వంద కోట్లు, 1999లో ఆరు వందల కోట్లు.
+
+Factors of distribution | విస్తరణ కారకాలు
+The birth rate is the number of live births per how many people? | జననాల రేటు అంటే ఎంత మందికి సజీవ జననాల సంఖ్య?
+1,000 | 1,000
+100 | 100
+10,000 | 10,000
+1,00,000 | 1,00,000
+The death rate is also measured per 1,000 people. | మరణాల రేటును కూడా 1,000 మందికి లెక్కిస్తారు.

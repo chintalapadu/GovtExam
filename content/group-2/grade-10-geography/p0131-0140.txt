@@ -85,3 +85,43 @@ Nationalisation | జాతీయీకరణ
 Rationing | రేషనింగ్
 Zamindari abolition | జమీందారీ రద్దు
 Passenger cars and two-wheelers grew. | కార్లు, ద్విచక్ర వాహనాలు పెరిగాయి.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+In which two states are sixty per cent of India's sugar mills located? | భారత చక్కెర మిల్లులలో అరవై శాతం ఏ రెండు రాష్ట్రాలలో ఉన్నాయి?
+Uttar Pradesh and Bihar | ఉత్తరప్రదేశ్, బిహార్
+Kerala and Goa | కేరళ, గోవా
+Rajasthan and Assam | రాజస్థాన్, అస్సాం
+Odisha and Tripura | ఒడిశా, త్రిపుర
+Mills are now tending to shift south and west. | ఇప్పుడు మిల్లులు దక్షిణ, పశ్చిమాలకు మారే ధోరణి ఉంది.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+Which mineral is needed in some quantity to harden steel? | ఉక్కును గట్టిపరచడానికి కొంత పరిమాణంలో ఏ ఖనిజం అవసరం?
+Manganese | మాంగనీస్
+Mica | అభ్రకం
+Gypsum | జిప్సం
+Potash | పొటాష్
+It is used along with iron ore, coking coal and limestone. | ఇనుప ఖనిజం, కోకింగ్ బొగ్గు, సున్నపురాయితో పాటు వాడతారు.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+The fertiliser industry centres mainly on which nitrogenous fertiliser? | ఎరువుల పరిశ్రమ ప్రధానంగా ఏ నత్రజని ఎరువుపై కేంద్రీకృతమైంది?
+Urea | యూరియా
+Potash | పొటాష్
+Gypsum | జిప్సం
+Lime | సున్నం
+It also makes phosphatic and complex fertilisers. | ఫాస్ఫేట్, సంకీర్ణ ఎరువులనూ తయారు చేస్తుంది.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+Which industry is described as its own largest consumer? | తనకు తానే అతి పెద్ద వినియోగదారు అని వర్ణించిన పరిశ్రమ ఏది?
+Chemical industry | రసాయన పరిశ్రమ
+Cement industry | సిమెంట్ పరిశ్రమ
+Sugar industry | చక్కెర పరిశ్రమ
+Jute industry | జనపనార పరిశ్రమ
+Basic chemicals are processed further into other chemicals. | ప్రాథమిక రసాయనాలను మరింత శుద్ధి చేసి ఇతర రసాయనాలు తయారు చేస్తారు.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+Cement plants in Gujarat are strategically located with access to which market? | గుజరాత్‌లోని సిమెంట్ కర్మాగారాలు ఏ మార్కెట్‌కు అందుబాటుగా వ్యూహాత్మకంగా ఉన్నాయి?
+Gulf countries | గల్ఫ్ దేశాలు
+South America | దక్షిణ అమెరికా
+Australia | ఆస్ట్రేలియా
+Scandinavia | స్కాండినేవియా
+Location near export markets helps the industry. | ఎగుమతి మార్కెట్ల సామీప్యం పరిశ్రమకు మేలు చేస్తుంది.

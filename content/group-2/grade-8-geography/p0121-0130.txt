@@ -101,3 +101,51 @@ It had no quality | నాణ్యత లేదు
 Cotton was not grown | పత్తి పండేది కాదు
 It had no buyers earlier | మునుపు కొనేవారు లేరు
 Mill cloth was cheap and good. | మిల్లు వస్త్రం చౌకగా, నాణ్యంగా ఉండేది.
+
+Cotton textiles | నూలు వస్త్రాలు
+The textile industry can be divided on what basis? | వస్త్ర పరిశ్రమను దేని ఆధారంగా విభజించవచ్చు?
+Raw materials used | వాడే ముడి పదార్థాలు
+Colour of cloth | వస్త్రం రంగు
+Size of looms | మగ్గాల పరిమాణం
+Number of owners | యజమానుల సంఖ్య
+Fibres, natural or man-made, are its raw material. | సహజ లేదా కృత్రిమ పీచులే దీని ముడి పదార్థం.
+
+Cotton textiles | నూలు వస్త్రాలు
+Which place was known worldwide for its chintzes? | చింట్జ్ వస్త్రాలకు ప్రపంచ ప్రసిద్ధి పొందిన ప్రాంతం ఏది?
+Masulipatnam | మచిలీపట్నం
+Calicut | కాలికట్
+Dhaka | ఢాకా
+Surat | సూరత్
+Dhaka was known for muslins and Calicut for calicos. | ఢాకా మస్లిన్‌కు, కాలికట్ కాలికోకు ప్రసిద్ధి.
+
+Cotton textiles | నూలు వస్త్రాలు
+Where was the first textile mill in India established in 1818, though it later closed? | 1818లో భారతదేశంలో తొలి వస్త్ర మిల్లు ఎక్కడ స్థాపించారు (తర్వాత మూతపడింది)?
+Fort Gloster near Kolkata | కోల్‌కతా సమీపంలోని ఫోర్ట్ గ్లోస్టర్
+Mumbai | ముంబై
+Ahmedabad | అహ్మదాబాద్
+Kanpur | కాన్పూర్
+The first successful mechanised mill came later in Mumbai in 1854. | తొలి విజయవంతమైన యాంత్రిక మిల్లు 1854లో ముంబైలో వచ్చింది.
+
+Cotton textiles | నూలు వస్త్రాలు
+In which year was the first textile mill of Ahmedabad established? | అహ్మదాబాద్‌లో తొలి వస్త్ర మిల్లు ఏ సంవత్సరంలో స్థాపించారు?
+1861 | 1861
+1854 | 1854
+1818 | 1818
+1907 | 1907
+Ahmedabad soon became India's second largest textile city after Mumbai. | అహ్మదాబాద్ త్వరలోనే ముంబై తర్వాత రెండవ పెద్ద వస్త్ర నగరమైంది.
+
+Cotton textiles | నూలు వస్త్రాలు
+Which is one reason several textile mills of Ahmedabad have closed in recent years? | ఇటీవల అహ్మదాబాద్‌లో పలు వస్త్ర మిల్లులు మూతపడటానికి ఒక కారణం ఏది?
+Machines and technology were not upgraded | యంత్రాలు, సాంకేతికత ఆధునికీకరించలేదు
+The Sabarmati changed into a sea port | సబర్మతి సముద్ర రేవుగా మారింది
+Cotton stopped growing in India | భారత్‌లో పత్తి సాగు ఆగిపోయింది
+The railways were removed | రైల్వేలు తొలగించారు
+The rise of new textile centres is the other reason. | కొత్త వస్త్ర కేంద్రాల ఆవిర్భావం మరో కారణం.
+
+Cotton textiles | నూలు వస్త్రాలు
+From which of these countries does Osaka import cotton? | ఒసాకా వీటిలో ఏ దేశం నుండి పత్తి దిగుమతి చేసుకుంటుంది?
+Egypt | ఈజిప్ట్
+Norway | నార్వే
+Iceland | ఐస్‌లాండ్
+New Zealand | న్యూజిలాండ్
+Cotton comes from Egypt, India, China and the USA. | ఈజిప్ట్, భారత్, చైనా, అమెరికా నుండి పత్తి వస్తుంది.

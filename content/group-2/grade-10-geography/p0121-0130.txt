@@ -69,3 +69,43 @@ One-fourth | పావు వంతు
 Half | సగం
 One-tenth | పదో వంతు
 The mills, however, remained in India. | అయితే మిల్లులు భారత్‌లోనే ఉన్నాయి.
+
+Jute textiles | జనపనార పరిశ్రమ
+Which sector do manufacturing industries belong to? | తయారీ పరిశ్రమలు ఏ రంగానికి చెందినవి?
+Secondary | ద్వితీయ
+Primary | ప్రాథమిక
+Tertiary | తృతీయ
+Quaternary | చతుర్థ
+Primary materials are made into finished goods in this sector. | ఈ రంగంలో ప్రాథమిక పదార్థాలు తుది వస్తువులుగా మారతాయి.
+
+Jute textiles | జనపనార పరిశ్రమ
+Sugar is manufactured from which raw material? | చక్కెర ఏ ముడి పదార్థం నుండి తయారవుతుంది?
+Sugarcane | చెరకు
+Bauxite | బాక్సైట్
+Wood | కలప
+Yarn | నూలు
+Paper similarly comes from wood and aluminium from bauxite. | అలాగే కాగితం కలప నుండి, అల్యూమినియం బాక్సైట్ నుండి వస్తాయి.
+
+Jute textiles | జనపనార పరిశ్రమ
+Which of these is an agro-based industry? | వీటిలో వ్యవసాయ ఆధారిత పరిశ్రమ ఏది?
+Jute textiles | జనపనార వస్త్రాలు
+Aluminium smelting | అల్యూమినియం కరిగింపు
+Machine tools | యంత్ర పరికరాలు
+Petrochemicals | పెట్రోరసాయనాలు
+Cotton, jute, silk, sugar and edible oil use farm raw materials. | పత్తి, జనపనార, పట్టు, చక్కెర, వంటనూనె వ్యవసాయ ముడి పదార్థాలు వాడతాయి.
+
+Jute textiles | జనపనార పరిశ్రమ
+India is the largest producer of which of these? | వీటిలో దేని ఉత్పత్తిలో భారత్ ప్రథమ స్థానంలో ఉంది?
+Raw jute and jute goods | ముడి జనపనార, జనపనార వస్తువులు
+Potash | పొటాష్
+Newsprint | న్యూస్‌ప్రింట్
+Tin | తగరం
+As an exporter it stands second after Bangladesh. | ఎగుమతిలో బంగ్లాదేశ్ తర్వాత రెండవ స్థానం.
+
+Jute textiles | జనపనార పరిశ్రమ
+Along the banks of which river are most jute mills located? | ఎక్కువ జనపనార మిల్లులు ఏ నది ఒడ్డున ఉన్నాయి?
+Hugli | హుగ్లీ
+Sabarmati | సబర్మతి
+Godavari | గోదావరి
+Narmada | నర్మద
+They form a narrow belt in West Bengal. | పశ్చిమ బెంగాల్‌లో ఇవి ఇరుకైన పట్టీగా ఉన్నాయి.
