@@ -1,5 +1,5 @@
 Union and State lists | కేంద్ర, రాష్ట్ర జాబితాలు
-Under which list did the Constitution place forests and agriculture, according to the textbook? | పాఠ్యపుస్తకం ప్రకారం అడవులు, వ్యవసాయాన్ని రాజ్యాంగం ఏ జాబితాలో చేర్చింది?
+Under which list are forests placed? | అడవులు ఏ జాబితాలో ఉన్నాయి?
 Concurrent List | ఉమ్మడి జాబితా
 Union List | కేంద్ర జాబితా
 State List | రాష్ట్ర జాబితా
@@ -31,8 +31,8 @@ Neelam Sanjiva Reddy | నీలం సంజీవరెడ్డి
 He was a veteran Gandhian. | ఆయన సీనియర్ గాంధేయవాది.
 
 Linguistic states | భాషా రాష్ట్రాలు
-In which year did the States Reorganisation Commission submit its report, as given in the textbook? | పాఠ్యపుస్తకం ప్రకారం రాష్ట్ర పునర్వ్యవస్థీకరణ కమిషన్ ఏ సంవత్సరంలో నివేదిక ఇచ్చింది?
-1956 | 1956
+In which year did the States Reorganisation Commission submit its report? | రాష్ట్ర పునర్వ్యవస్థీకరణ కమిషన్ ఏ సంవత్సరంలో నివేదిక ఇచ్చింది?
+1955 | 1955
 1953 | 1953
 1960 | 1960
 1966 | 1966

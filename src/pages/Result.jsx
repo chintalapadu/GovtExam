@@ -33,9 +33,10 @@ function Inner({ test }) {
   const groups = new Map()
   if (questions) {
     const byKey = new Map(questions.map((q) => [`${q.s}/${q.i}`, q]))
-    rows = test.items.map(([s, i], n) => {
+    rows = test.items.flatMap(([s, i], n) => {
       const q = byKey.get(`${s}/${i}`)
       const chosen = test.answers[n]
+      if (!q) return [] // replaced since the test was taken
       return { n, q, chosen, state: chosen === undefined ? 'skipped' : chosen === q.a ? 'right' : 'wrong' }
     })
     for (const r of rows) {
@@ -89,6 +90,7 @@ function Inner({ test }) {
       </div>
       {error ? <LoadError retry={retry} /> : !questions ? <Loading /> : (
         <>
+          {rows.length < total && <p className="muted">{total - rows.length} questions from this test have since been replaced and are not shown.</p>}
           {!list.length && <p className="muted">No questions here.</p>}
           {list.slice(0, limit).map((r) => (
             <Question key={r.n} q={r.q} label={`Q${r.n + 1}`} lang={lang} chosen={r.chosen} reveal

@@ -66,7 +66,11 @@ function replaceFiller(rows) {
     /^The (text|passage) /.test(q.e)
   const dir = path.join(root, 'content', 'group-2')
   if (!fs.existsSync(dir)) return
-  let nextId = 100000
+  // Saved progress is keyed by id, so an id must not move when other files are added.
+  // Class 8 History came first and keeps its running numbers; other books number by page range.
+  const bases = ['grade-8-geography', 'grade-8-politics', 'grade-9-economics', 'grade-10-history',
+    'grade-10-geography', 'grade-10-politics', 'grade-10-economics', 'ap-geography-supplement']
+  let historyId = 100000
   for (const section of fs.readdirSync(dir).sort()) {
     for (const file of fs.readdirSync(path.join(dir, section)).sort()) {
       const [, from, to] = file.match(/^p([0-9]+)-([0-9]+)[.]txt$/)
@@ -79,13 +83,15 @@ function replaceFiller(rows) {
         else if (!l.startsWith('#')) blocks.at(-1).push(l)
       }
       const added = blocks.filter((x) => x.length)
-        .map((lines) => {
+        .map((lines, n) => {
           const pairs = lines.map((l) => l.split(' | '))
           if (pairs.length !== 7 || pairs.some((x) => x.length !== 2)) throw new Error(`Bad block in ${section}/${file}: ${lines[1]}`)
           const [topic, q, ...rest] = pairs
           const options = rest.slice(0, 4)
           if (new Set(options.map((o) => o[0])).size !== 4) throw new Error(`Repeated option: ${q[0]}`)
-          const id = nextId++
+          const base = bases.indexOf(section)
+          if (base < 0 && section !== 'grade-8-history') throw new Error(`No id range for ${section}`)
+          const id = base < 0 ? historyId++ : (base + 1) * 1000000 + +from * 100 + n
           const answer = (id * 7 + Math.floor(id / 4)) % 4 // the file lists the right option first
           const placed = options.slice(1)
           placed.splice(answer, 0, options[0])

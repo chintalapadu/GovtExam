@@ -34,7 +34,9 @@ function Runner({ t, leaving }) {
   const [failed, setFailed] = useState(false)
   const leftRef = useRef(t.left)
   const busy = useRef(false)
-  const ready = !!questions
+  // A content update can remove questions that an older test still lists.
+  const outdated = !!questions && t.items.some(([s, i]) => !questions.some((q) => q.s === s && q.i === i))
+  const ready = !!questions && !outdated
 
   const submit = useCallback(async () => {
     if (busy.current) return
@@ -112,6 +114,14 @@ function Runner({ t, leaving }) {
   }, [ready, t.paused, t.at, ask, choose, go])
 
   if (error) return <LoadError retry={retry} />
+  if (outdated) {
+    return (
+      <Empty title="This test is out of date"
+        action={<button className="btn" onClick={() => { leaving.current = true; navigate(`/paper/${bank.id}`, { replace: true }); setActive(null) }}>Delete it and start again</button>}>
+        Some of its questions have since been replaced.
+      </Empty>
+    )
+  }
   if (!ready) return <Loading />
 
   const [secId, qId] = t.items[t.at]
