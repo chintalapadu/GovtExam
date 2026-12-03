@@ -1,10 +1,10 @@
 # Govt Exam Practice
 
-A React app for students preparing for government exams. It has 19,297 questions in 7 papers. Two papers are in English and Telugu.
+A React app for students preparing for government exams. It has 19,308 questions in 7 papers. Two papers are in English and Telugu.
 
 | Paper | Questions |
 | --- | --- |
-| Group 2 (English and Telugu) | 6,547 |
+| Group 2 (English and Telugu) | 6,558 |
 | History & Geography GK | 5,000 |
 | Parmar GK | 4,000 |
 | UGC NET History, Paper II | 1,500 |
