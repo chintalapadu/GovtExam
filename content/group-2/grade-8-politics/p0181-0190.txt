@@ -77,3 +77,27 @@ Economically richest | ఆర్థికంగా అత్యంత సంప�
 Living only in hills | కొండల్లో మాత్రమే నివసించే
 Without any language | భాష లేని
 The idea also involves power and access to resources. | ఈ భావనలో అధికారం, వనరుల అందుబాటు కూడా ఉన్నాయి.
+
+Adivasis | ఆదివాసీలు
+Which religion emerged as very important in modern Adivasi history after nineteenth century conversions? | 19వ శతాబ్ది మతమార్పిడుల తర్వాత ఆధునిక ఆదివాసీ చరిత్రలో ముఖ్యమైన మతం ఏది?
+Christianity | క్రైస్తవం
+Jainism | జైనం
+Sikhism | సిక్కు మతం
+Zoroastrianism | జొరాస్ట్రియన్ మతం
+Substantial numbers converted then. | అప్పుడు గణనీయ సంఖ్యలో మతం మారారు.
+
+Forests | అడవులు
+Which animals from the forests were the mainstay of imperial armies? | అడవుల నుంచి వచ్చి సామ్రాజ్య సైన్యాలకు ప్రధాన ఆధారంగా నిలిచిన జంతువులు ఏవి?
+Elephants | ఏనుగులు
+Camels | ఒంటెలు
+Yaks | జడల బర్రెలు
+Deer | జింకలు
+Forests supplied timber and metals too. | అడవులు కలప, లోహాలు కూడా అందించాయి.
+
+Displacement | నిర్వాసనం
+Besides mines, what else has submerged huge tracts of tribal land? | గనులతో పాటు విస్తారమైన గిరిజన భూములను ముంచినది ఏది?
+Dams | ఆనకట్టలు
+Highways | రహదారులు
+Airports | విమానాశ్రయాలు
+Schools | పాఠశాలలు
+Hundreds of dams were built after Independence. | స్వాతంత్ర్యానంతరం వందలాది ఆనకట్టలు కట్టారు.

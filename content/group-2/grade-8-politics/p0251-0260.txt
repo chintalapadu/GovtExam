@@ -61,3 +61,19 @@ Longer working hours | ఎక్కువ పని గంటలు
 Locked doors | తాళం వేసిన తలుపులు
 Hiring children | పిల్లలను పనిలో పెట్టుకోవడం
 Machinery must also function properly. | యంత్రాలు కూడా సరిగా పనిచేయాలి.
+
+Basic needs | మౌలిక అవసరాలు
+Which of these is listed among basic needs? | మౌలిక అవసరాల్లో పేర్కొన్నది ఏది?
+Shelter | నివాసం
+Jewellery | ఆభరణాలు
+Foreign travel | విదేశీ ప్రయాణం
+Cinema | సినిమా
+Food, water, sanitation, health and education are others. | ఆహారం, నీరు, పారిశుద్ధ్యం, ఆరోగ్యం, విద్య కూడా.
+
+Glossary | పదకోశం
+Companies promoted and owned by individuals or groups are called what? | వ్యక్తులు లేదా సమూహాలు స్థాపించి యాజమాన్యం వహించే కంపెనీలను ఏమంటారు?
+Private companies | ప్రైవేటు కంపెనీలు
+Government companies | ప్రభుత్వ కంపెనీలు
+Cooperatives | సహకార సంఘాలు
+Municipal boards | మున్సిపల్ బోర్డులు
+Tata Steel is the example. | టాటా స్టీల్ ఉదాహరణ.

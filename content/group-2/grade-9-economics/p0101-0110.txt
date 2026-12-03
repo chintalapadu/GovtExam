@@ -85,3 +85,19 @@ Revamped Public Distribution System | పునరుద్ధరించిన
 Antyodaya Anna Yojana | అంత్యోదయ అన్న యోజన
 Annapurna Scheme | అన్నపూర్ణ పథకం
 Differential prices began with it. | భిన్న ధరల విధానం దీనితో మొదలైంది.
+
+Hunger | ఆకలి
+Chronic hunger results from diets that are persistently what? | దీర్ఘకాలిక ఆకలి నిరంతరం ఎలాంటి ఆహారం వల్ల వస్తుంది?
+Inadequate in quantity or quality | పరిమాణంలో లేదా నాణ్యతలో సరిపోని
+Too expensive to digest | జీర్ణం కాని
+Rich in protein | ప్రొటీన్లు అధికంగా ఉన్న
+Imported | దిగుమతి చేసిన
+It is one of two dimensions of hunger. | ఆకలి రెండు కోణాల్లో ఇది ఒకటి.
+
+Food insecure groups | ఆహార అభద్రత వర్గాలు
+Which of these states is named as having a large number of food insecure people? | ఆహార అభద్రత గల ప్రజలు ఎక్కువగా ఉన్న రాష్ట్రంగా పేర్కొన్నది ఏది?
+Bihar | బిహార్
+Punjab | పంజాబ్
+Kerala | కేరళ
+Goa | గోవా
+Jharkhand and Odisha are also named. | ఝార్ఖండ్, ఒడిశా కూడా పేర్కొన్నారు.

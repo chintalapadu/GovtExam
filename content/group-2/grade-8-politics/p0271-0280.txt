@@ -69,3 +69,19 @@ Wage | వేతనం
 Revenue | ఆదాయం
 Subsidy | రాయితీ
 It aims at modernisation and growth in production. | ఇది ఆధునికీకరణ, ఉత్పత్తి వృద్ధి కోసం.
+
+Environment | పర్యావరణం
+What has recent research said about the middle class concern for environment? | పర్యావరణంపై మధ్యతరగతి శ్రద్ధ గురించి ఇటీవలి పరిశోధన ఏమి చెప్పింది?
+It is often at the expense of the poor | అది తరచూ పేదలకు నష్టం కలిగిస్తోంది
+It helps only the poor | పేదలకే మేలు చేస్తోంది
+It does not exist | అలాంటి శ్రద్ధే లేదు
+It ignores cities | నగరాలను పట్టించుకోదు
+Slum clearance for beautification is an example. | సుందరీకరణ పేరుతో మురికివాడల తొలగింపు ఉదాహరణ.
+
+Glossary | పదకోశం
+An association of workers that negotiates with the employer is called what? | యజమానితో బేరమాడే కార్మికుల సంఘాన్ని ఏమంటారు?
+Workers' union | కార్మిక సంఘం
+Consumer forum | వినియోగదారు ఫోరం
+Cooperative bank | సహకార బ్యాంకు
+Company board | కంపెనీ బోర్డు
+It bargains on wages and safety. | వేతనాలు, భద్రతపై చర్చిస్తుంది.

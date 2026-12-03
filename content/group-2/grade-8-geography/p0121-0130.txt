@@ -77,3 +77,27 @@ Cotton loses most of its weight | పత్తి బరువు చాలా �
 Machines are no longer needed | యంత్రాలు అవసరం లేదు
 Ports were closed | ఓడరేవులు మూతపడ్డాయి
 Raw cotton is also not a weight-losing material. | ముడి పత్తి బరువు కోల్పోయే పదార్థం కాదు.
+
+Textile industry | వస్త్ర పరిశ్రమ
+Which of these is a natural fibre? | కింది వాటిలో సహజ పీచు ఏది?
+Wool | ఉన్ని
+Nylon | నైలాన్
+Polyester | పాలిస్టర్
+Acrylic | అక్రిలిక్
+Silk, cotton, linen and jute are also natural. | పట్టు, పత్తి, నార, జనుము కూడా సహజమే.
+
+Cotton textiles | నూలు వస్త్రాలు
+In which country did power looms first help the cotton textile industry grow in the 18th century? | 18వ శతాబ్దిలో పవర్ లూమ్‌లు మొదట ఏ దేశ నూలు పరిశ్రమ వృద్ధికి తోడ్పడ్డాయి?
+Britain | బ్రిటన్
+India | భారత్
+Japan | జపాన్
+China | చైనా
+It later spread elsewhere. | తర్వాత ఇతర ప్రాంతాలకు విస్తరించింది.
+
+Cotton textiles | నూలు వస్త్రాలు
+Why did Indian hand-woven cotton lose out to Western mills? | భారత చేనేత పశ్చిమ మిల్లుల ముందు ఎందుకు నిలవలేకపోయింది?
+It was expensive and time consuming | అది ఖరీదైనది, ఎక్కువ సమయం పట్టేది
+It had no quality | నాణ్యత లేదు
+Cotton was not grown | పత్తి పండేది కాదు
+It had no buyers earlier | మునుపు కొనేవారు లేరు
+Mill cloth was cheap and good. | మిల్లు వస్త్రం చౌకగా, నాణ్యంగా ఉండేది.

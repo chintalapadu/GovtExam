@@ -53,3 +53,27 @@ Census | జనగణన
 Petition | పిటిషన్
 Custom | ఆచారం
 Governments, schools and companies have policies. | ప్రభుత్వాలు, పాఠశాలలు, కంపెనీలకు విధానాలు ఉంటాయి.
+
+Glossary | పదకోశం
+To be dispossessed means what? | డిస్‌పొసెస్డ్ కావడం అంటే ఏమిటి?
+To have to give up ownership or authority | యాజమాన్యం లేదా అధికారం వదులుకోవాల్సి రావడం
+To gain property | ఆస్తి పొందడం
+To be elected | ఎన్నిక కావడం
+To get a certificate | ధ్రువపత్రం పొందడం
+Possess means to own something. | పొసెస్ అంటే కలిగి ఉండటం.
+
+Public facilities | ప్రజా సౌకర్యాలు
+Which public facility is used as the main example to discuss public facilities? | ప్రజా సౌకర్యాలను చర్చించడానికి ప్రధాన ఉదాహరణగా తీసుకున్నది ఏది?
+Water | నీరు
+Telephone | టెలిఫోన్
+Airlines | విమానయానం
+Cinema | సినిమా
+The chapter stresses equal availability and affordability. | సమాన అందుబాటు, భరించగల ధరను అధ్యాయం నొక్కి చెబుతుంది.
+
+Water in Chennai | చెన్నైలో నీరు
+About how much does Subramanian spend each month buying water from tankers? | సుబ్రమణియన్ ట్యాంకర్ నీటికి నెలకు సుమారు ఎంత ఖర్చు చేస్తారు?
+Rs 500 to 600 | రూ. 500 నుంచి 600
+Rs 50 to 60 | రూ. 50 నుంచి 60
+Rs 2,000 to 3,000 | రూ. 2,000 నుంచి 3,000
+Nothing | ఏమీ లేదు
+Borewell water there is brackish. | అక్కడి బోరు నీరు ఉప్పగా ఉంటుంది.

@@ -85,3 +85,27 @@ Birth rate | జననాల రేటు
 Dependency ratio | ఆధారిత నిష్పత్తి
 Literacy rate | అక్షరాస్యత రేటు
 It is defined in the chapter glossary. | అధ్యాయ పదకోశంలో నిర్వచించారు.
+
+Population distribution | జనాభా విస్తరణ
+Sixty per cent of the world's people live in how many countries? | ప్రపంచ ప్రజల్లో 60 శాతం మంది ఎన్ని దేశాల్లో నివసిస్తున్నారు?
+10 | 10
+2 | 2
+50 | 50
+100 | 100
+All of them have over 100 million people. | వాటన్నింటిలో 10 కోట్లకు పైగా జనాభా ఉంది.
+
+Factors of distribution | విస్తరణ కారకాలు
+Why do people prefer plains to mountains? | ప్రజలు పర్వతాల కంటే మైదానాలను ఎందుకు ఇష్టపడతారు?
+They suit farming, industry and services | అవి వ్యవసాయం, పరిశ్రమ, సేవలకు అనుకూలం
+They are colder | అవి చల్లగా ఉంటాయి
+They have no rivers | నదులు ఉండవు
+They are higher | ఎత్తుగా ఉంటాయి
+The Ganga plains are densely populated. | గంగా మైదానం దట్టమైన జనాభాగలది.
+
+Factors of distribution | విస్తరణ కారకాలు
+Which city is given as an example of density due to good social facilities? | మంచి సామాజిక సౌకర్యాల వల్ల జనసాంద్రతకు ఉదాహరణగా చెప్పిన నగరం ఏది?
+Pune | పుణే
+Osaka | ఒసాకా
+Pittsburgh | పిట్స్‌బర్గ్
+Dhaka | ఢాకా
+Housing, education and health attract people. | గృహ, విద్య, ఆరోగ్య సౌకర్యాలు ఆకర్షిస్తాయి.
