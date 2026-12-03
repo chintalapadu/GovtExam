@@ -61,3 +61,43 @@ Only multinational companies | బహుళజాతి సంస్థలతో
 Developed countries only | అభివృద్ధి చెందిన దేశాలతో మాత్రమే
 Private banks | ప్రైవేటు బ్యాంకులతో
 It can also negotiate for fairer rules. | న్యాయమైన నియమాల కోసం చర్చలు కూడా జరపవచ్చు.
+
+Special Economic Zones | ప్రత్యేక ఆర్థిక మండళ్లు
+Besides setting up SEZs, what has the government allowed to attract foreign investment? | సెజ్‌లతో పాటు విదేశీ పెట్టుబడుల కోసం ప్రభుత్వం దేనిని అనుమతించింది?
+Flexibility in labour laws | కార్మిక చట్టాల్లో సడలింపు
+Ban on imports | దిగుమతుల నిషేధం
+Higher income tax on workers | కార్మికులపై అధిక పన్ను
+Closure of banks | బ్యాంకుల మూసివేత
+Companies hire workers for short periods. | కంపెనీలు స్వల్పకాలానికి కార్మికులను తీసుకుంటాయి.
+
+Indian MNCs | భారతీయ బహుళజాతి సంస్థలు
+Which Indian company named as an emerging multinational makes automobiles? | బహుళజాతి సంస్థగా ఎదిగిన, వాహనాలు తయారుచేసే భారతీయ కంపెనీ ఏది?
+Tata Motors | టాటా మోటార్స్
+Infosys | ఇన్ఫోసిస్
+Ranbaxy | రాన్‌బాక్సీ
+Asian Paints | ఏషియన్ పెయింట్స్
+Globalisation helped some Indian firms spread worldwide. | ప్రపంచీకరణ కొన్ని భారతీయ సంస్థలు విస్తరించడానికి తోడ్పడింది.
+
+Services | సేవలు
+Which of these services is now done cheaply in India and exported to developed countries? | భారత్‌లో చౌకగా చేసి అభివృద్ధి చెందిన దేశాలకు ఎగుమతి చేస్తున్న సేవ ఏది?
+Data entry | డేటా ఎంట్రీ
+Road laying | రోడ్లు వేయడం
+Crop harvesting | పంట కోత
+House painting | ఇళ్లకు రంగులు
+Accounting and engineering services are others. | అకౌంటింగ్, ఇంజినీరింగ్ సేవలు కూడా.
+
+Workers | కార్మికులు
+In the garment export industry, who is described as making large profits from the competition? | దుస్తుల ఎగుమతి పరిశ్రమలో పోటీ వల్ల భారీ లాభాలు పొందుతున్నవారు ఎవరు?
+Multinational companies | బహుళజాతి సంస్థలు
+Temporary workers | తాత్కాలిక కార్మికులు
+Cotton farm labourers | పత్తి పొలాల కూలీలు
+Local consumers only | స్థానిక వినియోగదారులు మాత్రమే
+Workers are denied their fair share. | కార్మికులకు న్యాయమైన వాటా దక్కడం లేదు.
+
+Fair globalisation | న్యాయమైన ప్రపంచీకరణ
+What would fair globalisation do? | న్యాయమైన ప్రపంచీకరణ ఏమి చేస్తుంది?
+Create opportunities for all and share benefits better | అందరికీ అవకాశాలు కల్పించి ప్రయోజనాలను మెరుగ్గా పంచుతుంది
+Help only the powerful | శక్తిమంతులకే సహాయపడుతుంది
+End all foreign trade | విదేశీ వాణిజ్యాన్ని పూర్తిగా ఆపుతుంది
+Remove all labour laws | కార్మిక చట్టాలన్నీ తొలగిస్తుంది
+The government can play a major role. | ప్రభుత్వం ప్రధాన పాత్ర పోషించగలదు.

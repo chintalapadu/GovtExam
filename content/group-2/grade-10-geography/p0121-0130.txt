@@ -37,3 +37,35 @@ Bihar, Assam and Odisha | బిహార్, అస్సాం, ఒడిశ�
 Kerala, Goa and Sikkim | కేరళ, గోవా, సిక్కిం
 Punjab, Haryana and Rajasthan | పంజాబ్, హరియాణా, రాజస్థాన్
 Weaving is highly decentralised. | నేత బాగా వికేంద్రీకృతమైంది.
+
+Importance of manufacturing | తయారీ రంగ ప్రాధాన్యం
+The economic strength of a country is measured by the development of what? | దేశ ఆర్థిక బలాన్ని దేని అభివృద్ధితో కొలుస్తారు?
+Manufacturing industries | తయారీ పరిశ్రమలు
+Forests | అడవులు
+Deserts | ఎడారులు
+Fisheries alone | చేపల పెంపకం మాత్రమే
+Agriculture and industry move hand in hand. | వ్యవసాయం, పరిశ్రమ కలిసి సాగుతాయి.
+
+Agro-industries | వ్యవసాయాధారిత పరిశ్రమలు
+Which of these do industries sell to farmers? | పరిశ్రమలు రైతులకు అమ్మే వాటిలో ఒకటి ఏది?
+Irrigation pumps | నీటిపారుదల పంపులు
+Raw cotton | ముడి పత్తి
+Sugarcane | చెరకు
+Raw jute | ముడి జనపనార
+Fertilisers and pesticides are also sold. | ఎరువులు, పురుగుమందులు కూడా అమ్ముతారు.
+
+Cotton textiles | నూలు వస్త్రాలు
+Why does Indian weaving supply low quality fabric despite world class spinning? | నూలు వడకడం ప్రపంచస్థాయిదైనా భారత నేత తక్కువ నాణ్యత వస్త్రం ఎందుకు ఇస్తుంది?
+It cannot use much of the high quality yarn | నాణ్యమైన నూలును ఎక్కువగా వినియోగించలేకపోతుంది
+No yarn is produced | నూలు ఉత్పత్తి లేదు
+There are no weavers | నేతకారులు లేరు
+Cotton is not grown | పత్తి పండదు
+Weaving is done by handloom, powerloom and mills. | నేత చేనేత, పవర్‌లూమ్, మిల్లుల్లో జరుగుతుంది.
+
+Jute textiles | జనపనార పరిశ్రమ
+After Partition, about how much of the jute producing area went to East Pakistan? | దేశ విభజన తర్వాత జనపనార పండే ప్రాంతంలో ఎంత భాగం తూర్పు పాకిస్తాన్‌కు వెళ్లింది?
+Three-fourths | మూడు వంతులు
+One-fourth | పావు వంతు
+Half | సగం
+One-tenth | పదో వంతు
+The mills, however, remained in India. | అయితే మిల్లులు భారత్‌లోనే ఉన్నాయి.

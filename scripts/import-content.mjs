@@ -71,6 +71,8 @@ function replaceFiller(rows) {
   const bases = ['grade-8-geography', 'grade-8-politics', 'grade-9-economics', 'grade-10-history',
     'grade-10-geography', 'grade-10-politics', 'grade-10-economics', 'ap-geography-supplement']
   let historyId = 100000
+  // How many questions each history file had at first. Ones appended later number by page range instead.
+  const firstHistory = { 171: 11, 181: 11, 191: 7, 201: 10, 211: 9, 221: 7, 231: 7, 241: 7, 251: 8, 261: 6, 271: 6, 281: 5, 291: 2 }
   for (const section of fs.readdirSync(dir).sort()) {
     for (const file of fs.readdirSync(path.join(dir, section)).sort()) {
       const [, from, to] = file.match(/^p([0-9]+)-([0-9]+)[.]txt$/)
@@ -91,7 +93,8 @@ function replaceFiller(rows) {
           if (new Set(options.map((o) => o[0])).size !== 4) throw new Error(`Repeated option: ${q[0]}`)
           const base = bases.indexOf(section)
           if (base < 0 && section !== 'grade-8-history') throw new Error(`No id range for ${section}`)
-          const id = base < 0 ? historyId++ : (base + 1) * 1000000 + +from * 100 + n
+          const id = base >= 0 ? (base + 1) * 1000000 + +from * 100 + n
+            : n < firstHistory[+from] ? historyId++ : 9000000 + +from * 100 + n
           const answer = (id * 7 + Math.floor(id / 4)) % 4 // the file lists the right option first
           const placed = options.slice(1)
           placed.splice(answer, 0, options[0])

@@ -37,3 +37,19 @@ Soil fertility | నేల సారం పెరగడం
 Better sleep | మంచి నిద్ర
 Cleaner water | శుభ్రమైన నీరు
 It also causes irritation and stress. | చిరాకు, ఒత్తిడి కూడా కలుగుతాయి.
+
+Effluent treatment | వ్యర్థజల శుద్ధి
+Screening, grinding and sedimentation belong to which stage of effluent treatment? | జల్లెడ, నూరడం, అవక్షేపణ వ్యర్థజల శుద్ధిలో ఏ దశకు చెందుతాయి?
+Primary | ప్రాథమిక
+Secondary | ద్వితీయ
+Tertiary | తృతీయ
+Recycling only | పునర్వినియోగం మాత్రమే
+These are mechanical means. | ఇవి యాంత్రిక పద్ధతులు.
+
+Industrial pollution | పారిశ్రామిక కాలుష్యం
+Which is a suggested way to reduce industrial pollution of fresh water? | పరిశ్రమల వల్ల మంచినీటి కాలుష్యం తగ్గించడానికి సూచన ఏది?
+Reusing and recycling water in successive stages | వరుస దశల్లో నీటిని పునర్వినియోగించడం
+Releasing hot water into rivers | వేడినీటిని నదుల్లోకి వదలడం
+Overdrawing groundwater | భూగర్భ జలాలను అధికంగా తోడటం
+Dumping effluents untreated | శుద్ధి చేయకుండా వదలడం
+Rainwater harvesting is also suggested. | వర్షపునీటి సంరక్షణ కూడా సూచించారు.

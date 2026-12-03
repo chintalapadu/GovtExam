@@ -53,3 +53,35 @@ Of the more than 2000 consumer groups in India, about how many are well organise
 1,000 | 1,000
 5 to 6 | 5 నుంచి 6
 The textbook notes the progress and its limits. | పాఠ్యపుస్తకం పురోగతిని, పరిమితులను పేర్కొంది.
+
+Redressal machinery | పరిష్కార యంత్రాంగం
+Must a consumer engage a lawyer to file a complaint before a consumer forum? | వినియోగదారు ఫోరంలో ఫిర్యాదుకు న్యాయవాదిని తప్పక పెట్టుకోవాలా?
+No, it can be filed with or without lawyers | అవసరం లేదు, న్యాయవాదితో లేదా లేకుండా వేయవచ్చు
+Yes, always | అవును, ఎల్లప్పుడూ
+Only companies may file | కంపెనీలే వేయగలవు
+Only the government may file | ప్రభుత్వమే వేయగలదు
+The system is meant to be easy to use. | ఈ వ్యవస్థ సులభంగా ఉండాలని ఉద్దేశం.
+
+Case study | ఉదంతం
+In the case study, Prakash's complaint was about what? | ఉదంతంలో ప్రకాశ్ ఫిర్యాదు దేని గురించి?
+A money order that did not reach his daughter | కూతురికి చేరని మనీ ఆర్డర్
+A defective television | లోపభూయిష్ట టీవీ
+Adulterated oil | కల్తీ నూనె
+Wrong electricity bill | తప్పుడు విద్యుత్ బిల్లు
+He had sent it for her marriage. | ఆమె పెళ్లి కోసం పంపాడు.
+
+Quality marks | నాణ్యతా చిహ్నాలు
+Is it compulsory for all producers to follow quality certification standards? | ఉత్పత్తిదారులందరూ నాణ్యతా ధ్రువీకరణ ప్రమాణాలు తప్పక పాటించాలా?
+No, only for certain products | కాదు, కొన్ని ఉత్పత్తులకే
+Yes, for every product | అవును, ప్రతి ఉత్పత్తికీ
+Only for imported goods | దిగుమతి వస్తువులకే
+Only for clothes | దుస్తులకే
+It is mandatory where health and safety are affected. | ఆరోగ్యం, భద్రతకు సంబంధించిన వాటికి తప్పనిసరి.
+
+Consumer redressal | వినియోగదారు పరిహారం
+Which problem of the consumer redressal process is mentioned? | వినియోగదారు పరిష్కార ప్రక్రియలో పేర్కొన్న సమస్య ఏది?
+It is becoming cumbersome, expensive and time consuming | ఇది క్లిష్టంగా, ఖరీదుగా, కాలయాపనగా మారుతోంది
+It is too quick | చాలా వేగంగా ఉంది
+It is free of paperwork | కాగితాల పని లేదు
+It is closed to individuals | వ్యక్తులకు అవకాశం లేదు
+Consumers often need lawyers. | తరచూ న్యాయవాదులు అవసరమవుతారు.

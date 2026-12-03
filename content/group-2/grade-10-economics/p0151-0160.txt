@@ -21,3 +21,19 @@ When there are many producers | ఉత్పత్తిదారులు చ�
 When prices are printed | ధరలు ముద్రించినప్పుడు
 When consumers are organised | వినియోగదారులు సంఘటితంగా ఉన్నప్పుడు
 Large companies can then manipulate the market. | అప్పుడు పెద్ద కంపెనీలు మార్కెట్‌ను తమకు అనుకూలంగా మార్చగలవు.
+
+Rules and regulations | నియమ నిబంధనలు
+Which problem of informal-sector borrowers is given to show why rules are needed? | నియమాలు ఎందుకు అవసరమో చూపడానికి చెప్పిన అసంఘటిత రంగ రుణగ్రస్తుల సమస్య ఏది?
+Being forced to sell produce cheaply for a timely loan | సకాలంలో అప్పు కోసం పంటను చౌకగా అమ్మాల్సి రావడం
+Getting loans without interest | వడ్డీ లేని రుణాలు రావడం
+Too many bank branches | బ్యాంకు శాఖలు ఎక్కువ కావడం
+High deposits | అధిక డిపాజిట్లు
+Moneylenders use tricks to bind borrowers. | వడ్డీ వ్యాపారులు అప్పుదారులను బంధిస్తారు.
+
+Exploitation | దోపిడీ
+How do large companies at times attract consumers unfairly? | పెద్ద కంపెనీలు కొన్నిసార్లు వినియోగదారులను అన్యాయంగా ఎలా ఆకర్షిస్తాయి?
+By passing false information through the media | మాధ్యమాల ద్వారా తప్పుడు సమాచారం ఇవ్వడం ద్వారా
+By printing the correct price | సరైన ధర ముద్రించడం ద్వారా
+By following safety rules | భద్రతా నియమాలు పాటించడం ద్వారా
+By giving bills | బిల్లులు ఇవ్వడం ద్వారా
+Their wealth and reach let them manipulate markets. | సంపద, విస్తృతి వల్ల అవి మార్కెట్‌ను ప్రభావితం చేస్తాయి.

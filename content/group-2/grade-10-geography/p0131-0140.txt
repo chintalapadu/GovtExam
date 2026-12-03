@@ -61,3 +61,27 @@ Hyderabad | హైదరాబాద్
 Pune | పుణే
 Noida | నోయిడా
 It leads the electronics industry. | ఎలక్ట్రానిక్స్ పరిశ్రమలో ఇది అగ్రగామి.
+
+Sugar industry | చక్కెర పరిశ్రమ
+Why is the sugar industry ideally suited to the cooperative sector? | చక్కెర పరిశ్రమ సహకార రంగానికి ఎందుకు అనుకూలం?
+It is seasonal in nature | ఇది కాలానుగుణ పరిశ్రమ
+It runs only in cities | నగరాల్లోనే నడుస్తుంది
+It needs no raw material | ముడిసరుకు అవసరం లేదు
+It is wholly imported | పూర్తిగా దిగుమతి
+About 60 per cent of mills are in UP and Bihar. | సుమారు 60 శాతం మిల్లులు యూపీ, బిహార్‌లో ఉన్నాయి.
+
+Iron and steel | ఇనుము, ఉక్కు
+Why is iron and steel called a basic industry? | ఇనుము ఉక్కును మౌలిక పరిశ్రమ అని ఎందుకంటారు?
+Other industries depend on it for machinery | ఇతర పరిశ్రమలు యంత్రాల కోసం దీనిపై ఆధారపడతాయి
+It uses light raw materials | తేలికపాటి ముడిసరుకు వాడుతుంది
+It is a cottage industry | కుటీర పరిశ్రమ
+It needs no transport | రవాణా అవసరం లేదు
+It is also a heavy industry. | ఇది భారీ పరిశ్రమ కూడా.
+
+Automobile industry | మోటారు వాహన పరిశ్రమ
+After which policy change did new models stimulate demand for vehicles? | ఏ విధాన మార్పు తర్వాత కొత్త మోడళ్లు వాహనాల గిరాకీ పెంచాయి?
+Liberalisation | సరళీకరణ
+Nationalisation | జాతీయీకరణ
+Rationing | రేషనింగ్
+Zamindari abolition | జమీందారీ రద్దు
+Passenger cars and two-wheelers grew. | కార్లు, ద్విచక్ర వాహనాలు పెరిగాయి.
