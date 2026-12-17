@@ -1,6 +1,6 @@
 # Govt Exam Practice
 
-A React app for students preparing for government exams. It has 23,592 questions in 11 papers. Four papers are in English and Telugu.
+A React app for students preparing for government exams. It has 25,987 questions in 11 papers. Four papers are in English and Telugu.
 
 | Paper | Questions |
 | --- | --- |
@@ -13,7 +13,7 @@ A React app for students preparing for government exams. It has 23,592 questions
 | Field Officer (Level 4), 5 mock tests | 500 |
 | RGUKT Mathematics, 20 mock tests | 600 |
 | A.P. Economy, Telugu notes (English and Telugu) | 383 |
-| Indian Economy, 24 chapters | 1,663 |
+| Indian Economy, 31 sections | 4,058 |
 | Social Studies Teaching Methods, B.Ed. (English and Telugu) | 1,020 |
 
 ## What students can do
