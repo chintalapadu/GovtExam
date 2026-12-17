@@ -310,5 +310,55 @@ simple('Science_Technology.html', {
   }, rows)
 }
 
+// ---------- Papers written from study notes: content/papers/<paper>/*.txt ----------
+// "##Section~Telugu name", "#Topic~Telugu name", then one question per line with the right option first:
+// English: q|right|wrong|wrong|wrong|explanation. Bilingual: the same with a Telugu field after each.
+{
+  const papers = [
+    {
+      id: 'ap-economy', title: 'A.P. Economy', tag: 'APPSC Group 2', bilingual: true, sectionLabel: 'Notes',
+      blurb: 'Telugu study notes on the Andhra Pradesh economy: industrial policy 4.0, land use and agriculture, MSMEs, money and banking.',
+    },
+    {
+      id: 'indian-economy', title: 'Indian Economy', tag: 'General studies', sectionLabel: 'Chapters',
+      blurb: 'Chapter by chapter: national income, planning, reforms, agriculture, banking, markets, trade, tax and public finance.',
+    },
+    {
+      id: 'ss-methods', title: 'Social Studies Teaching Methods', tag: 'B.Ed. and TET', bilingual: true, sectionLabel: 'Chapters',
+      blurb: 'Aims, methods, planning and evaluation in teaching social studies, from a Telugu B.Ed. textbook.',
+    },
+  ]
+  for (const meta of papers) {
+    const dir = path.join(root, 'content', 'papers', meta.id)
+    if (!fs.existsSync(dir)) continue
+    const fields = meta.bilingual ? 12 : 6
+    const rows = []
+    let id = 0
+    for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
+      let section = ''
+      let sectionTe
+      let topic = ''
+      let topicTe
+      for (const line of fs.readFileSync(path.join(dir, file), 'utf8').split(/\r?\n/)) {
+        const l = line.trim()
+        if (!l) continue
+        if (l.startsWith('##')) { [section, sectionTe] = l.slice(2).split('~').map((x) => x.trim()); continue }
+        if (l.startsWith('#')) { [topic, topicTe] = l.slice(1).split('~').map((x) => x.trim()); continue }
+        const p = l.split('|').map((x) => x.trim())
+        if (p.length !== fields || p.some((x) => !x)) throw new Error(`Bad line in ${meta.id}/${file}: ${l.slice(0, 60)}`)
+        id++
+        const a = (id * 7 + Math.floor(id / 4)) % 4
+        const place = (list) => [...list.slice(1, a + 1), list[0], ...list.slice(a + 1)]
+        const question = meta.bilingual
+          ? { q: p[0], qt: p[1], o: place([p[2], p[4], p[6], p[8]]), ot: place([p[3], p[5], p[7], p[9]]), a, e: p[10], et: p[11] }
+          : { q: p[0], o: place([p[1], p[2], p[3], p[4]]), a, e: p[5] }
+        rows.push({ id, section, sectionTe, topic, topicTe, question })
+      }
+    }
+    const { id: bankId, ...rest } = meta
+    addBank({ id: bankId, ...rest }, rows)
+  }
+}
+
 fs.writeFileSync(path.join(root, 'src', 'manifest.json'), JSON.stringify(banks))
 console.log('total', banks.reduce((n, b) => n + b.count, 0))

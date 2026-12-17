@@ -1,0 +1,266 @@
+##Banking in India
+#NBFCs
+Which body regulates NBFCs in India?|Reserve Bank of India|SEBI|IRDA|National Housing Bank|The RBI is the regulator of non-banking financial companies.
+What is the main functional difference between a bank and an NBFC?|NBFCs do not allow depositors to withdraw money on demand|NBFCs cannot lend money to the public|NBFCs are not registered under any law|NBFCs can issue currency notes|NBFCs cannot accept demand deposits such as savings and current accounts.
+What is the minimum net owned fund required for registering an NBFC with the RBI?|Rs. 2 crore|Rs. 50 lakh|Rs. 5 crore|Rs. 10 crore|An NBFC must be a company with a minimum NOF of Rs. 2 crore.
+For what period can NBFCs accept or renew public deposits?|12 to 60 months|3 to 12 months|6 to 36 months|24 to 120 months|NBFC deposits must have a minimum tenure of 12 months and a maximum of 60 months.
+Which of these NBFC-type entities is regulated by the Ministry of Corporate Affairs and not the RBI?|Nidhi company|Venture capital fund|Housing finance company|Merchant bank|Nidhi companies are regulated by the Ministry of Corporate Affairs under the Companies Act.
+Which NBFC-type entities are regulated by SEBI rather than the RBI?|Venture capital funds, merchant banks and stock broking firms|Chit fund companies|Housing finance companies|Insurance companies|SEBI registers and regulates venture capital funds, merchant banks and stockbrokers.
+Chit fund companies are regulated by which authority?|Respective state governments under the Chit Funds Act, 1982|The RBI|SEBI|The National Housing Bank|Chit funds fall under state governments through the Chit Funds Act, 1982.
+Which three older NBFC categories were merged into NBFC-ICC by the RBI?|Asset finance, investment and loan companies|Housing, insurance and leasing companies|Chit, Nidhi and microfinance companies|Merchant, venture and stock broking companies|Asset finance companies, investment companies and loan companies became NBFC-Investment and Credit Companies.
+Which statement about NBFC deposits is correct?|They are not insured and repayment is not guaranteed by the RBI|They are insured up to Rs. 5 lakh by DICGC|The RBI guarantees their repayment|They can carry any interest rate the NBFC wants|NBFC deposits are neither insured nor guaranteed by the RBI.
+#Reserve Bank of India
+When was the RBI established?|1 April 1935|1 April 1949|1 January 1935|1 July 1934|The RBI was set up on 1 April 1935 under the RBI Act, 1934.
+In which year was the RBI nationalised?|1949|1935|1955|1969|The RBI was nationalised in 1949 and stopped accepting deposits from the general public.
+Where was the RBI originally headquartered before shifting to Bombay in 1937?|Calcutta|Madras|Delhi|Lahore|The RBI was set up in Calcutta and moved to Bombay in 1937.
+Which currency and coins are issued by the Ministry of Finance rather than the RBI?|One rupee notes and coins and their smaller denominations|Rs. 10 notes|Rs. 500 notes|Rs. 2000 notes|The Ministry of Finance issues rupee one currency and coins, while the RBI distributes them.
+Which development banks were set up by the RBI under its developmental function?|IDBI, SIDBI, NABARD, Exim Bank and NHB|SBI, PNB and Canara Bank|LIC, GIC and UTI|MUDRA, IRFC and REC|The RBI set up IDBI, SIDBI, NABARD, Exim Bank and NHB, later transferring ownership to the government.
+What is the term of the directors appointed to the RBI central board?|Four years|Two years|Three years|Five years|The Government constitutes the central board by appointing directors for four years.
+Which of these is a fully owned subsidiary of the RBI?|DICGC|NABARD|SIDBI|IDBI|DICGC, BRBNMPL, ReBIT and IFTAS are the four fully owned RBI subsidiaries.
+From which financial year did the RBI shift to the April-March financial year?|2020-21|2018-19|2016-17|2022-23|The RBI shifted from July-June to April-March from 2020-21 on the Jalan Committee recommendation.
+Which committee headed by Bimal Jalan reviewed the RBI's Economic Capital Framework?|Expert Committee on Economic Capital Framework|Narasimham Committee|Urjit Patel Committee|Kelkar Committee|The Jalan Committee advised how the RBI should share surplus capital with the government.
+How much did the RBI transfer to the Government following the Jalan Committee advice in 2019?|Rs. 1.76 lakh crore|Rs. 2.32 lakh crore|Rs. 30,600 crore|Rs. 3.6 lakh crore|The RBI transferred Rs. 1.76 lakh crore to the Government after the Jalan Committee report.
+#Monetary Policy and Instruments
+How many times a year is the monetary policy announced after the MPC came into being in 2016?|Six times|Twice|Four times|Twelve times|The policy is now bi-monthly, announced six times in a financial year.
+How many members does the Monetary Policy Committee have?|Six|Five|Seven|Nine|The MPC has six members nominated equally by the RBI and the Ministry of Finance.
+Who has the casting vote in the MPC in case of a tie?|The RBI Governor as Chairman|The Finance Minister|The Chief Economic Adviser|The Deputy Governor|The Governor chairs the MPC and has a casting vote.
+Which monetary stance means interest rates can move only upward?|Calibrated tightening|Neutral stance|Accommodative stance|Dovish stance|Calibrated tightening means rates can only move up.
+What does an accommodative monetary stance involve?|Injecting more funds into the financial system|Syphoning out funds from the system|Fixing interest rates permanently|Banning fresh lending|An accommodative or expansionary stance injects funds to boost lending, investment and growth.
+Within what range can the RBI fix the CRR under the original RBI Act provision?|3 to 15 per cent of NDTL|1 to 10 per cent of NDTL|25 to 40 per cent of NDTL|5 to 20 per cent of NDTL|The CRR could be fixed between 3 and 15 per cent of NDTL until the floor was abolished in 2007.
+In what form do banks maintain the Cash Reserve Ratio?|Cash deposited with the RBI|Government securities held by themselves|Gold held by banks|Foreign currency|Under the CRR banks keep a part of deposits with the RBI in cash form.
+In what form must banks hold the Statutory Liquidity Ratio?|Liquid assets mainly government securities with the banks themselves|Cash with the RBI|Foreign exchange with the RBI|Equity shares of corporates|The SLR is kept in non-cash liquid assets, in practice G-Secs.
+In which year was the SLR floor of 25 per cent removed by amendment of the RBI Act?|2007|1997|1992|2003|A 2007 amendment removed the 25 per cent floor on SLR, and also the 3 per cent floor on CRR.
+What was the Bank Rate as of February 2025 according to the text?|6.50 per cent|6.25 per cent|6.00 per cent|4.00 per cent|The Bank Rate was realigned with the MSF and stood at 6.50 per cent in February 2025.
+What is the Repo Rate?|The rate at which the RBI lends short-term to banks against securities|The rate at which the RBI borrows long-term|The rate at which banks lend to farmers|The rate paid on CRR balances|Repo is the rate of interest the RBI charges on short-term borrowing by banks.
+Which facility replaced the fixed reverse repo window as the floor of the LAF corridor in April 2022?|Standing Deposit Facility|Marginal Standing Facility|Long-term Repo Operation|Market Stabilisation Scheme|The SDF, which needs no collateral, replaced reverse repo as the floor of the LAF corridor.
+What is a key feature of the Standing Deposit Facility?|Banks can park excess funds with the RBI without giving collateral|Banks must give government securities as collateral|It is available only to NBFCs|It lends money to the government|The SDF is a collateral-free window to absorb liquidity.
+Under the Marginal Standing Facility, up to what share of NDTL can banks borrow overnight from the RBI?|1 per cent|0.25 per cent|3 per cent|5 per cent|MSF allows overnight borrowing up to 1 per cent of NDTL at 100 basis points above repo.
+When was the Liquidity Adjustment Facility introduced?|June 2000|November 1996|April 2022|March 2004|The LAF was introduced in June 2000 as the key element of the operating framework.
+Which instrument introduced in 2004 mops up enduring surplus liquidity by selling short-dated government securities and treasury bills?|Market Stabilisation Scheme|Open Market Operations|Long-term Repo Operation|Call Money Market|The MSS absorbs surplus liquidity from capital inflows into a separate government account with the RBI.
+In February 2020 the RBI announced long-term repo operations of what amount?|Rs. 1.50 lakh crore|Rs. 2 lakh crore|Rs. 30,600 crore|Rs. 1.76 lakh crore|The first LTRO of Rs. 1.50 lakh crore was for one to three years at the repo rate.
+Under fractional-reserve banking, what do banks do?|Keep only a part of deposits as reserve and lend the rest|Keep all deposits as reserve|Lend no money at all|Hold deposits only in gold|Fractional-reserve banking keeps a fraction of deposits as reserve and lends the rest.
+#Lending Rates: Base Rate, MCLR and EBLR
+From when did the Base Rate system replace the BPLR system?|1 July 2010|1 April 2016|December 2018|1 April 2003|The Base Rate replaced BPLR on 1 July 2010 to bring transparency in lending rates.
+What is the meaning of the Base Rate?|The floor rate below which banks cannot lend|The rate at which the RBI lends to banks|The maximum rate banks can charge|The rate paid on savings deposits|Banks were not allowed to lend any loan below their base rates.
+What inflation target was set under the Monetary Policy Framework agreement of 2015?|4 per cent with a band of 2 per cent either side|6 per cent with a band of 1 per cent|2 per cent with a band of 4 per cent|5 per cent with a band of 2 per cent|The RBI targets 4 per cent CPI inflation within a range of 2 to 6 per cent.
+From which date did banks shift to the MCLR system?|1 April 2016|1 July 2010|1 January 2019|1 April 2020|MCLR was articulated in December 2015 and came into use from 1 April 2016.
+What does MCLR stand for?|Marginal Cost of funds-based Lending Rate|Maximum Credit Lending Rate|Minimum Cost Linked Rate|Monthly Credit Loan Rate|MCLR is the Marginal Cost of funds-based Lending Rate.
+When was the External Benchmark-based Lending Rate introduced?|December 2018|April 2016|July 2010|October 2013|The RBI introduced EBLR in December 2018 to improve monetary transmission.
+Which of these can be an external benchmark under EBLR?|91-day Treasury Bill yield|Base Rate|MCLR|Bank Rate of the previous year|Banks can link to repo rate, 91-day or 182-day T-bill yield, or an FBIL benchmark.
+What is monetary transmission?|Sensitivity of banks' lending rates to the RBI's policy rates|Transfer of money abroad|Movement of currency between states|Printing of new notes|Monetary transmission is the response of lending rates to policy rates such as repo.
+#Nationalisation, Consolidation and Rural Banking
+Which Act partially nationalised the Imperial Bank to create the State Bank of India?|SBI Act, 1955|Banking Nationalisation Act, 1969|SBI (Associates) Act, 1959|Banking Regulation Act, 1949|The SBI Act, 1955 created the first public sector bank in India.
+What share of the Imperial Bank did the RBI purchase in creating the SBI?|92 per cent|51 per cent|75 per cent|100 per cent|The RBI bought 92 per cent shares in this partial nationalisation.
+How many private banks were nationalised in July 1969?|14|6|20|8|Fourteen banks with deposits above Rs. 50 crore were nationalised in July 1969.
+How many banks were nationalised in April 1980?|6|14|8|20|Six banks with deposits above Rs. 200 crore were nationalised in 1980.
+What was the first private sector bank of the reform era licensed in 1994?|UTI Bank|HDFC Bank|ICICI Bank|IDBI Bank|UTI Bank, later Axis Bank, was the first new private bank.
+How many public sector banks remained after the 2019-2020 mergers?|12|19|20|27|After the merger process the number of PSBs came down to 12.
+When were Regional Rural Banks first set up?|2 October 1975|1 July 1969|1 April 1935|15 August 1947|The first five RRBs started on 2 October 1975.
+In what ratio is the share capital of an RRB contributed by the Centre, the state and the sponsor bank?|50, 15 and 35 per cent|50, 35 and 15 per cent|35, 50 and 15 per cent|60, 20 and 20 per cent|GoI, state government and sponsoring bank contribute in the proportion of 50, 15 and 35 per cent.
+What is the three-tier structure of co-operative banks?|Primary credit societies, DCCBs and State co-operative banks|Commercial, regional and national banks|Village, block and zonal banks|Urban, semi-urban and rural banks|Co-operative banks are structured as PCSs, DCCBs and SCBs.
+Which Act's amendment in 2020-21 gave the RBI greater regulatory powers over urban co-operative banks?|Banking Regulation Act, 1949|SARFAESI Act, 2002|RBI Act, 1934|Companies Act, 2013|The Banking Regulation Act, 1949 was amended to strengthen RBI control over UCBs.
+#Financial Sector and Banking Reforms
+Which committee, set up on 14 August 1991, recommended financial sector reform?|Committee on Financial System headed by M. Narasimham|Kelkar Committee|Bhandari Committee|Jalan Committee|The CFS under M. Narasimham was set up in 1991, with reforms from 1992-93.
+What did the Narasimham Committee-I recommend about the CRR?|Reduce it progressively from 15 per cent to 3 to 5 per cent|Raise it to 25 per cent|Make it equal to the SLR|Abolish it immediately|It also advised paying interest on CRR above the basic minimum.
+To what level did the CFS advise cutting the SLR?|25 per cent|10 per cent|40 per cent|32 per cent|The SLR was to be cut to 25 per cent from 38.5 per cent and was cut to this in October 1997.
+What did the CFS recommend about priority sector lending?|Redefine it and fix it at 10 per cent of aggregate bank credit|Increase it to 50 per cent|Make it applicable only to foreign banks|Extend it to all industries|The committee suggested a narrower PSL at 10 per cent, reviewed every three years.
+Which committee suggested a three-tier banking structure after mergers?|Narasimham Committee-II|Narasimham Committee-I|Kelkar Committee|Bhandari Committee|Narasimham Committee-II in 1998 suggested the tier structure.
+How many banks of international orientation were to be in Tier-I in the Narasimham-II proposal?|2 to 3|8 to 10|4 to 5|15 to 20|Tier-I would have 2 to 3 international banks, Tier-II 8 to 10 national banks, Tier-III local banks.
+What CRAR level did Narasimham Committee-II recommend?|10 per cent|8 per cent|12 per cent|15 per cent|It suggested raising the capital to risk weighted assets ratio to 10 per cent.
+What was the interest rate under the Differential Rate of Interest scheme launched in 1972?|4 per cent per annum|8 per cent per annum|2 per cent per annum|10 per cent per annum|Under DRI banks must lend 1 per cent of previous year lending to the poorest at 4 per cent.
+What is the overall priority sector lending target for Indian domestic banks?|40 per cent of total lending|32 per cent|75 per cent|18 per cent|Indian banks must lend 40 per cent to the priority sector with sub-targets for agriculture and weaker sections.
+What share of total lending must Indian banks give to agriculture as a PSL sub-target?|18 per cent|10 per cent|25 per cent|40 per cent|18 per cent of total lending must go to agriculture.
+What is the PSL target for Regional Rural Banks and Small Finance Banks?|75 per cent|40 per cent|32 per cent|60 per cent|RRBs and small finance banks must lend 75 per cent to the priority sector.
+#NPAs, IBC and Resolution of Bad Loans
+After how many days of non-servicing is a loan treated as an NPA?|90 days|30 days|180 days|365 days|The 90-day overdue norm was adopted in 2004.
+An NPA remaining so for more than 12 months is classified as what?|Doubtful asset|Sub-standard asset|Loss asset|Standard asset|Sub-standard is up to 12 months, doubtful more than 12 months.
+What was the peak GNPA ratio of banks in 2017-18?|11.2 per cent|7.2 per cent|3.2 per cent|2.6 per cent|The GNPA ratio peaked at 11.2 per cent in 2017-18 and fell to 2.6 per cent by September 2024.
+Under which scheme did the RBI allow lenders to extend loan tenure to 25 years with rates reset every five years?|5/25 Refinancing|SDR|S4A|AQR|The 5/25 scheme matched tenure to the long gestation of infrastructure projects.
+What is the difference between SDR and S4A?|SDR changes company ownership, S4A does not|S4A changes ownership, SDR does not|Both change ownership|Neither involves equity conversion|S4A converts unsustainable debt to equity without ownership change, while SDR converts debt to 51 per cent equity.
+Which Act, passed in 2002, introduced Asset Reconstruction Companies in India?|SARFAESI Act|Insolvency and Bankruptcy Code|Banking Regulation Act|FEMA|ARCs were introduced under the SARFAESI Act, 2002.
+Which Code came into force in 2016 to resolve insolvency in a time-bound manner?|Insolvency and Bankruptcy Code|Companies Code|Banking Code|Contract Code|The IBC, 2016 was amended and enforced in November 2017.
+What is the minimum default amount for a borrower to be termed a wilful defaulter as per the text?|Rs. 25 lakh|Rs. 5 lakh|Rs. 1 crore|Rs. 5 crore|The default amount must be at least Rs. 25 lakh.
+Under SARFAESI, what share of dues must banks hold to collectively take action on an NPA account?|75 per cent|51 per cent|25 per cent|90 per cent|Banks holding 75 per cent of dues can issue a notice and take possession of security.
+Within how many days must a borrower clear dues after a SARFAESI notice of default?|60 days|30 days|90 days|180 days|The default notice asks borrowers to clear dues within 60 days.
+When was India's first government-owned ARC, the NARCL, set up?|September 2021|April 2015|November 2017|February 2020|NARCL was set up in September 2021 to acquire NPAs of PSBs.
+What share of NARCL is held by public sector banks?|51 per cent|49 per cent|26 per cent|75 per cent|PSBs own 51 per cent of NARCL while IDRCL is 51 per cent privately owned.
+#Capital Adequacy and Basel Norms
+In which year was the Basel Accord on capital adequacy agreed?|1988|1992|1998|2008|The Basel I accord was agreed in 1988 at Basel, Switzerland.
+What minimum capital ratio did Basel I prescribe?|8 per cent|9 per cent|12 per cent|4.5 per cent|Basel I required banks to maintain capital of 8 per cent of risk-weighted assets.
+In which year did the RBI introduce the CRAR system for Indian banks?|1992|1988|1998|2008|The RBI introduced CRAR in 1992 as part of reforms in line with BIS standards.
+What are the three pillars of Basel II?|Minimum capital, supervisory review and market discipline|Tier I, Tier II and Tier III|Liquidity, leverage and loans|Credit, debt and deposits|Basel II focuses on minimum capital requirements, supervisory review and market discipline.
+Which capital absorbs losses without a bank having to cease trading?|Tier I capital|Tier II capital|Tier III capital|Subordinated debt|Tier I, mainly equity and disclosed reserves, is the most reliable capital.
+Where is the Bank for International Settlements located?|Basel, Switzerland|London, UK|Washington DC, USA|Geneva, Switzerland|The BIS was set up in 1930 near Basel railway station.
+What was the CRAR of Indian banks in September 2024 according to the text?|15.43 per cent|11.45 per cent|9 per cent|12 per cent|CRAR improved to 15.43 per cent from 11.45 per cent in March 2015.
+Which scheme of 2015-16 was launched to recapitalise PSBs for Basel III compliance?|Indradhanush|Jan Dhan|Mudra|Ujjwala|The Indradhanush scheme was one of the means of infusing capital in PSBs.
+#Money Supply and Reserve Money
+How is the money multiplier measured?|M3 divided by M0|M1 divided by M3|M0 divided by M3|M2 divided by M1|The money multiplier is the ratio of M3 to M0.
+Which monetary aggregate is called narrow money?|M1|M3|M4|M0|M1 is called narrow money because it is highly liquid.
+Which aggregate is called broad money and treated as the money supply?|M3|M1|M0|M4|M3 is called broad money and is known as money supply in banking terminology.
+Which committee headed by Y. V. Reddy recommended the new monetary aggregates in 1998?|Working Group on Money Supply|Narasimham Committee|Jalan Committee|Kelkar Committee|The Working Group on Money Supply: Analytics and Methodology of Compilation submitted its report in June 1998.
+Which NRI deposit is classed as an external liability and excluded from domestic money stock?|FCNR(B) deposits|NRE deposits|NRO deposits|Rupee savings deposits|Only FCNR(B) deposits are excluded from the domestic money stock.
+What is high power money?|Currency issued by the central bank|Bank deposits of the public|Money in the stock market|Foreign currency reserves|Currency issued by the central bank is the source of all other forms of money.
+Since when is the Minimum Reserve System followed in India?|1957|1935|1947|1991|The RBI must keep Rs. 200 crore in gold and foreign currency, of which Rs. 115 crore is gold.
+#Small Banks, Payments Banks and Financial Inclusion
+In which currencies can FCNR(B) deposits be made?|Pound Sterling, US Dollar, Japanese Yen and Euro|Only Indian rupees|Only US dollars|Any currency including rupees|FCNR(B) deposits are allowed in specified foreign currencies as term deposits.
+What is the minimum capital requirement for small banks and payment banks?|Rs. 100 crore|Rs. 50 crore|Rs. 500 crore|Rs. 1000 crore|The guidelines set the minimum capital at Rs. 100 crore for both.
+What is the maximum balance allowed per customer initially in a payments bank?|Rs. 1,00,000|Rs. 10,000|Rs. 5,00,000|Rs. 50,000|Payments banks were initially restricted to holding Rs. 1 lakh per customer.
+Which activity is not permitted for payments banks?|Credit lending|Accepting savings deposits|Issuing prepaid instruments|Internet banking|Payments banks cannot lend.
+When was the Pradhan Mantri Jan Dhan Yojana launched?|28 August 2014|15 August 2015|26 January 2015|2 October 2014|PMJDY was launched on 28 August 2014 for universal access to banking.
+How much accident insurance cover is attached to the RuPay card under PMJDY?|Rs. 1 lakh|Rs. 30,000|Rs. 5 lakh|Rs. 10 lakh|The RuPay debit card carries accident insurance of Rs. 1 lakh.
+What is the minimum and maximum investment per person per year in Sovereign Gold Bonds?|1 gram and 500 grams|10 grams and 1 kg|5 grams and 100 grams|1 kg and 10 kg|SGB investment limits are 1 to 500 grams per fiscal year.
+What is the tenor of Sovereign Gold Bonds?|Eight years with exit option from fifth year|Five years|Ten years with no exit|Three years|SGBs have eight-year tenor with an exit option after the fifth year.
+What is the minimum gold that can be deposited under the Gold Monetisation Scheme?|30 grams|1 gram|10 grams|100 grams|The minimum deposit of bullion or jewellery is 30 g with no maximum.
+Under MUDRA, what is the loan range for the Tarun category?|Rs. 5 lakh to Rs. 10 lakh|Up to Rs. 50,000|Rs. 50,000 to Rs. 5 lakh|Rs. 10 lakh to Rs. 25 lakh|Shishu is up to Rs. 50,000, Kishor Rs. 50,000 to 5 lakh, Tarun Rs. 5 to 10 lakh.
+When did the pilot for Digital Rupee-Retail begin?|1 December 2022|1 November 2022|1 April 2023|1 July 2021|The retail CBDC pilot started on 1 December 2022, wholesale on 1 November 2022.
+##Insurance in India
+#Insurance Industry and Public Sector Insurers
+What are the three vital functions of insurance in modern economies?|Resource mobilisation, risk hedging and a safety net|Currency issue, taxation and exports|Price control, subsidies and trade|Banking, lending and auditing|Insurance mobilises investible resources, hedges risk and provides a safety net.
+In which year was the life insurance industry nationalised in India?|1956|1971|1972|1999|The Government nationalised life insurance in 1956 and set up the LIC.
+How many Indian and foreign life insurance companies existed when LIC was formed?|245|107|58|34|Around 245 Indian and foreign companies were in the life segment at nationalisation.
+When did the GIC start operations?|1 January 1973|1 April 1956|1 September 2000|1 April 1993|The General Insurance Corporation was formed in 1972 and started operation on 1 January 1973.
+Which of these was NOT one of the four original subsidiaries of GIC?|LIC Housing Finance|National Insurance Company|New India Assurance Company|United India Insurance Company|The four were National, New India, Oriental and United India.
+In which year was GIC notified as the Indian reinsurer GIC Re?|2000 (November)|1972|1993|2015|In November 2000 the GIC was notified as the Indian Reinsurer.
+Which company looks after the Prime Minister Fasal Bima Yojana?|Agriculture Insurance Company of India Limited|LIC of India|ECGC|GIC Re|AICIL has looked after PMFBY since January 2016.
+What was the National Agriculture Insurance Scheme launched in 1999 later subsumed into?|PMFBY|PMSBY|PMJJBY|Ayushman Bharat|PMFBY subsumed NAIS and the Modified NAIS.
+How many public sector insurance companies exist, as per the text?|Six|Four|Five|Eight|One life insurer, four general insurers and one agri-insurer make six.
+#Insurance Reforms and IRDAI
+Who chaired the Insurance Reforms Committee set up in 1993?|R. N. Malhotra|M. Narasimham|Bimal Jalan|Y. V. Reddy|The Malhotra Committee, with report in January 1994, recommended opening up insurance.
+In which year was the IRDA Act passed to allow private entry in insurance?|1999|1956|1972|2015|The IRDA Act was passed in 1999 and the authority set up in 2000.
+How many members does the IRDA have apart from its chairman?|Five|Three|Seven|Nine|The IRDA has a chairman and five members, two full-time and three part-time.
+What is the current FDI limit in the insurance sector as per Union Budget 2025-26?|100 per cent|74 per cent|49 per cent|26 per cent|The FDI limit was raised from 74 per cent to 100 per cent.
+In which year was 100 per cent FDI allowed in insurance intermediaries?|2019-20|2015|2000|2025-26|100 per cent FDI in insurance intermediaries was allowed in 2019-20.
+Who is an insurance intermediary?|An entity such as an agent, bank or surveyor working between insurer and customer|The regulator of insurance|A reinsurance company|A government savings scheme|Intermediaries include agents, banks, surveyors and third party administrators.
+Which Acts of 2015 and 2021 amended insurance laws to empower IRDAI?|Insurance Laws (Amendment) Acts|Banking Regulation Acts|Companies Acts|SEBI Acts|The Insurance Laws (Amendment) Acts of 2015 and 2021 amended the 1938, 1972 and 1999 Acts.
+What minimum government ownership must be maintained in public sector general insurers after the amendment?|51 per cent|100 per cent|26 per cent|74 per cent|They can raise capital but the government must hold at least 51 per cent.
+Within what period from the start of a policy can it be repudiated for mis-statement of facts?|Three years|One year|Five years|Ten years|After three years no policy can be called into question on any ground.
+Appeals against IRDAI orders are made to which body?|Securities Appellate Tribunal|Supreme Court directly|NCLT|High Court of Delhi|The amended law provides for appeal to the SAT.
+What is the required capital for health insurers as retained by the amendment?|Rs. 100 crore|Rs. 50 crore|Rs. 500 crore|Rs. 10 crore|Capital requirements for health insurers were retained at Rs. 100 crore.
+#Reinsurance, DICGC and Export Insurance
+What is reinsurance?|Insurance of part of one insurer's risk by another insurer|Insurance bought by individuals for their house|Insurance of bank deposits|Insurance for exports only|Reinsurance is when an insurer buys cover for its own insurance business.
+Which is the only Indian public sector reinsurance company?|GIC Re|LIC|New India Assurance|AICIL|GIC Re is the only government owned reinsurer.
+Which company is the world's largest reinsurer, as mentioned in the text?|Munich Re|Swiss Re|Hannover Ruck SE|GIC Re|Munich Re is largest, Swiss Re second and Hannover Ruck third.
+How many foreign reinsurance companies operated in India by February 2025?|10|2|5|20|By February 2025 ten foreign reinsurers were operating.
+How was DICGC formed?|By merging the Deposit Insurance Corporation and the Credit Guarantee Corporation in 1978|By nationalising the LIC in 1956|By splitting the GIC in 2002|By merging NABARD and SIDBI|DICGC was formed in 1978 from the DIC (1962) and CGC (1971).
+To what amount was bank deposit insurance cover increased from 1 February 2020?|Rs. 5 lakh|Rs. 1 lakh|Rs. 10 lakh|Rs. 2 lakh|The cover rose from Rs. 1 lakh to Rs. 5 lakh after the PMC Bank crisis.
+Who pays the premium for deposit insurance?|Banks pay a nominal premium to DICGC|Depositors pay a monthly premium|The RBI pays from currency reserves|The state governments pay|Depositors pay nothing; the DICGC collects a nominal premium from banks.
+Which Bill proposed in 2017-18 was withdrawn in July 2018 over its bail-in clause?|Financial Resolution and Deposit Insurance Bill|Insolvency and Bankruptcy Bill|Banking Regulation Bill|Insurance Laws Bill|The FRDI Bill was criticised for the clause allowing write down of liabilities of a failed bank.
+Under which ministry does the ECGC function?|Ministry of Commerce and Industry|Ministry of Finance|Ministry of Agriculture|Ministry of Corporate Affairs|ECGC provides export credit insurance under the Commerce Ministry.
+When was the National Export Insurance Account set up?|March 2006|April 2015|January 2016|November 2000|The NEIA was set up in March 2006 for medium and long-term exports.
+What exposure can the NEIA take relative to its corpus?|Ten times the corpus|Equal to the corpus|Twice the corpus|Fifty times the corpus|NEIA can take an exposure equal to ten times its corpus.
+#Penetration, Density and Market Failures
+How is insurance penetration defined?|Premium underwritten as a ratio of GDP|Premium divided by population|Number of policies divided by population|Claims paid divided by premium|Penetration is premium underwritten in a year to GDP.
+How is insurance density defined?|Premium underwritten per head of population|Premium as a share of GDP|Policies per household|Claims per policy|Density is the ratio of premium to total population, measured in US dollars.
+What was India's insurance penetration in 2024 as per the text?|3.7 per cent|7.0 per cent|5.2 per cent|1.0 per cent|It was 3.7 per cent, against a global figure of 7.0 per cent.
+What was India's peak insurance penetration reached in 2009?|5.20 per cent|3.7 per cent|7.0 per cent|8.5 per cent|Penetration peaked at 5.20 per cent in 2009.
+What was India's insurance density in 2024?|US$ 95|US$ 875|US$ 11.1|US$ 8315|India's density was US$ 95 against the global US$ 875.
+Which of these is a reason for underdevelopment of insurance in India?|Complex and delayed claim settlement|Too much public awareness|Very high income levels|Strong regulatory vibrancy|Delayed claims, low awareness, low incomes and socio-cultural factors are cited.
+What is adverse selection?|Doing business with people better avoided due to information asymmetry|Taking more risk because someone else bears the cost|A tax on insurance|Selling policies below cost|Adverse selection arises when buyers know more about their risk than the seller.
+What is moral hazard?|Taking risk knowing the cost will be borne by someone else|Choosing bad customers|Fraud by the regulator|An ethical code for agents|Insured people may be less careful when their property is insured.
+#Digital Health, Third-party Insurance and Schemes
+When was the National Digital Health Mission launched?|August 2020|January 2018|April 2022|March 2006|It was launched on the 74th Independence Day in August 2020.
+Which feature is NOT part of the National Digital Health Mission?|Cash incentive for each hospital visit|Unique Health ID|Health Card|Sharing of health data with third parties by the citizen|The mission gives a unique health ID and card, and lets citizens share data.
+What does third-party motor insurance cover?|Legal liability for death, injury or damage to third parties|Damage to the insured's own vehicle|Theft of the vehicle|Medical expenses of the owner|It covers liability to third parties and gives no benefit to the insured; it is called act only cover.
+For how long is third-party insurance mandatory for new two-wheelers under the Motor Vehicle Amendment Act, 2019?|Five years|One year|Three years|Ten years|New two-wheelers need five-year cover; cars and commercial vehicles three years.
+What is the annual premium of the Pradhan Mantri Suraksha Bima Yojana?|Rs. 12|Rs. 330|Rs. 436|Rs. 100|PMSBY gives accident cover for a premium of Rs. 12 per annum.
+What is the age group covered by PMJJBY?|18 to 50 years|18 to 70 years|21 to 60 years|5 to 18 years|PMJJBY offers Rs. 2 lakh term life cover for ages 18 to 50.
+What cover does the National Health Protection Scheme under Ayushman Bharat provide per family?|Up to Rs. 5 lakh|Up to Rs. 1 lakh|Up to Rs. 2 lakh|Up to Rs. 10 lakh|NHPS launched in September 2018 gives cover of up to Rs. 5 lakh to about 10 crore families.
+What is ANANDA, launched by LIC in November 2020?|A paperless digital app for agents to on-board customers|A pension scheme|An accident insurance policy|A reinsurance product|ANANDA stands for Atmanirbhar Agents New Business Digital App.
+##Security Market in India
+#Primary and Secondary Markets, Stock Exchanges
+What is the primary market?|Market where securities are sold directly by the issuer to buyers|Market where existing shares are traded among holders|Market for physical commodities only|Market for foreign currency|In the primary market the capital raiser and the purchaser deal directly.
+Which market needs the institutionalised floor of a stock exchange?|Secondary market|Primary market|Call money market|Commodity spot market|Trading among holders of securities takes place in the secondary market through stock exchanges.
+In which year was the Bombay Stock Exchange set up as the first stock exchange in India?|1870|1875|1892|1956|The Native Share and Stock Brokers' Association, later BSE, was set up in 1870.
+Where was the world's first stock exchange established?|Antwerp, Belgium|London, UK|New York, USA|Tokyo, Japan|The first exchange was established in Antwerp in 1631.
+When was the National Stock Exchange of India set up and operationalised?|Set up 1992, began trading 1994|Set up 1875, began 1900|Set up 2002, began 2005|Set up 1989, began 1992|NSE was set up in 1992 and became operational in 1994.
+Which institution was the promoter of the NSE?|IDBI|SBI|RBI|SEBI|The sponsors of NSE were FIs including IDBI, LIC and GIC, with IDBI as promoter.
+What is the 50-share index of the NSE known as?|Nifty Fifty|Sensex|Dollex|National Index|The NSE index of 50 shares is Nifty Fifty, or S&P CNX-50.
+How many stocks does the BSE Sensex comprise?|30|50|100|500|The Sensex is a 30-stock index of the BSE.
+Which index of the BSE is the dollar version of the BSE-200?|Dollex|Nifty|National Index|Sensex Lite|The BSE-200 has a dollar version called Dollex.
+Which was India's first fully computerised stock exchange?|OTC Exchange of India|Calcutta Stock Exchange|Interconnected Stock Exchange|Metropolitan Stock Exchange|OTCEI, set up in 1989 and trading from 1992, was the first fully computerised exchange.
+Who alone is allowed to operate on the floor of OTCEI?|Market makers|Jobbers|Commission brokers|Foreign investors|On the OTCEI floor only market makers can trade.
+What was the aim of the Interconnected Stock Exchange of India set up in 1998?|Provide a single floor for 15 regional stock exchanges|Trade commodity futures|Serve only foreign investors|Trade government securities|ISE connected regional exchanges through a web-based platform.
+In which year did the BSE convert into a national stock exchange?|2002|1992|1870|2012|BSE was a regional exchange until it became national in 2002.
+What approximate share of total stocks traded in India does BSE account for as per the text?|75 per cent|25 per cent|50 per cent|90 per cent|The BSE accounts for almost 75 per cent of total stocks traded.
+What is the maximum post-issue paid-up capital for listing on an SME exchange?|Rs. 25 crore|Rs. 10 crore|Rs. 3 crore|Rs. 100 crore|To list on the SME exchange the post-issue paid-up capital should not exceed Rs. 25 crore.
+What are the names of the SME platforms launched by BSE and NSE in 2012?|BSE SME and Emerge|Indo Next and OTCEI|Nifty SME and Sensex SME|Startup Board and Growth Board|BSE launched BSE SME and NSE launched Emerge.
+How often do companies on the SME exchange publish financial results?|Half-yearly|Quarterly|Monthly|Annually|SME-listed issuers are allowed half-yearly results instead of quarterly.
+Which of these is common to all national stock exchanges in India?|All are situated in Mumbai|All are government departments|All are in Delhi|All allow floor-based outcry trading only|All are Mumbai-based, screen-based and limited liability companies.
+#Brokers, Market Makers and SEBI
+Who is a jobber in the stock market?|A broker's broker who deals in specific securities|The regulator of exchanges|A foreign institutional investor|A company issuing shares|A jobber caters to other brokers and earns the spread.
+What is a jobber called on the London Stock Exchange?|Market maker|Specialist|Taravaniwallah|Bull|In London a jobber is a market maker; in New York a specialist.
+What is the difference between a market maker and a jobber?|A market maker quotes two-way rates simultaneously|A market maker only sells shares|A market maker is a regulator|A market maker works only for commission|Market makers quote buying and selling rates at the same time.
+Which institution is the chief market maker in India's money market?|Discount and Finance House of India|SEBI|NABARD|IDBI|DFHI is the chief market maker in the money market.
+Under which Act was SEBI given statutory status?|SEBI Act, 1992|SEBI Act, 1988|Companies Act, 1956|RBI Act, 1934|SEBI was set up non-statutorily on 12 April 1988 and given statutory status by the Act of 1992.
+How many members does the SEBI Board have including the chairman?|Nine|Five|Seven|Eleven|The board has nine members including one each from the Finance and Law ministries and the RBI.
+Where is the head office of SEBI?|Mumbai|New Delhi|Kolkata|Chennai|SEBI has its head office in Mumbai.
+Which body regulated commodity markets until its merger with SEBI in 2015?|Forward Markets Commission|RBI|IRDAI|NABARD|The FMC regulated commodity markets since 1952 and was merged with SEBI in 2015.
+Which of these is a national commodity exchange?|Multi Commodity Exchange|Interconnected Stock Exchange|OTCEI|Indo Next|MCX is one of the national commodity exchanges along with NCDEX and others.
+How many commodities were notified by SEBI for trading as of February 2025?|113|21|50|200|By February 2025, 113 commodities were notified.
+What authority regulates warehouses and electronic negotiable warehouse receipts?|Warehousing Development and Regulatory Authority|SEBI|RBI|FMC|The WDRA oversees storage facilities and e-NWRs.
+How does a wheat farmer use commodity futures?|To lock in a sale price for a future date|To avoid paying any tax|To buy the wheat physically at once|To cut production|Selling wheat futures fixes the price and protects against price falls.
+#Spot Exchanges and Stock Market Terms
+In how many days is a spot exchange trade normally settled?|T+2 working days|Same year|T+30 days|T+90 days|Spot trades are settled normally in 2 working days.
+What is special about contracts on a spot exchange?|They are compulsory delivery contracts|They are only cash settled|They are for futures only|They have no delivery|All open positions at day end are marked for delivery.
+Which spot exchange set up in 2008 was promoted by FTIL and NAFED?|National Spot Exchange Ltd|Reliance Spot Exchange|Indian Bullion Spot Exchange|NCDEX Spot Exchange|NSEL was the national spot exchange promoted by FTIL and NAFED.
+What is short selling?|Selling a share one does not own, hoping its price will fall|Selling shares only after holding them for a year|Selling bonus shares|Selling shares to employees|A short seller borrows shares and repurchases later at a lower price.
+Who is a bear in the stock market?|One who speculates that prices will fall|One who speculates that prices will rise|A regulator|A foreign investor|A bear sells hoping to profit from a falling market.
+Which broker was called the Great Bull?|Harshad Mehta|Dhirubhai Ambani|Rakesh Jhunjhunwala|Ketan Parekh|Harshad Mehta was remembered as the Great Bull.
+What is an IPO?|The first issue of shares by a company to the public|A loan from the RBI|A foreign loan|A bond issued by the government|An Initial Public Offer is the first time a company issues shares to the public.
+What is a scrip share?|A bonus share given free to existing shareholders|A share sold to employees|A share sold abroad|A share with voting rights only|Scrip shares are issued to shareholders without charge.
+What is a sweat share?|A share given free to employees of the company|A share given to existing shareholders|A share sold at a premium|A share issued abroad|Sweat shares are given to employees without charge.
+What is badla?|Carrying forward a transaction when buyers want postponement|A type of bond|A tax on shares|A foreign investment route|Badla is postponement sought by buyers; contango in the West.
+What does demat mean?|Converting shares into paperless electronic form|Dividing a company's shares|Delisting of shares|A type of mutual fund|Dematerialisation converts physical shares into electronic form under the Depositories Act, 1996.
+Which are the two depositories operating in India?|NSDL and CDSL|NSE and BSE|NABARD and SIDBI|DICGC and ECGC|NSDL and CDSL were set up under the Depositories Act, 1996.
+What is spread in share trading?|Difference between buying and selling prices of a share|Dividend declared on a share|Face value of a share|Number of shares issued|Higher liquidity of a share means lower spread.
+What is demutualisation of stock exchanges?|Separating ownership, management and trading membership|Merging two exchanges|Selling an exchange to foreign investors|Delisting all companies|SEBI began demutualisation in 2002 so brokers do not control exchanges.
+What is the usual par value of an ordinary share in India?|Rs. 10|Rs. 100|Rs. 1|Rs. 50|An ordinary share generally has a par value of Rs. 10.
+What is paid-up capital?|The part of authorised capital actually paid by shareholders|The maximum limit of share issue|The total debt of the company|The reserves of the company|Paid-up capital is the amount actually paid by the shareholders.
+What are the three ways of raising capital in the primary market?|Public issue, rights issue and private placement|Badla, futures and options|Repo, reverse repo and MSF|Loans, deposits and grants|These are the three primary market routes.
+What is a rights issue?|Issue of shares to existing shareholders|Issue open to all citizens|Issue only to foreign investors|Issue to employees|A rights issue raises capital from existing shareholders.
+#Derivatives, IDRs and Foreign Investment
+What is a derivative?|A product whose value is derived from an underlying asset|A fixed deposit of a bank|A government bond|A type of loan|The value depends on an underlying asset, index or rate.
+Which Act governs trading of derivatives in India?|Securities Contracts (Regulation) Act, 1956|Banking Regulation Act, 1949|FEMA, 1999|Companies Act, 2013|Derivatives are securities under the SC(R)A, 1956.
+What is an Indian Depository Receipt?|A rupee-denominated receipt issued in India against shares of a foreign company|A receipt for gold deposits|A bond issued by the RBI|A receipt for bank deposits|IDRs let Indian investors invest in foreign companies in rupees.
+In which year was the Indian capital market opened to FII and FPI investment?|1994|1991|2004|2010|India opened its market to foreign portfolio investment in 1994.
+Who regulates FPI investment and who sets investment limits?|SEBI regulates and the RBI sets the limits|RBI regulates and SEBI sets limits|IRDAI regulates and NABARD sets limits|The Finance Ministry for both|SEBI regulates institutional investments, the RBI sets their limits.
+What is Category I FPI?|Government entities investing on behalf of a central bank|Regulated financial institutions and mutual funds|All other institutions not in Category I or II|Individual retail investors|Category I covers government and related entities.
+Who is an angel investor?|One who funds entrepreneurs starting a business|A bank lending to farmers|A foreign central bank|A stock exchange member|Angel investors give seed money to start-ups, often with advice.
+In which Budget were qualified foreign investors first allowed to invest in Indian mutual funds?|2011-12|2013-14|2008-09|2019-20|The Budget 2011-12 allowed QFIs to invest in Indian mutual funds.
+What is a Participatory Note?|A derivative issued abroad by a registered FII against Indian securities|A bond issued by the RBI|A loan from the World Bank|A share issued to employees|The PN holder gets economic benefits without owning the underlying Indian security.
+Which of these is a concern about Participatory Notes?|They hide the identity of the real beneficial owner|They give voting rights to holders|They are banned worldwide|They can be issued only by Indian banks|Multiple layers obscure the ultimate beneficial owner and source of funds.
+Which Category of FIIs is not allowed to issue Participatory Notes as per SEBI's October 2013 decision?|Category III|Category I|Category II|All three categories|SEBI barred Category III FIIs from issuing PNs.
+What is a hedge fund?|Free-floating capital moving swiftly to more profitable markets|A government pension fund|A fund for farmers|A bank reserve|Hedge funds shift quickly between economies, risking sudden outflows.
+#ECB, CDS, Securitisation and Bonds
+What are the two routes for external commercial borrowing?|Automatic route and approval route|Public route and private route|Direct route and indirect route|Rupee route and dollar route|ECBs are accessed via the automatic route or the approval route.
+What are masala bonds?|Rupee-denominated bonds issued overseas|Dollar bonds issued in India|Bonds issued by farmers|Bonds issued by temples|Masala bonds are rupee-denominated overseas bonds with minimum maturity of 5 years.
+What is a Credit Default Swap?|A credit derivative transferring credit risk from protection buyer to seller|A type of equity share|A deposit scheme|A tax on loans|CDS operates like insurance against default of a reference asset.
+Since when has the CDS been operating in India?|October 2011|April 2016|March 2006|June 2000|CDS has operated in India since October 2011, initially on corporate bonds.
+Who called credit default swaps weapons of mass destruction?|Warren Buffett|Alan Greenspan|George Akerlof|Raghuram Rajan|Warren Buffett used this description in 2003.
+Which US insurance giant collapsed in the sub-prime crisis because of CDS contracts?|AIG|Citibank|Lehman only|Merrill Lynch|AIG went bankrupt overnight after CDS claims.
+What is securitisation?|Issuing marketable securities backed by a pool of existing assets such as loans|Printing currency notes|Converting shares into bonds|Insuring bank deposits|Securitisation converts loans into marketable securities sold to investors.
+For how long must NBFCs hold assets before securitising them under RBI rules?|Six months|Three months|One year|Two years|NBFCs need to hold assets six months; MFIs three months.
+Which committee in 2005 recommended boosting India's corporate bond market?|Patil Committee|Khan Committee|Jalan Committee|Malhotra Committee|The Patil Committee (2005) recommendations helped corporate bonds evolve.
+Which committee of August 2016 was accepted by the RBI to boost corporate bond participation?|Khan Committee|Patil Committee|Ishaat Hussain Committee|Urjit Patel Committee|The RBI accepted many Khan Committee recommendations.
+What rating was declared as investment grade for corporate bonds by Budget 2018-19?|BBB or equivalent|AA only|AAA only|BB|Earlier only AA rated bonds were investment grade.
+What was the corporate bond market as a share of GDP in India according to Economic Survey 2024-25?|18 per cent|80 per cent|36 per cent|60 per cent|It is 18 per cent in India versus 80 per cent in Korea and 36 per cent in China.
+Capital Indexed Bonds issued in 1997 protected which part of returns?|Only the principal|Both principal and interest|Only the interest|Neither|CIBs protected principal only, while IIBs protect both principal and interest.
+The Inflation Indexed National Savings Securities of December 2013 were linked to which index?|CPI|WPI|GDP deflator|Sensex|IINSS-C was linked to CPI with a 1.5 per cent fixed rate part.
+How many PSUs make up the CPSE ETF?|10|5|30|50|The CPSE ETF comprises shares of 10 blue-chip PSUs and was listed in April 2014.
+Each unit of a Gold ETF represents how much gold of what purity?|One gram of 0.995 purity|One kg of 0.999 purity|Ten grams of 0.916 purity|One tola of 0.750 purity|Gold ETFs track physical gold at one gram per unit of 0.995 purity.
+#Pension, Investment Trusts and New Markets
+When was the New Pension Scheme introduced by the Government?|22 December 2003|1 April 1999|15 August 2014|1 January 2010|The NPS was introduced on 22 December 2003 and was mandatory for central employees joining from 1 January 2004.
+From which year was the NPS opened to all citizens on a voluntary basis?|2009|2004|2015|2019|The scheme was extended to all citizens from May 2009.
+What is the Swavalamban Scheme?|A low-cost version of NPS for the economically disadvantaged|A scheme for crop insurance|A bank deposit scheme|A gold bond|Swavalamban, introduced in 2010, lowered costs of joining the NPS.
+What does the Atal Pension Yojana provide?|A defined minimum pension from age 60|A crop loan|A health cover|A housing loan|APY offers minimum pension of Rs. 1000 to Rs. 5000 per month from 60 years.
+What is the Financial Stability Development Council set up in December 2010?|An apex body chaired by the finance minister for financial stability|A body chaired by the RBI Governor for exchange rates|A body chaired by SEBI chairman for IPOs|A body under the IMF for pensions|FSDC strengthens financial stability and inter-regulatory coordination.
+How many members does the FATF have as per the text?|40 (38 countries and two organisations)|34 countries|20 countries|100 countries|India became the 34th member in June 2010.
+What is the objective of the FATF?|Combat money laundering and terrorist financing|Regulate stock exchanges|Provide development loans|Fix exchange rates|FATF sets international standards against money laundering and terror financing.
+Which assessment programme by IMF and World Bank was conducted for India in January 2013?|Financial Sector Assessment Programme|Structural Adjustment Programme|Poverty Reduction Programme|Trade Facilitation Programme|The joint FSAP assessed the Indian financial system.
+What is a REIT?|A close-ended trust investing in real estate to give returns to unit holders|A bank for real estate|A bond issued by SEBI|A loan to builders|REITs invest in revenue-generating property and must be listed.
+What proportion of a REIT's assets must be in completed revenue-generating properties?|At least 80 per cent|At least 50 per cent|At least 20 per cent|100 per cent|SEBI requires at least 80 per cent in completed revenue-generating properties.
+How do InvITs differ from REITs in the initial offer?|An initial offer is not mandatory for InvITs|An initial offer is mandatory for InvITs but not REITs|InvITs cannot be listed|InvITs invest only in real estate|InvITs need listing but not a mandatory initial offer.
+What do the letters E, S and G in ESG stand for?|Environmental, Social and Governance|Equity, Savings and Growth|Economic, Security and Governance|Energy, Society and Government|ESG criteria screen companies on environmental, social and governance aspects.
+Which committee recommended the Social Stock Exchange guidelines in India?|Working Group chaired by Ishaat Hussain|Narasimham Committee|Khan Committee|Jalan Committee|SEBI announced SSE guidelines in June 2020 after the Ishaat Hussain Working Group.
+In which Budget was setting up a Social Stock Exchange proposed?|Union Budget 2019-20|Union Budget 2013-14|Union Budget 2022-23|Union Budget 2008-09|The SSE was proposed under SEBI in Budget 2019-20.
+What is financialisation, as warned about in the Economic Survey 2024-25?|Dominance of financial markets in shaping policy and macroeconomic outcomes|Opening bank accounts for all|Growth of the banking sector only|Introduction of digital currency|Financialisation makes growth reliant on rising asset prices and leverage.

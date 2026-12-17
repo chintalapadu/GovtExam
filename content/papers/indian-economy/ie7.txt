@@ -1,0 +1,285 @@
+##External Sector in India
+#Forex reserves and external debt
+Forex reserves of an economy comprise foreign currency assets plus which other components?|Gold reserves, SDRs and Reserve Tranche Position in the IMF|Only gold reserves and bank deposits|Only SDRs and World Bank loans|Gold reserves and external commercial borrowings|Forex reserves are FCA added with gold, SDRs and the Reserve Tranche Position in the IMF.
+India's forex reserves stood at about how much at end-December 2024 as per the Economic Survey 2024-25?|US$ 640.3 billion|US$ 540.3 billion|US$ 740.3 billion|US$ 440.3 billion|Forex reserves were US$ 640.3 billion, covering 10.9 months of imports.
+India's forex reserves at end-December 2024 could cover imports for about how many months?|10.9 months|6.5 months|8.2 months|14.0 months|The reserves covered about 10.9 months of imports.
+According to the IMF, which country ranked 4th in forex reserves holdings at end-December 2024, after China, Japan and Switzerland?|India|Russia|Saudi Arabia|South Korea|India was the 4th largest forex reserves holder in the world.
+What was India's total external debt as of September 2024 as per the Economic Survey 2024-25?|US$ 711.8 billion|US$ 611.8 billion|US$ 811.8 billion|US$ 511.8 billion|Total external debt was US$ 711.8 billion.
+India's external debt as a ratio to GDP in 2024-25 (up to September 2024) was about:|19.4 per cent|23.4 per cent|27.4 per cent|15.4 per cent|The external debt to GDP ratio was 19.4 per cent, below the optimal threshold of 23-24 per cent.
+Which currency has the largest share in India's external debt?|US Dollar (53.4 per cent)|Indian Rupee (53.4 per cent)|Euro (53.4 per cent)|SDR (53.4 per cent)|External debt is mainly denominated in US dollars, followed by the INR at 31.2 per cent.
+What does a debt service ratio of 5.1 per cent for India indicate?|5.1 per cent of current account receipts goes to service external debt|5.1 per cent of GDP goes to service external debt|5.1 per cent of forex reserves goes to service external debt|5.1 per cent of exports is borrowed externally|Debt service ratio (principal plus interest) is measured against current account receipts.
+What share of India's external debt is concessional?|7.8 per cent|27.8 per cent|47.8 per cent|92.2 per cent|Concessional debt is 7.8 per cent and the remaining 92.2 per cent is commercial debt.
+#Exchange rate regimes and exchange rate in India
+Who regulated exchange rates under the fixed currency regime?|The IMF|The World Bank|The WTO|The central banks of each country|Under the fixed regime the IMF fixed each currency's rate against a basket of major currencies.
+Which country first blamed the fixed exchange rate system for its payment crisis and shifted to floating in 1973?|United Kingdom|United States|Japan|Germany|The UK switched to a floating regime in 1973, the year the IMF allowed members to choose either system.
+In a floating exchange rate system, the value of a currency is determined by:|Demand and supply in the foreign exchange market|Decisions of the IMF|A peg to gold|Orders of the World Bank|Floating (market-driven) rates are set by demand and supply of domestic and foreign currencies.
+A managed exchange rate system is best described as:|A hybrid of the fixed and flexible systems|A purely fixed system|A purely free-floating system|A system based on the gold standard|Governments influence rates directly or indirectly, mixing fixed and floating features.
+Which economy is cited as one where a currency board works well but failed in Argentina in 2002?|Hong Kong|Singapore|Japan|Canada|A currency board works well in Hong Kong while it failed in Argentina in 2002.
+In which year did India delink the rupee from the British Pound and move to a basket of currencies?|1975|1948|1965|1992|In September 1975 the rupee was delinked from the Pound and linked to a basket determined by the RBI.
+In which financial year did India move to the floating regime through its own method called the dual exchange rate?|1992-93|1991-92|1994-95|1985-86|India adopted the dual exchange rate in 1992-93 under LERMS.
+LERMS stands for:|Liberalised Exchange Rate Mechanism System|Limited Exchange Rate Monitoring Scheme|Liberalised External Reserve Management System|Linked Exchange Rate Monetary System|LERMS was announced in the Union Budget 1992-93 and operationalised in March 1993.
+In India's dual exchange rate system, which rate influences the other?|The market rate affects the official rate|The official rate affects the market rate|Both are fixed independently|The IMF rate affects both|The market-driven rate shows actual demand and supply and affects the official rate.
+#Currency terms
+What is devaluation?|An official cut in the exchange rate of a currency by its government|A fall in a floating currency's value due to the market|A rise in a currency's value by the market|An increase in interest rates by the central bank|Devaluation is official depreciation of a domestic currency against a foreign currency.
+Depreciation of a currency against another can take place only if the economy follows:|The floating exchange rate system|The fixed exchange rate system|The gold standard|A currency board|Market-driven depreciation is possible only under floating rates.
+The REER is a weighted average of nominal exchange rates adjusted for:|Relative price differences (inflation) between countries|Differences in interest rates|Differences in GDP growth|Differences in forex reserves|REER adjusts the nominal effective rate for relative inflation and relates to purchasing power parity.
+A currency that is in high demand worldwide, scarce and highly liquid is called:|Hard currency|Soft currency|Cheap currency|Heated currency|Hard currency enjoys the highest faith and is scarce, e.g. the US dollar.
+Which term denotes a domestic currency under pressure of depreciation because a hot hard currency is exiting the economy?|Heated currency|Dear currency|Cheap currency|Soft currency|A heated currency is under hammering as hard currency leaves quickly.
+Which economist first used the term cheap currency in the 1930s?|J. M. Keynes|Milton Friedman|Adam Smith|Paul Samuelson|Keynes used cheap currency for money flowing in when government repurchases its bonds before maturity.
+In 2016 the IMF SDR basket was expanded to include which new currency?|Chinese yuan|Indian rupee|Russian rouble|Brazilian real|By late 2015 the IMF allowed the SDR to be denominated in the yuan, implemented in 2016.
+#Current account, capital account and BoP
+Which of these is a current account transaction?|Export, import, interest payments and private remittances|Foreign direct investment|Foreign portfolio investment|External commercial borrowings|Current transactions include exports, imports, interest payments and remittances.
+For the first time in Indian economic history, India had a surplus current account for three consecutive years during:|2000-03|1991-94|2005-08|2010-13|India recorded current account surplus in 2000-03.
+India's current account deficit in 2024-25 (up to September) was about what share of GDP?|1.2 per cent|0.2 per cent|3.5 per cent|5.0 per cent|The CAD was 1.2 per cent of GDP (US$ 75.3 billion).
+The RBI projected the tolerable level of current account deficit to be in the range of:|2.0 to 2.5 per cent of GDP|0.5 to 1.0 per cent of GDP|4.0 to 5.0 per cent of GDP|6.0 to 7.0 per cent of GDP|As per the RBI Bulletin of December 2024 the tolerable CAD is 2.00 to 2.50 per cent of GDP.
+Which of the following appears in the capital account?|FDI and FPI|Merchandise exports|Remittances|Interest payments|Capital account records FDI, FPI, external borrowing, and foreign currency deposits of banks.
+The balance of payments is calculated on which principle?|Double-entry bookkeeping|Single-entry bookkeeping|Cash accounting|Cost accounting|BoP records every transaction as credit and debit like a company's balance sheet.
+A BoP crisis arises when:|Forex reserves cannot cover the BoP deficit|The trade balance is positive|Forex reserves exceed external debt|The current account is in surplus|If reserves cannot fill the BoP negativity, it is a BoP crisis and IMF help is the last resort.
+#Convertibility
+India made the rupee fully convertible on the current account on:|19 August 1994|1 July 1991|31 March 1997|15 August 1993|Current account full convertibility was operationalised on 19 August 1994.
+India's current account convertibility was carried out in line with which IMF provision?|Article VIII|Article IV|Article XIV|Article I|Article VIII prohibits exchange restrictions on current international transactions.
+Which committee in 1997 recommended moving towards full capital account convertibility?|S. S. Tarapore Committee|Narasimham Committee|Rangarajan Committee|Chelliah Committee|The Tarapore Committee (1997, and again 2006) laid down preconditions for CAC.
+Individuals in India are allowed to invest in foreign assets up to how much per annum under the liberalised capital account rules mentioned?|US$ 2,50,000|US$ 25,000|US$ 5,00,000|US$ 50,000|Individuals can invest up to US$ 2,50,000 per annum abroad.
+Which IMF condition on India in the early 1990s concerned the rupee?|Devaluation by 22 per cent|Revaluation by 22 per cent|Fixing the rupee to gold|Floating the rupee at once|India devalued the rupee by about 22 per cent, from 21 to 27 per US dollar.
+Under IMF conditions, India's peak customs duty was to be cut from 130 per cent to:|30 per cent|50 per cent|80 per cent|10 per cent|A drastic customs cut to a peak of 30 per cent was demanded.
+#SEZ, FDI and ECB
+Asia's first Export Processing Zone was set up in India at:|Kandla in 1965|Mumbai in 1970|Chennai in 1980|Noida in 1985|India set up the first EPZ in Kandla in 1965.
+The SEZ policy was announced in 2000 and later formalised through the:|SEZ Act, 2005|SEZ Act, 1991|Foreign Trade Act, 1992|FEMA, 1999|The SEZ Act, 2005 gave statutory form to the policy.
+For customs purposes, SEZs are treated as:|Foreign entities|Domestic areas|Ports|Union territories|SEZs are treated as foreign territory for customs regulations.
+Which sector's FDI limit was raised to 100 per cent from 74 per cent in the Union Budget 2025-26?|Insurance|Defence|Aviation|Telecom|The Budget 2025-26 raised the insurance FDI cap to 100 per cent.
+The new FDI norms require prior government clearance for investments from:|Countries sharing a land border with India|Countries in the OECD|Countries in the Quad|All G20 countries|The norm aims to check opportunistic takeovers, especially from China, during COVID-19.
+Which sector was the largest recipient of FDI equity inflows in April-November 2024-25?|Services sector (19.1 per cent)|Computer software and hardware (19.1 per cent)|Trading (19.1 per cent)|Non-conventional energy (19.1 per cent)|Services was the largest recipient, followed by computer software and hardware at 14.1 per cent.
+Under the liberalised ECB norms, eligible borrowers can raise up to how much per financial year under the automatic route?|US$ 750 million|US$ 250 million|US$ 1.5 billion|US$ 100 million|The limit is US$ 750 million per financial year with sector-wise limits abolished.
+The RBI set an overall prudential limit on ECB at what share of GDP?|6.5 per cent|2.5 per cent|9.5 per cent|12.5 per cent|The RBI replaced sectoral caps with a 6.5 per cent of GDP limit.
+Mandatory hedging of foreign loans is usually done through:|A forward contract|A fixed deposit|An import licence|A bank guarantee|Forward contracts in the currency of need neutralise foreign currency risk.
+#Export promotion and trade logistics
+Which scheme replaced MEIS and refunds embedded duties and taxes to exporters from January 2021?|RoDTEP|SEIS|EPCG|DFIA|RoDTEP is a WTO-compliant scheme; MEIS was found a prohibited subsidy by a WTO panel.
+SEIS gives duty credit scrips to exporters of:|Services|Agricultural goods|Capital goods|Software hardware|Services Exports from India Scheme rewards net foreign exchange earnings at 3 to 5 per cent.
+Under the EPCG scheme, exporters must fulfil an export obligation equal to how many times the duties saved?|Six times|Two times|Four times|Ten times|The obligation is six times the duty saved, to be fulfilled in six years.
+Advance Authorisation allows:|Duty-free import of inputs physically used in export products|Duty-free import of consumer goods|Refund of GST on domestic sales|Export credit insurance to banks|AA allows duty-free import of inputs incorporated in export products.
+Which agency provides export credit insurance to Indian exporters and banks?|ECGC|SIDBI|NABARD|IRDAI|The Export Credit Guarantee Corporation insures export consignments and bank export credit.
+The Krishi Udan scheme was launched in August 2020 to:|Help farmers transport agricultural products on air routes|Provide crop insurance|Offer fertiliser subsidy|Give farm loans at low interest|It improves value realisation for farmers by supporting transport of produce.
+The Trade Facilitation Agreement negotiated at the WTO came into force in:|February 2017|January 1995|December 2013|March 2020|The TFA came into force in February 2017; India formed the NCTF in August 2016.
+The National Committee on Trade Facilitation is chaired by:|The Cabinet Secretary|The Commerce Minister|The Finance Minister|The RBI Governor|The NCTF has the Cabinet Secretary as Chair.
+Which umbrella programme envisages building more than 80,000 km of roads and highways?|Bharatmala Pariyojana|Sagarmala|Dedicated Freight Corridor|Setu Bharatam|Bharatmala is the umbrella highways programme with about US$ 107 billion investment.
+Sagarmala aims at:|Port modernisation and port-led development|Building national highways|Developing inland airports|Modernising railway stations|Sagarmala covers port modernisation, connectivity, port-linked industrialisation and coastal development.
+Mandatory electronic toll collection for reducing time loss is known as:|FASTag|E-Sanchit|SWIFT|ICEGATE|FASTag is the mandatory electronic toll system among logistics process reforms.
+#India's trade, pharma, BIPA, RTAs and the Quad
+Total exports (merchandise plus services) in April-December 2024-25 reached about:|US$ 602.6 billion|US$ 402.6 billion|US$ 802.6 billion|US$ 302.6 billion|Total exports grew 6 per cent to US$ 602.6 billion.
+What was India's top export destination in the year covered by the Economic Survey 2024-25?|USA|China|UAE|Netherlands|The USA remained top, followed by UAE and the Netherlands.
+India is the third largest pharma producer in the world by volume after:|China and Italy|USA and Germany|Japan and France|Switzerland and UK|India is 3rd by volume and 14th by value.
+India's pharma sector depends excessively on which country for APIs and KSMs?|China|USA|Russia|Germany|Excessive dependence on China for APIs and Key Starting Materials is a challenge.
+In which year did India craft the Model BIT and sign its first BIPA with the United Kingdom in 1994?|1993|1985|2000|2016|A Model BIT was crafted in 1993; the first BIPA was with the UK in 1994.
+Under the new Model BIT of 2016, investors must first do what before international arbitration?|Exhaust local remedies|Seek IMF approval|Approach the WTO|Obtain RBI clearance|The refined ISDS provision requires exhausting local remedies first.
+Why is India not covered by the ICSID for investment disputes?|India is not its member|India is its founding member|India refused arbitration entirely|ICSID covers only trade disputes|India is not a member, so BIPAs include a dispute settlement clause.
+How many FTAs had India concluded by February 2025?|13 FTAs and 6 PTAs|8 FTAs and 3 PTAs|20 FTAs and 10 PTAs|5 FTAs and 12 PTAs|India had concluded 13 FTAs and 6 PTAs by February 2025.
+The India-Australia ECTA came into force on:|29 December 2022|1 May 2022|15 August 2021|1 January 2020|The India-UAE CEPA came into force in May 2022 and ECTA on 29 December 2022.
+The Quad comprises which four countries?|Australia, India, Japan and the United States|India, China, Japan and the United States|Australia, India, UK and Japan|Australia, India, Japan and South Korea|The Quad is an informal strategic forum of these four countries.
+The Quad's origin is traced to the joint rescue operation after which event?|Indian Ocean Tsunami of 2004|Gulf War of 1991|Asian financial crisis of 1997|Fukushima disaster of 2011|The 2004 tsunami relief by the four nations led to the Quadrilateral idea.
+The Special Rupee Vostro accounts are used for:|Settlement of trade in Indian rupees|Receiving FDI|Paying external debt|Issuing SDRs|The RBI framework invoices trade in INR and settles through special Vostro accounts.
+As per the BIS Triennial Survey 2022, the US dollar's share in global forex turnover was:|88 per cent|58 per cent|68 per cent|98 per cent|The dollar accounted for 88 per cent while the INR had 1.6 per cent.
+##International Economic Organisations and India
+#International monetary system and Bretton Woods
+The international monetary system (IMS) refers to:|Customs, rules, instruments, facilities and organisations facilitating international payments|Only the gold standard|Only the IMF and World Bank|Domestic banking rules of a country|The IMS covers the rules and organisations that facilitate international payments.
+An IMS is evaluated in terms of which three attributes?|Adjustment, liquidity and confidence|Growth, inflation and employment|Savings, investment and trade|Equity, efficiency and stability|Adjustment, liquidity and confidence are the three evaluation criteria.
+In the IMS evaluation, liquidity refers to:|The amount of foreign reserves available to settle BoP crises|The speed of correcting BoP crises|Faith in the adjustment mechanism|The ease of converting domestic assets|Liquidity is the foreign currency reserves available to settle BoP problems.
+In the IMS evaluation, adjustment refers to:|The process of correcting BoP crises of member nations|The size of foreign exchange reserves|The faith nations place in reserve values|The distribution of trade gains|Adjustment means correcting BoP crises at minimum cost and time.
+The Bretton Woods conference was held in July 1944 in which US state?|New Hampshire|California|New York|Texas|Representatives of 44 countries met at Bretton Woods, New Hampshire.
+The IMF and the World Bank are popularly called:|Bretton Woods twins|Geneva twins|Marshall twins|Washington siblings|Both were set up together at Bretton Woods with headquarters in Washington DC.
+Which plan was ultimately agreed at Bretton Woods?|The US plan led by Harry D. White|The British plan led by J. M. Keynes|The Schumacher plan|The Soviet plan|The US plan prevailed over Keynes's Bancor proposal.
+Keynes's proposed supranational currency for the International Clearing Union was called:|Bancor|Euro|Special Drawing Right|Eurodollar|Bancor was conceptualised by Keynes and Schumacher during 1940-42.
+Which Governor of the People's Bank of China in March 2009 proposed SDRs as a global reserve currency?|Zhou Xiaochuan|Wang Yi|Xi Jinping|Li Keqiang|Zhou Xiaochuan called Keynes's Bancor approach farsighted.
+The Triffin dilemma refers to the difficulty faced by:|Reserve currency issuers balancing domestic monetary goals and global reserve demand|Developing countries repaying debt|Banks managing liquidity|Exporters hedging risk|A national currency is unsuitable as a global reserve currency because of this dilemma.
+#International Monetary Fund
+The IMF became operative on:|27 December 1945|1 January 1944|30 September 1961|1 January 1995|The IMF was formed in 1944 and became operative on 27 December 1945.
+Who is India's ex-officio Governor on the IMF Board of Governors?|The Finance Minister|The Prime Minister|The RBI Governor|The Commerce Minister|The RBI Governor is the Alternate Governor.
+How many directors are there on the IMF Board of Executive Directors?|24|12|44|5|The Board consists of 24 directors appointed or elected by members or groups.
+India's constituency at the IMF includes which three other countries?|Bangladesh, Sri Lanka and Bhutan|Nepal, Pakistan and Myanmar|Maldives, Nepal and Afghanistan|Bangladesh, Nepal and Bhutan|India's Executive Director also represents these three countries.
+How much of an IMF member's quota is paid in cash in reserve currency?|25 per cent|50 per cent|75 per cent|10 per cent|25 per cent is paid in cash and the remaining 75 per cent in securities.
+How many SDRs was India allocated in the August 2021 additional allocation?|SDR 12.57 billion|SDR 3.56 billion|SDR 3.9 billion|SDR 1.09 billion|India was allocated SDR 12.57 billion, raising holdings to SDR 13.66 billion.
+In which fiscal year did India sign the Extended Fund Facility agreement with the IMF?|1981-82|1991-92|1971-72|2001-02|India borrowed from the IMF in 1981-84 and again in 1991.
+India has been participating in the IMF Financial Transactions Plan since:|September 2002|January 1991|March 1981|July 2010|India became a contributor in 2002 when its BoP and reserves were strong.
+In the IMF quota formula agreed in 2008, which variable has the highest weight?|GDP (50 per cent)|Openness (50 per cent)|Economic variability (50 per cent)|International reserves (50 per cent)|GDP 50, openness 30, variability 15 and reserves 5 per cent.
+What weight does international reserves carry in the IMF quota formula?|5 per cent|15 per cent|30 per cent|50 per cent|Reserves carry 5 per cent weight.
+GDP in the IMF quota formula is measured through a blend of market exchange rate GDP and PPP GDP in what ratio?|60 per cent and 40 per cent|50 per cent and 50 per cent|40 per cent and 60 per cent|70 per cent and 30 per cent|Market exchange rate GDP has 60 per cent weight and PPP GDP 40 per cent.
+#World Bank group
+How many institutions does the World Bank Group today consist of?|Five|Three|Seven|Ten|IBRD, IDA, IFC, MIGA and ICSID form the group.
+Which is the oldest institution of the World Bank group, started functioning in 1945?|IBRD|IDA|IFC|MIGA|IBRD began with reconstruction of war-ravaged regions.
+The IDA, set up in 1960, is also known as the:|Soft window of the World Bank|Private arm of the World Bank|Insurance arm of the World Bank|Arbitration arm of the World Bank|IDA gives interest-free credits to poorer economies.
+IDA credits are extended mainly to economies with per capita income below:|US$ 895|US$ 5,000|US$ 10,000|US$ 2,500|IDA credits are for 35-40 years with a 10-year grace period.
+When did India graduate from the IDA?|Financial year 2014|Financial year 1960|Financial year 1991|Financial year 2020|India did not avail IDA support after 2015 as it graduated in 2014.
+The IFC, set up in 1956, is known as the:|Private arm of the World Bank|Soft window of the World Bank|Insurance agency of the World Bank|Dispute body of the World Bank|IFC lends to private sector companies of member nations.
+MIGA, set up in 1988, offers guarantees against which type of risk?|Non-commercial or political risk|Interest rate risk|Exchange rate fluctuation of every kind|Ordinary commercial loss|MIGA insures foreign investors against currency transfer, expropriation, war and civil disturbance.
+The ICSID was set up in:|1966|1945|1956|1988|It settles investment disputes between foreign investors and host countries.
+India's lending relationship with the IBRD began in:|1949|1945|1960|1991|The IBRD commenced lending for India in 1949.
+After the 2010 reforms, India became what rank shareholder in the IBRD?|7th largest|1st largest|3rd largest|11th largest|India moved up from 11th to 7th largest shareholder.
+#ADB, OECD and WTO
+The Asian Development Bank was set up in 1966 with headquarters at:|Manila, Philippines|Tokyo, Japan|Beijing, China|Singapore|It began with 31 founding members, India being one.
+Who is India's Governor on the Board of Governors of the ADB?|The Union Finance Minister|The RBI Governor|The Prime Minister|The Commerce Minister|The Secretary, Department of Economic Affairs, is the Alternate Governor.
+The OECD was officially born on:|30 September 1961|14 December 1960|1 January 1947|27 December 1945|The Convention signed on 14 December 1960 came into force on 30 September 1961.
+The OECD grew out of which earlier body that ran the Marshall Plan?|OEEC (1947)|ADB|GATT|EEC|The Organisation for European Economic Co-operation was established in 1947.
+Since which year has India had `enhanced engagement' with the OECD?|2007|1947|1998|2017|India has been a Key Partner since 2007.
+How many member countries does the OECD have today as per the text?|38|27|50|166|Thirty-eight OECD countries cooperate regularly.
+The WTO was established as a result of which round of negotiations?|Uruguay Round (1986-94)|Doha Round|Tokyo Round|Kennedy Round|The Uruguay Round led to the WTO, replacing GATT.
+Which two principles ensure non-discrimination under WTO rules?|National Treatment and Most Favoured Nation treatment|Free trade and protectionism|Subsidy and quota|Dumping and tariff|MFN stops discrimination among members, national treatment between imports and domestic goods.
+Which WTO Ministerial Conference was held in Abu Dhabi in February 2024?|13th|10th|12th|9th|MC13 was held on 26-29 February 2024.
+The WTO ministerial conferences are held at least once in:|Two years|Five years|Every year|Ten years|The Ministerial Conference is the highest decision-making body of the WTO.
+At MC13, India sought a permanent solution on:|Public stockholding for food security|Fisheries subsidies|Digital tariffs|Services trade|No agreement was reached on agriculture and public stockholding.
+The peace clause on public stockholding was agreed at which Ministerial Conference?|10th Ministerial Conference, Bali 2013|9th Conference, Geneva 2011|11th Conference, Buenos Aires 2017|13th Conference, Abu Dhabi 2024|The peace clause agreed at Bali, 2013 currently privileges only India.
+The WTO dispute settlement system has been non-operative because:|The USA vetoed appointments to it|India blocked it|China withdrew from it|The EU cancelled it|The dispute settlement system has been non-operative since the USA vetoed it about 4 years earlier.
+At MC13, which countries opposed extending the moratorium on e-commerce tariffs?|India and South Africa|China and Brazil|USA and EU|Japan and Russia|Most countries backed the extension, but India and South Africa opposed.
+#BRICS bank, AIIB and reforms
+The BRICS bank is formally called the:|New Development Bank|Asian Development Bank|Contingent Reserve Bank|South Development Bank|The NDB was created by the Fortaleza Declaration in July 2014.
+The NDB's initial subscribed capital was:|US$ 50 billion shared equally|US$ 100 billion shared equally|US$ 10 billion shared by China|US$ 250 billion|The five nations equally share the US$ 50 billion capital.
+The BRICS Contingent Reserve Arrangement is of what size?|US$ 100 billion|US$ 50 billion|US$ 500 billion|US$ 10 billion|The CRA provides currency swaps in response to short-term BoP pressures.
+In the CRA, which country contributes the highest share (41 per cent)?|China|India|Russia|Brazil|India, Brazil and Russia contribute 18 per cent each, South Africa 5 per cent.
+What voting principle did the Fortaleza Declaration adopt for the NDB?|One nation one vote|Voting by capital share|Veto for the largest member|Weighted by GDP|This makes the NDB more equitable than the Bretton Woods institutions.
+The AIIB was launched in 2014 by:|China|Japan|United States|India|It began with 21 Asian founding members.
+India's shareholding in the AIIB is the second highest after which country?|China|Russia|Japan|Germany|China holds about 30.89 per cent while India holds 8.68 per cent.
+India is the AIIB's:|Largest borrower|Smallest shareholder|Non-member|Largest lender|India is the largest borrower, with over one-third of total loans.
+Which two major countries have not joined the AIIB?|United States and Japan|Russia and Brazil|Germany and France|Canada and Australia|Experts suggested they should support it.
+The Chiang Mai Initiative was created to establish:|A network of bilateral currency swap pacts after the Asian crisis|A regional development bank in Latin America|A common currency for ASEAN|A trade tariff union|It was formed by 10 ASEAN nations plus China, South Korea and Japan.
+Under G20 reform proposals, IMF resources were to be increased from US$ 250 billion to:|US$ 750 billion|US$ 500 billion|US$ 1 trillion|US$ 400 billion|The IMF reform proposals also include merit-based selection of the head and ending the US veto.
+##Tax Structure in India
+#Basics of tax and methods of taxation
+Where a tax leaves its final burden is called its:|Incidence|Impact|Elasticity|Buoyancy|Incidence is the point of final burden, while impact is the point of initial burden.
+In a direct tax, incidence and impact fall:|On the same person|On different persons|On the government|On the producer only|A direct tax like income tax hits and burdens the same person.
+Which of these is an indirect tax?|GST|Income tax|Interest tax|Corporate income tax|Indirect taxes have impact and incidence at different points, as burden shifts to consumers.
+Progressive taxation means:|Rates of tax increase with increasing income or volume|Rates of tax decrease with increasing income|Same rate at all income levels|No tax on high incomes|Indian income tax with its slabs is a typical example.
+Regressive excise duty in India at one time was used to promote:|Small-scale industries|Large corporations|Exporters|Agriculture|Burden decreased with increasing volumes of production by small-scale units.
+Proportional taxation has:|Fixed rates for every level of income or production|Rising rates with income|Falling rates with income|Rates set by the IMF|It is used as a complement to progressive or regressive methods.
+Which are the five principles of a good tax system?|Fairness, efficiency, administrative simplicity, flexibility and transparency|Equity, growth, stability, liquidity and speed|Simplicity, secrecy, progression, rigidity and flexibility|Fairness, profit, equality, certainty and rigidity|There is a broad consensus on these five principles.
+Horizontal equity means:|Individuals in similar situations pay similar taxes|Better-off people pay more tax|All pay the same flat tax|Only corporates pay tax|Vertical equity is when better-off people pay more.
+The double dividend of a tax refers to:|Raising revenue while serving social purposes such as reducing pollution|Collecting tax twice|Taxing both income and wealth|Giving a refund and a subsidy|Taxes on pollution or smoking raise revenue and serve broader social goals.
+Tax buoyancy is the response of tax revenue to a change in:|GDP|Tax rates|Inflation|Interest rates|A tax is buoyant when revenue grows with GDP without rate increases.
+Tax elasticity measures changes in tax revenue in response to changes in:|Tax rates|GDP|Population|Money supply|Elasticity shows the relationship between revenue and tax rate changes.
+Which committee recommended simplification of tax as a major plank of tax reform in India?|Chelliah Committee|Rangarajan Committee|Tarapore Committee|Wanchoo Committee|The Chelliah Committee recommended administrative simplicity.
+#VAT and GST
+VAT is collected at:|Every stage of value addition|Only the final sale|Only the manufacturing stage|Only the import stage|VAT is multi-point and avoids tax on tax or the cascading effect.
+In which year did the Centre start collecting excise duty on the VAT method as CENVAT?|1996|1991|2005|2017|CENVAT was introduced in 1996 as a Central VAT on excise.
+State VAT replacing sales tax was introduced in India on:|1 April 2005|1 July 2017|1 April 1991|1 April 2010|All states adopted it by 2008-09.
+The GST was enforced in India on:|1 July 2017|1 April 2016|1 January 2015|1 April 2018|GST merged 17 existing central and state indirect taxes.
+Which constitutional amendment paved the way for GST?|101st Amendment|42nd Amendment|73rd Amendment|86th Amendment|The Constitution (101st Amendment) was cleared by Parliament in August 2016.
+The GST Council was created by the Government in:|September 2016|July 2017|April 2006|December 2013|It recommends rates, floor rates and exemptions to the Union and States.
+Which of the following is outside the GST ambit at its introduction?|Alcohol for human consumption and five petroleum products|Services|Textiles|Medicines|Petroleum crude, petrol, diesel, natural gas and ATF were left out along with liquor.
+Which GST is levied on inter-state transactions of goods and services?|Integrated GST|State GST|Central GST|Union Territory GST|IGST applies to inter-state supplies.
+The GST rate bands (in per cent) set at introduction were:|5, 12, 18 and 28|1, 5, 10 and 20|3, 6, 12 and 24|0, 8, 16 and 32|A cess was additionally levied on luxury cars, aerated drinks, pan masala and tobacco.
+States are compensated for revenue loss due to GST for how many years?|Five years|Three years|Ten years|One year|The base year was 2015-16 with a 14 per cent growth rate.
+The GST exemption threshold for normal states was set at:|20 lakh|10 lakh|50 lakh|1.5 crore|It is 10 lakh for Special Category States.
+Total GST collection in 2023-24 was about:|20.18 lakh crore|10.18 lakh crore|30.18 lakh crore|5.18 lakh crore|That was 11.7 per cent more than the previous year.
+The number of GST taxpayers increased from 70 lakh in 2017 to about what by June 2024?|1.41 crore|2.5 crore|10 lakh|50 lakh|GST has also spurred formalisation of non-formal firms.
+The e-Way bill is meant for:|Electronic tracking of goods transport above a threshold value|Filing income tax returns|Paying customs duty|Registering a company|It deters misreporting by enabling physical verification.
+#Other taxes: Pigouvian, CTT, STT, capital gains, MAT
+A Pigouvian tax is imposed on transactions that create:|Negative externalities|Positive externalities|High profits|Foreign exchange|Carbon tax and environmental taxes are examples named after Arthur C. Pigou.
+The Commodities Transaction Tax was reintroduced in Union Budget 2013-14 for non-agricultural commodity futures at:|0.01 per cent|0.1 per cent|1 per cent|0.5 per cent|It equals the STT rate on equity futures.
+The Securities Transaction Tax came into effect on:|1 October 2004|1 April 2008|1 July 2017|1 April 1991|STT is collected by stock exchanges for the Government.
+Short-term capital gains tax on shares since 2008 stands at:|15 per cent|10 per cent|20 per cent|30 per cent|Initially reduced to 10 per cent, later raised to 15 per cent since 2008.
+For shares and mutual funds, a short-term capital gain applies if sold within:|12 months|36 months|24 months|6 months|For other assets the period is 36 months.
+MAT is imposed on zero tax companies at what rate of book profit?|18.5 per cent|10 per cent|25 per cent|30 per cent|MAT was first imposed in 1997-98 under Section 115JB.
+MAT credit can be carried forward for how many years after the extension?|15 years|5 years|10 years|3 years|The period was increased from 10 to 15 years.
+#Corporate tax and international taxation
+In September 2019, the base corporate tax for existing companies was cut to:|22 per cent|30 per cent|25 per cent|15 per cent|The effective rate fell from 34.61 to 25.17 per cent.
+New manufacturing companies registered on or after 1 October 2019 got a corporate tax rate of:|15 per cent|10 per cent|22 per cent|25 per cent|The effective rate fell to 17.16 per cent.
+The dividend distribution tax (DDT) was abolished from:|Financial year 2020-21|Financial year 2017-18|Financial year 2014-15|Financial year 2022-23|Dividends are now taxed in the hands of recipients at slab rates.
+What was the rate of DDT till March 2020?|15 per cent|10 per cent|20 per cent|25 per cent|The change is estimated to cost 25,000 crore annually.
+Tax inversion refers to a firm:|Basing its headquarters in a low-tax country while operating in high-tax countries|Charging lower export prices to a subsidiary|Evading tax illegally|Paying taxes twice|It is a legal method of tax avoidance.
+BEPS stands for:|Base Erosion and Profit Shifting|Balance of External Payments System|Budget Estimate and Profit Sharing|Basic Excise and Price Setting|MNCs shift profits from high-tax to low-tax countries.
+India became the first country to tax online services of non-resident entities through the:|Equalisation levy|Digital sales tax|Windfall tax|Cess on services|Introduced in 2016 at 6 per cent on payments exceeding 1 lakh annually.
+Countervailing duty is imposed when the exporting nation:|Offers export subsidies|Dumps goods below fair price|Devalues its currency|Raises tariffs|Anti-dumping duty applies when goods are exported below fair market price.
+Which of these is considered a tax haven?|British Virgin Islands|Germany|India|Japan|Tax havens like BVI and Bermuda offer low taxes and financial secrecy.
+#Legitimacy, tax administration and Finance Commission
+Which famous terminology of Albert Hirschman did the Economic Survey 2015-16 quote on state legitimacy?|Exit from state|Voice of state|Loyalty to state|Rise of state|The Survey argued that building fiscal capacity requires legitimacy of the state.
+India's rank in Doing Business 2019 improved to:|63rd|142nd|79th|156th|India jumped from 142nd in 2014 to 63rd in 2019.
+India's rank in ease of paying taxes in 2019 was:|115|156|63|190|It had improved from 156 in 2014.
+The tax administration platform launched in August 2020 is called:|Transparent Taxation - Honouring the Honest|Digital Tax India|Tax Seva Setu|Faceless India Mission|It has faceless assessment, faceless appeals and Taxpayers' Charter as its pillars.
+The National Faceless Assessment Centre is headed by:|Principal Chief Commissioner of Income Tax|Finance Secretary|CBDT Chairman|RBI Governor|It is the sole point of contact between the taxpayer and the department.
+The tax ombudsmen for direct and indirect taxes were abolished in:|February 2019|2003|2011|August 2020|They proved ineffective as they lacked statutory backing.
+The portal dedicated to income tax grievance redressal is called:|e-nivaran|e-Sanchit|SWIFT|Turant|Aaykar Sewa Kendras are also part of the redressal system.
+The 15th Finance Commission was chaired by:|N. K. Singh|Y. V. Reddy|Vijay Kelkar|C. Rangarajan|Its final report for 2021-26 was tabled on 1 February 2021.
+Which population data did the 15th Finance Commission use for determining state shares?|2011 population data|1971 population data|2001 population data|2021 population data|It also used a demographic performance criterion rewarding lower fertility.
+The 15th Finance Commission recommended grants to states and local bodies worth about:|10.3 lakh crore|3.2 lakh crore|20 lakh crore|1.5 lakh crore|The grants cover 2021-26 period including revenue deficit grants to 17 states.
+The 15th Finance Commission suggested the Centre bring fiscal deficit down to what share of GDP by 2025-26?|4 per cent|3 per cent|5 per cent|6 per cent|States' limits were 4, 3.5 and 3 per cent of GSDP over the period.
+The Modernisation Fund for Defence and Internal Security has an estimated corpus of:|2,38,354 crore|1,53,354 crore|50,000 crore|5,00,000 crore|Of this, 1,53,354 crore is transferred from the Consolidated Fund of India.
+##Public Finance in India
+#Budget basics and expenditure classification
+Which ancient Indian treatise discusses treasury, sources of revenue, accounts and audit?|Arthashastra of Kautilya|Manusmriti|Nitisara|Mahabharata|Public finance is referenced in Kautilya's Arthashastra.
+The word budget comes from the French word bouget, meaning:|A leather bag|A coin box|A ledger|A treasury|The bag carried the financial statement presented in Parliament.
+Which Article of the Constitution provides for the Annual Financial Statement?|Article 112|Article 110|Article 265|Article 266|The Union Budget is presented under Article 112 and similarly for the states.
+In the Budget for 2025-26, the provisional estimate data (PE) refers to which year?|2024-25|2023-24|2025-26|2026-27|PE gives the current year's provisional data; actuals are for 2023-24 and BE for 2025-26.
+Which estimate is a current estimate of either the budgetary or provisional estimates?|Revised Estimate|Advance Estimate|Quick Estimate|Final Estimate|RE is interim data showing the contemporary situation.
+Developmental and non-developmental expenditure was replaced by plan and non-plan expenditure in:|1987-88|1950-51|1997-98|2017-18|The change was suggested by the Sukhamoy Chakraborty Committee.
+Who headed the panel in September 2011 that suggested replacing Plan and Non-Plan with Capital and Revenue expenditure?|C. Rangarajan|Vijay Kelkar|Bimal Jalan|N. K. Singh|The panel found the plan and non-plan distinction dysfunctional.
+From which fiscal year did India shift from plan and non-plan to revenue and capital classification?|2017-18|2011-12|2005-06|1997-98|This was announced in the Union Budget 2017-18.
+Output and Outcome Budgeting was introduced by the Central government in the Budget for:|2005-06|2017-18|1997-98|2013-14|Non-plan expenditure remained outside its purview.
+Which of the following is a non-tax revenue receipt of the government?|Dividends from PSUs|Income tax|GST|Customs duty|Non-tax revenue includes PSU profits, interest on loans, fees, fines and grants.
+Grants received by the Central government are always:|External|Internal|From states|From the RBI|Grants are external for the Centre and internal for state governments.
+Which of these is a revenue expenditure?|Interest payments and subsidies|Construction of dams|Loan disbursals|Purchase of foreign bonds|Revenue expenditure is consumptive and does not create productive assets.
+Which of these is a capital receipt?|Loan recovery|Corporation tax|Fees and fines|Dividend from PSUs|Loan recovery, borrowings and other receipts like small savings are capital receipts.
+#Deficits
+Revenue deficit as a fiscal term has been used in India since:|1997-98|1991-92|2003-04|1950-51|Revenue deficit arises when revenue receipts are lower than revenue expenditures.
+Effective revenue deficit was introduced in the Union Budget of:|2011-12|2005-06|2017-18|1997-98|It excludes grants for creation of capital assets (GoCAs).
+Which of these is a grant for creation of capital assets mentioned in the text?|Pradhan Mantri Gram Sadak Yojana|Salary payments|Interest payments|Defence pensions|GoCAs are grants to states for centrally sponsored programmes creating assets.
+Fiscal deficit is the balance of:|Total receipts and total expenditures|Revenue receipts and revenue expenditure|Tax revenue and non-tax revenue|Exports and imports|When total expenditure exceeds total receipts, it is a fiscal deficit.
+The fiscal deficit target for 2025-26 in the Union Budget was:|4.4 per cent of GDP|3.0 per cent of GDP|5.6 per cent of GDP|6.4 per cent of GDP|It was lower than the revised estimate of 4.8 per cent for 2024-25.
+The primary deficit is:|Fiscal deficit minus interest liabilities|Fiscal deficit plus interest liabilities|Revenue deficit minus grants|Capital deficit minus loans|It shows the deficit without interest payments.
+The Union Budget 2025-26 set a primary deficit target of:|0.8 per cent of GDP|2.5 per cent of GDP|1.8 per cent of GDP|3.3 per cent of GDP|The revised estimate for 2024-25 was 1.3 per cent.
+Monetised deficit refers to the part of fiscal deficit provided by:|The RBI|The World Bank|Commercial banks|State governments|It is shown as an amount or percentage of GDP since 1997-98.
+From which year did the RBI stop being compelled to subscribe to G-Secs?|2007|1997|2013|2003|The compulsion was dropped in 2007; the RBI now manages government borrowing.
+The 14-Day Intermediate Treasury Bills were put in place in:|2013|1997|2007|2003|They meet short-term government needs and are not subscribed by the RBI.
+Government's estimated market borrowings in the Union Budget 2025-26 were about:|14.8 lakh crore|5.8 lakh crore|24.8 lakh crore|8.8 lakh crore|It is higher than the revised estimate of 14.13 lakh crore for 2024-25.
+The Union Budget in India has been presented as a surplus budget:|Never|Every alternate year|In the Second Plan only|Since 1991|The text states that India has never presented a surplus budget.
+India became a revenue-surplus state in which Plan period?|Second Plan|First Plan|Fourth Plan|Eighth Plan|Experts did not appreciate it as it led to tax evasion and black money.
+#Deficit financing
+In which country was deficit financing first tried in the early 1930s?|United States|United Kingdom|India|Germany|The US used it to emerge from the Great Depression of 1929.
+In which year did India first try deficit financing?|1969|1947|1991|2003|It became routine from the 1970s.
+Which is the best means of managing deficit as per the preference order given?|External aid|Internal borrowings|Printing currency|External commercial loans|Aid is the best money, especially if interest-free; printing currency is the last resort.
+The IMF advised India in 1990-91 to keep fiscal deficit at about:|4.5 per cent of GDP|2.5 per cent of GDP|6.5 per cent of GDP|8 per cent of GDP|This was judged sustainable with soft foreign aid.
+Why are external borrowings preferred over internal ones?|They avoid the crowding out effect and bring foreign currency|They are always interest-free|They increase inflation|They need no repayment|Internal borrowing crowds out private investment.
+Which means of deficit financing is the last resort and causes inflation?|Printing currency|External aid|External borrowings|Internal borrowings|It also creates pressure for upward wage revisions, leading to a vicious cycle.
+Sovereign Green Bonds of three-year tenure raising 20,000 crore from the external market were issued in:|2023-24|2019-20|2015-16|2021-22|The proceeds finance green public infrastructure.
+Which composition of fiscal deficit is considered the best?|Fiscal deficit with a revenue surplus or zero revenue expenditure|Deficit used wholly for revenue expenditure|Deficit used mostly for subsidies|Deficit used for interest payments|Using deficit for capital expenditure is better than for revenue expenditure.
+Fiscal policy was first linked to economic performance in theory by:|J. M. Keynes|Adam Smith|Milton Friedman|Alfred Marshall|Keynes developed the first theory linking fiscal policy and economic performance.
+Government transfer payments are:|Income support to the poor, unemployed and elderly|Purchase of foodgrains|Salaries to employees|Construction of roads|They differ from expenditure on goods and services.
+In which phase did India's deficits appear as Budgetary Deficits with no concept of deficit financing?|First phase 1947-70|Second phase 1970-91|Third phase after 1991|Fourth phase after 2003|The first phase also saw bank nationalisation and large PSUs.
+The Long-Term Fiscal Policy discussion paper was presented by the Government in:|December 1985|December 1991|March 2003|February 1950|It was the first long-term perspective on the fiscal issue.
+#Fiscal situation, FRBM and consolidation
+The Central government's fiscal deficit in 1990-91 stood at about:|7.85 per cent of GDP|3.5 per cent of GDP|10.5 per cent of GDP|5.0 per cent of GDP|FD rose from below 4 per cent in the 1970s to 7.85 per cent in 1990-91.
+India's revenue deficit reached its highest level of 3.26 per cent of GDP in:|1990-91|1980-81|2003-04|1975-76|RD kept increasing after 1979-80.
+Why were the States' deficits described as self-limiting?|They lacked independent powers to borrow from the RBI or market under the overdraft scheme|They had no expenditure responsibility|They received unlimited grants|They were exempt from FRBM|Cutting deficits hurt social sector and capital expenditure.
+Which are the three factors explaining why fiscal deficits were hard to contain?|Political, institutional and ethical|Social, cultural and legal|Monetary, trade and exchange|Industrial, agricultural and service|Subsidies and populist spending are part of the political factor.
+Government debt is a stock of liabilities, whereas deficit is:|A flow of new borrowing|A stock of assets|A tax measure|A foreign exchange flow|Debt and deficit are not the same thing.
+The FRBM Act was enacted on:|26 August 2003|31 March 2008|1 July 2017|5 July 2004|It came into effect on 5 July 2004.
+Under the FRBM Act, the target for eliminating revenue deficit was initially:|31 March 2008|31 March 2003|31 March 2015|31 March 2020|It was revised by the UPA government to 31 March 2009.
+Under FRBMA rules, RD was to be cut by how much per annum?|0.5 per cent of GDP|0.3 per cent of GDP|1.0 per cent of GDP|2.0 per cent of GDP|FD was to be cut by 0.3 per cent per annum.
+Under the FRBM Act, the RBI was barred from subscribing to primary issues of government securities from:|2006-07|1997-98|2013-14|2003-04|Government borrowing from the RBI was allowed only through WMAs.
+Which statement is NOT one of the three statements laid before Parliament under FRBM?|Revenue Deficit Statement|Fiscal Policy Strategy Statement|Medium-Term Fiscal Policy Statement|Macro-economic Framework Statement|FPSS, MTFPS and MFS are the three statements.
+Which committee reviewed the FRBM Act and suggested debt as the anchor of fiscal policy?|N. K. Singh Committee|Kelkar Committee|Chelliah Committee|Shankar Acharya Committee|It also suggested 60 per cent debt-to-GDP for General government.
+The N. K. Singh Committee recommended a debt target of 60 per cent of GDP for the general government, with how much for the Centre?|40 per cent|20 per cent|30 per cent|50 per cent|It was 40 per cent for the Centre and 20 per cent for states by 2020-21.
+The escape clause in the amended FRBM Act allows a deviation in fiscal deficit target of:|0.5 per cent|1.0 per cent|2.0 per cent|0.1 per cent|The amendment was made in 2018-19.
+Which Finance Commission advised letting states market borrow after enacting FRAs?|Twelfth Finance Commission|Tenth Finance Commission|Fourteenth Finance Commission|Fifth Finance Commission|By March 2016 all states and UTs had implemented FRAs.
+The WMA scheme under which the government commits borrowing amounts to the RBI commenced in:|1997|1991|2003|2013|WMAs were meant to bring transparency in public expenditure.
+#Zero-based budgeting, OOF, cut motions and trilemmas
+Zero-based budgeting was first proposed for government budgeting by:|Peter Phyrr|J. M. Keynes|Paul Samuelson|Milton Friedman|Jimmy Carter first introduced it in the public sector as Governor of Georgia.
+Which US President first used ZBB for a nation state in his 1979 Budget?|Jimmy Carter|Richard Nixon|Ronald Reagan|John Kennedy|It was the first use of ZBB for any nation state.
+Which are the three questions of ZBB?|Should we spend, how much and where|What to tax, when and how|Who to tax, how much and why|Whether to borrow, from whom and when|These must be answered objectively before spending.
+Which is a limitation of ZBB mentioned in the text?|Charged expenditure is outside Parliament's scrutiny|It increases defence cuts|It requires no cost-benefit analysis|It reduces the power of the Finance Ministry|Defence and law and order also defy cost-benefit analysis.
+The Output-Outcome Framework was developed by the GoI by:|2019-20|2005-06|2011-12|1997-98|DMEO at NITI Aayog has supported it since 2017.
+OOF monitors Central Sector and Centrally Sponsored Schemes accounting for about what share of budget expenditure?|40 per cent|10 per cent|75 per cent|90 per cent|It shifts from physical and financial progress to outcome-based governance.
+A Token Cut motion intends to reduce the demand by:|100|1|1,000|A specified lump sum|It expresses a specific grievance.
+A Disapproval of Policy Cut intends to reduce the demand to:|1|100|Zero|10|It represents disapproval of the policy underlying the demand.
+The process in which the Speaker puts all outstanding demands directly to vote is called:|Guillotine|Token cut|Economy cut|Vote on account|It ends discussion on the Budget.
+Mundell's impossible trinity states that a country cannot simultaneously have:|Free capital flows, a fixed exchange rate and independent monetary policy|Low inflation, high growth and full employment|Free trade, low tax and balanced budget|Fixed exchange rate, high tariffs and low deficit|It is based on the Mundell-Fleming model of the 1960s.
+Who argued that more globalisation requires giving up some democracy or national sovereignty?|Dani Rodrik|Martin Wolf|Niall Ferguson|Dirk Schoenmaker|Rodrik's trilemma links globalisation, democracy and sovereignty.
+#DBT, fiscal year, public debt and general government finances
+JAM trinity stands for:|Jan Dhan-Aadhaar-Mobile|Jobs-Agriculture-Market|Jan Dhan-Aadhaar-Medical|Jobs-Aadhaar-Mobile|JAM enables Direct Benefit Transfer into Aadhaar-seeded accounts.
+DBT was launched in which year?|2013|2015|2005|2020|It began with 24 schemes in 43 districts as a pilot.
+In which year was the Shankar Acharya committee on a new financial year set up?|2016|1991|2003|2020|It looked at the desirability and feasibility of a new financial year.
+NITI Aayog proposed which fiscal year in its discussion paper?|January-December|April-March|July-June|October-September|It was aimed at aligning the budget with monsoon forecasts.
+Which Article authorises the Union government to borrow inside and outside India?|Article 292|Article 293|Article 112|Article 266|States are mandated by Article 293 to borrow only inside the country.
+Which instruments are zero coupon securities issued at a discount and redeemed at face value?|Treasury Bills|Dated securities|Small savings certificates|Sovereign green bonds|T-Bills have tenures of 91, 182 and 364 days.
+G-Secs provide what share of the Centre's deficit financing?|More than 90 per cent|About 50 per cent|About 25 per cent|Below 10 per cent|They are fixed coupon dated securities of various maturities.
+India's position in foreign aid today is that of a:|Net aid donor|Net aid receiver only|Neutral country|Dependent on grants|India gave US$ 2.4 billion in aid in 2021-22 and received only US$ 310 million.
+India refused foreign aid after which natural disaster in 2004?|Tsunami|Gujarat earthquake|Bhopal gas leak|Orissa cyclone|India also refused aid for floods in Uttarakhand, Kashmir and Kerala.
+Why is an independent public debt management agency advocated outside the RBI?|The RBI faces conflict of interest as it sets rates and trades in bonds|The RBI has no expertise|The RBI cannot borrow|The Constitution prohibits it|The RBI sets policy rates and also handles government bonds.
+The General Government debt-to-GDP ratio for 2024-25 was budgeted at:|89.6 per cent|59.6 per cent|109.6 per cent|39.6 per cent|It was 86.2 per cent in 2023-24.
+The COVID-19 stimulus announced by the GoI and RBI was worth:|29.87 lakh crore (15 per cent of GDP)|10 lakh crore (5 per cent of GDP)|50 lakh crore (25 per cent of GDP)|5 lakh crore (2 per cent of GDP)|Of this, stimulus of 9 per cent of GDP came under Atma Nirbhar Bharat.
