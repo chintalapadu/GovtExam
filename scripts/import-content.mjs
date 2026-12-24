@@ -127,6 +127,7 @@ function replaceFiller(rows) {
   }
 }
 
+const corrections = JSON.parse(fs.readFileSync(path.join(root, 'content', 'corrections', 'corrections.json'), 'utf8'))
 const banks = []
 /** rows: [{section, sectionTe, topic, topicTe, ...question}] in display order */
 function addBank(meta, rows, extra = {}) {
@@ -143,6 +144,18 @@ function addBank(meta, rows, extra = {}) {
       rows.push({ ...like, id, question: { q, o: place(o), a, ...(qt && { qt, ot: place(ot) }) } })
     })
   }
+  // content/explanations/<paper>.json: id -> explanation, or [English, Telugu].
+  // content/corrections/corrections.json: paper -> id -> the fields to change in the source question.
+  const byId = new Map(rows.map((r) => [String(r.id), r]))
+  const merge = (list, fields) => {
+    for (const [id, value] of Object.entries(list)) {
+      if (!byId.has(id)) throw new Error(`No question ${id} in ${meta.id}`)
+      Object.assign(byId.get(id).question, fields(value))
+    }
+  }
+  const notes = path.join(root, 'content', 'explanations', `${meta.id}.json`)
+  if (fs.existsSync(notes)) merge(JSON.parse(fs.readFileSync(notes, 'utf8')), (v) => (Array.isArray(v) ? { e: v[0], et: v[1] } : { e: v }))
+  merge(corrections[meta.id] || {}, (v) => v)
   const sections = new Map()
   for (const r of rows) {
     if (!sections.has(r.section))
