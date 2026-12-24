@@ -1,0 +1,1251 @@
+##Number Series
+#Equal Steps
+What comes next in the series: 53, 63, 73, 83, 93, ?|103|102|105|101|Each term is 10 more than the term before it. 93 + 10 = 103.
+What comes next in the series: 20, 30, 40, 50, 60, ?|70|69|72|71|Each term is 10 more than the term before it. 60 + 10 = 70.
+What comes next in the series: 9, 13, 17, 21, 25, ?|29|28|31|27|Each term is 4 more than the term before it. 25 + 4 = 29.
+What comes next in the series: 23, 26, 29, 32, 35, ?|38|37|40|41|Each term is 3 more than the term before it. 35 + 3 = 38.
+What comes next in the series: 41, 49, 57, 65, 73, ?|81|80|83|79|Each term is 8 more than the term before it. 73 + 8 = 81.
+What comes next in the series: 17, 20, 23, 26, 29, ?|32|31|34|30|Each term is 3 more than the term before it. 29 + 3 = 32.
+What comes next in the series: 45, 50, 55, 60, 65, ?|70|69|72|71|Each term is 5 more than the term before it. 65 + 5 = 70.
+The numbers fall by a fixed amount. Find the next number: 90, 85, 80, 75, 70, ?|65|66|63|67|Each term is 5 less than the term before it. 70 − 5 = 65.
+The numbers fall by a fixed amount. Find the next number: 111, 103, 95, 87, 79, ?|71|72|69|70|Each term is 8 less than the term before it. 79 − 8 = 71.
+The numbers fall by a fixed amount. Find the next number: 99, 93, 87, 81, 75, ?|69|70|67|72|Each term is 6 less than the term before it. 75 − 6 = 69.
+The numbers fall by a fixed amount. Find the next number: 92, 85, 78, 71, 64, ?|57|58|55|59|Each term is 7 less than the term before it. 64 − 7 = 57.
+The numbers fall by a fixed amount. Find the next number: 124, 118, 112, 106, 100, ?|94|95|92|93|Each term is 6 less than the term before it. 100 − 6 = 94.
+The numbers fall by a fixed amount. Find the next number: 93, 86, 79, 72, 65, ?|58|59|56|61|Each term is 7 less than the term before it. 65 − 7 = 58.
+The numbers fall by a fixed amount. Find the next number: 125, 121, 117, 113, 109, ?|105|106|103|104|Each term is 4 less than the term before it. 109 − 4 = 105.
+#Multiply and Divide
+What comes next in the series: 3, 6, 12, 24, 48, ?|96|72|144|108|Each term is 2 times the term before it. 48 × 2 = 96.
+What comes next in the series: 2, 10, 50, 250, ?|1250|300|1500|1625|Each term is 5 times the term before it. 250 × 5 = 1250.
+What comes next in the series: 2, 6, 18, 54, ?|162|72|216|190|Each term is 3 times the term before it. 54 × 3 = 162.
+What comes next in the series: 9, 36, 144, 576, ?|2304|720|2880|2952|Each term is 4 times the term before it. 576 × 4 = 2304.
+What comes next in the series: 4, 12, 36, 108, ?|324|144|432|405|Each term is 3 times the term before it. 108 × 3 = 324.
+What comes next in the series: 9, 18, 36, 72, 144, ?|288|216|432|252|Each term is 2 times the term before it. 144 × 2 = 288.
+What comes next in the series: 2, 8, 32, 128, ?|512|160|640|608|Each term is 4 times the term before it. 128 × 4 = 512.
+What comes next in the series: 6, 12, 24, 48, 96, ?|192|144|288|228|Each term is 2 times the term before it. 96 × 2 = 192.
+Which number continues this falling series: 243, 81, 27, 9, ?|3|4|6|1|Each term is the term before it divided by 3. 9 ÷ 3 = 3.
+Which number continues this falling series: 192, 96, 48, 24, 12, ?|6|7|9|5|Each term is the term before it divided by 2. 12 ÷ 2 = 6.
+Which number continues this falling series: 512, 128, 32, 8, ?|2|3|4|5|Each term is the term before it divided by 4. 8 ÷ 4 = 2.
+Which number continues this falling series: 1024, 256, 64, 16, ?|4|5|8|6|Each term is the term before it divided by 4. 16 ÷ 4 = 4.
+Which number continues this falling series: 2500, 500, 100, 20, ?|4|5|8|2|Each term is the term before it divided by 5. 20 ÷ 5 = 4.
+Which number continues this falling series: 64, 32, 16, 8, 4, ?|2|3|1|5|Each term is the term before it divided by 2. 4 ÷ 2 = 2.
+Which number continues this falling series: 324, 108, 36, 12, ?|4|5|8|7|Each term is the term before it divided by 3. 12 ÷ 3 = 4.
+The multiplier grows by 1 at each step. Find the next number: 4, 8, 24, 96, ?|480|384|576|528|Multiply by 2, then 3, then 4, then 5. The next term is 96 × 5 = 480.
+The multiplier grows by 1 at each step. Find the next number: 3, 6, 18, 72, ?|360|288|432|468|Multiply by 2, then 3, then 4, then 5. The next term is 72 × 5 = 360.
+The multiplier grows by 1 at each step. Find the next number: 7, 14, 42, 168, ?|840|672|1008|1092|Multiply by 2, then 3, then 4, then 5. The next term is 168 × 5 = 840.
+The multiplier grows by 1 at each step. Find the next number: 2, 4, 12, 48, ?|240|192|288|312|Multiply by 2, then 3, then 4, then 5. The next term is 48 × 5 = 240.
+The multiplier grows by 1 at each step. Find the next number: 5, 10, 30, 120, ?|600|480|720|780|Multiply by 2, then 3, then 4, then 5. The next term is 120 × 5 = 600.
+#Changing Differences
+Look at the gaps between the numbers and find the next number: 7, 14, 22, 31, 41, ?|52|51|53|55|The differences are 7, 8, 9, 10, 11. They grow by 1. Next term = 41 + 11 = 52.
+Look at the gaps between the numbers and find the next number: 16, 19, 23, 28, 34, ?|41|40|42|44|The differences are 3, 4, 5, 6, 7. They grow by 1. Next term = 34 + 7 = 41.
+Look at the gaps between the numbers and find the next number: 3, 7, 12, 18, 25, ?|33|32|34|36|The differences are 4, 5, 6, 7, 8. They grow by 1. Next term = 25 + 8 = 33.
+Look at the gaps between the numbers and find the next number: 15, 22, 30, 39, 49, ?|60|59|61|62|The differences are 7, 8, 9, 10, 11. They grow by 1. Next term = 49 + 11 = 60.
+Look at the gaps between the numbers and find the next number: 7, 12, 18, 25, 33, ?|42|41|43|40|The differences are 5, 6, 7, 8, 9. They grow by 1. Next term = 33 + 9 = 42.
+Look at the gaps between the numbers and find the next number: 4, 9, 15, 22, 30, ?|39|38|40|42|The differences are 5, 6, 7, 8, 9. They grow by 1. Next term = 30 + 9 = 39.
+Look at the gaps between the numbers and find the next number: 9, 11, 14, 18, 23, ?|29|28|30|31|The differences are 2, 3, 4, 5, 6. They grow by 1. Next term = 23 + 6 = 29.
+Look at the gaps between the numbers and find the next number: 2, 10, 19, 29, 40, ?|52|51|53|58|The differences are 8, 9, 10, 11, 12. They grow by 1. Next term = 40 + 12 = 52.
+The gaps in this series grow evenly. What is the next term: 6, 15, 27, 42, 60, ?|81|78|84|87|The differences are 9, 12, 15, 18, 21, rising by 3 each time. Next term = 60 + 21 = 81.
+The gaps in this series grow evenly. What is the next term: 29, 38, 51, 68, 89, ?|114|110|118|111|The differences are 9, 13, 17, 21, 25, rising by 4 each time. Next term = 89 + 25 = 114.
+The gaps in this series grow evenly. What is the next term: 30, 36, 46, 60, 78, ?|100|96|104|109|The differences are 6, 10, 14, 18, 22, rising by 4 each time. Next term = 78 + 22 = 100.
+The gaps in this series grow evenly. What is the next term: 23, 27, 35, 47, 63, ?|83|79|87|81|The differences are 4, 8, 12, 16, 20, rising by 4 each time. Next term = 63 + 20 = 83.
+The gaps in this series grow evenly. What is the next term: 22, 24, 30, 40, 54, ?|72|68|76|78|The differences are 2, 6, 10, 14, 18, rising by 4 each time. Next term = 54 + 18 = 72.
+The gaps in this series grow evenly. What is the next term: 6, 13, 22, 33, 46, ?|61|59|63|67|The differences are 7, 9, 11, 13, 15, rising by 2 each time. Next term = 46 + 15 = 61.
+The gaps in this series grow evenly. What is the next term: 10, 17, 29, 46, 68, ?|95|90|100|98|The differences are 7, 12, 17, 22, 27, rising by 5 each time. Next term = 68 + 27 = 95.
+The gaps in this series grow evenly. What is the next term: 7, 10, 18, 31, 49, ?|72|67|77|66|The differences are 3, 8, 13, 18, 23, rising by 5 each time. Next term = 49 + 23 = 72.
+The gaps in this series get smaller. What is the next term: 8, 18, 26, 32, 36, ?|38|40|37|39|The differences are 10, 8, 6, 4, 2, falling by 2 each time. Next term = 36 + 2 = 38.
+The gaps in this series get smaller. What is the next term: 9, 22, 33, 42, 49, ?|54|56|53|52|The differences are 13, 11, 9, 7, 5, falling by 2 each time. Next term = 49 + 5 = 54.
+The gaps in this series get smaller. What is the next term: 31, 39, 46, 52, 57, ?|61|62|60|63|The differences are 8, 7, 6, 5, 4, falling by 1 each time. Next term = 57 + 4 = 61.
+The gaps in this series get smaller. What is the next term: 33, 51, 66, 78, 87, ?|93|96|92|91|The differences are 18, 15, 12, 9, 6, falling by 3 each time. Next term = 87 + 6 = 93.
+The gaps in this series get smaller. What is the next term: 18, 32, 43, 51, 56, ?|58|61|57|60|The differences are 14, 11, 8, 5, 2, falling by 3 each time. Next term = 56 + 2 = 58.
+The gaps in this series get smaller. What is the next term: 32, 50, 64, 74, 80, ?|82|86|81|84|The differences are 18, 14, 10, 6, 2, falling by 4 each time. Next term = 80 + 2 = 82.
+The gaps in this series get smaller. What is the next term: 18, 36, 51, 63, 72, ?|78|81|77|79|The differences are 18, 15, 12, 9, 6, falling by 3 each time. Next term = 72 + 6 = 78.
+The gaps in this series double each time. Find the next term: 20, 23, 29, 41, 65, ?|113|89|95|119|The differences are 3, 6, 12, 24, 48. Each is double the one before. Next term = 65 + 48 = 113.
+The gaps in this series double each time. Find the next term: 22, 24, 28, 36, 52, ?|84|68|72|92|The differences are 2, 4, 8, 16, 32. Each is double the one before. Next term = 52 + 32 = 84.
+The gaps in this series double each time. Find the next term: 27, 29, 33, 41, 57, ?|89|73|77|81|The differences are 2, 4, 8, 16, 32. Each is double the one before. Next term = 57 + 32 = 89.
+The gaps in this series double each time. Find the next term: 2, 4, 8, 16, 32, ?|64|48|52|60|The differences are 2, 4, 8, 16, 32. Each is double the one before. Next term = 32 + 32 = 64.
+The gaps in this series double each time. Find the next term: 37, 38, 40, 44, 52, ?|68|60|62|74|The differences are 1, 2, 4, 8, 16. Each is double the one before. Next term = 52 + 16 = 68.
+The gaps in this series double each time. Find the next term: 38, 41, 47, 59, 83, ?|131|107|113|119|The differences are 3, 6, 12, 24, 48. Each is double the one before. Next term = 83 + 48 = 131.
+#Squares and Cubes
+These are squares of numbers in order. Which number comes next: 25, 36, 49, 64, ?|81|79|90|83|The terms are the squares of 5, 6, 7 and so on. Next term = 9² = 81.
+These are squares of numbers in order. Which number comes next: 100, 121, 144, 169, ?|196|194|210|190|The terms are the squares of 10, 11, 12 and so on. Next term = 14² = 196.
+These are squares of numbers in order. Which number comes next: 81, 100, 121, 144, ?|169|167|182|166|The terms are the squares of 9, 10, 11 and so on. Next term = 13² = 169.
+These are squares of numbers in order. Which number comes next: 36, 49, 64, 81, ?|100|98|110|106|The terms are the squares of 6, 7, 8 and so on. Next term = 10² = 100.
+These are squares of numbers in order. Which number comes next: 1, 4, 9, 16, ?|25|23|30|26|The terms are the squares of 1, 2, 3 and so on. Next term = 5² = 25.
+These are squares of numbers in order. Which number comes next: 64, 81, 100, 121, ?|144|142|156|153|The terms are the squares of 8, 9, 10 and so on. Next term = 12² = 144.
+These are squares of numbers in order. Which number comes next: 16, 25, 36, 49, ?|64|62|72|68|The terms are the squares of 4, 5, 6 and so on. Next term = 8² = 64.
+These are the cubes of numbers in order. Find the next term: 27, 64, 125, 216, ?|343|512|336|391|The terms are the cubes of 3, 4, 5 and so on. Next term = 7 × 7 × 7 = 343.
+These are the cubes of numbers in order. Find the next term: 125, 216, 343, 512, ?|729|1000|720|783|The terms are the cubes of 5, 6, 7 and so on. Next term = 9 × 9 × 9 = 729.
+These are the cubes of numbers in order. Find the next term: 1, 8, 27, 64, ?|125|216|120|149|The terms are the cubes of 1, 2, 3 and so on. Next term = 5 × 5 × 5 = 125.
+These are the cubes of numbers in order. Find the next term: 8, 27, 64, 125, ?|216|343|210|227|The terms are the cubes of 2, 3, 4 and so on. Next term = 6 × 6 × 6 = 216.
+These are the cubes of numbers in order. Find the next term: 64, 125, 216, 343, ?|512|729|504|575|The terms are the cubes of 4, 5, 6 and so on. Next term = 8 × 8 × 8 = 512.
+Think of square numbers. What comes next: 82, 101, 122, 145, ?|170|169|168|164|Each term is a square plus 1. The squares are of 9 to 13. Next term = 169 + 1 = 170.
+Think of square numbers. What comes next: 63, 80, 99, 120, ?|143|144|145|149|Each term is a square minus 1. The squares are of 8 to 12. Next term = 144 − 1 = 143.
+Think of square numbers. What comes next: 3, 8, 15, 24, ?|35|36|37|34|Each term is a square minus 1. The squares are of 2 to 6. Next term = 36 − 1 = 35.
+Think of square numbers. What comes next: 79, 98, 119, 142, ?|167|169|171|176|Each term is a square minus 2. The squares are of 9 to 13. Next term = 169 − 2 = 167.
+Think of square numbers. What comes next: 24, 35, 48, 63, ?|80|81|82|78|Each term is a square minus 1. The squares are of 5 to 9. Next term = 81 − 1 = 80.
+Think of square numbers. What comes next: 15, 24, 35, 48, ?|63|64|65|61|Each term is a square minus 1. The squares are of 4 to 8. Next term = 64 − 1 = 63.
+Think of square numbers. What comes next: 27, 38, 51, 66, ?|83|81|79|89|Each term is a square plus 2. The squares are of 5 to 9. Next term = 81 + 2 = 83.
+Think of square numbers. What comes next: 80, 99, 120, 143, ?|168|169|170|174|Each term is a square minus 1. The squares are of 9 to 13. Next term = 169 − 1 = 168.
+Every second square number is written here. Which comes next: 25, 49, 81, 121, ?|169|144|196|175|The terms are the squares of 5, 7, 9, 11, 13. Next term = 13² = 169.
+Every second square number is written here. Which comes next: 36, 64, 100, 144, ?|196|169|225|208|The terms are the squares of 6, 8, 10, 12, 14. Next term = 14² = 196.
+Every second square number is written here. Which comes next: 16, 36, 64, 100, ?|144|121|169|132|The terms are the squares of 4, 6, 8, 10, 12. Next term = 12² = 144.
+Every second square number is written here. Which comes next: 4, 16, 36, 64, ?|100|81|121|96|The terms are the squares of 2, 4, 6, 8, 10. Next term = 10² = 100.
+Every second square number is written here. Which comes next: 49, 81, 121, 169, ?|225|196|256|239|The terms are the squares of 7, 9, 11, 13, 15. Next term = 15² = 225.
+Every second square number is written here. Which comes next: 1, 9, 25, 49, ?|81|64|100|93|The terms are the squares of 1, 3, 5, 7, 9. Next term = 9² = 81.
+#Prime Numbers
+These are prime numbers in order. Which number comes next: 37, 41, 43, 47, 53, ?|59|54|55|58|These are prime numbers in order. The prime number after 53 is 59.
+These are prime numbers in order. Which number comes next: 7, 11, 13, 17, 19, ?|23|20|21|25|These are prime numbers in order. The prime number after 19 is 23.
+These are prime numbers in order. Which number comes next: 11, 13, 17, 19, 23, ?|29|24|30|33|These are prime numbers in order. The prime number after 23 is 29.
+These are prime numbers in order. Which number comes next: 19, 23, 29, 31, 37, ?|41|38|39|45|These are prime numbers in order. The prime number after 37 is 41.
+These are prime numbers in order. Which number comes next: 41, 43, 47, 53, 59, ?|61|60|63|65|These are prime numbers in order. The prime number after 59 is 61.
+These are prime numbers in order. Which number comes next: 5, 7, 11, 13, 17, ?|19|18|21|22|These are prime numbers in order. The prime number after 17 is 19.
+These are prime numbers in order. Which number comes next: 2, 3, 5, 7, 11, ?|13|12|15|14|These are prime numbers in order. The prime number after 11 is 13.
+#Multiply and Add
+Each term is made from the one before by the same two steps. Find the next term: 6, 13, 27, 55, ?|111|110|109|118|Multiply by 2, then add 1. 55 × 2 + 1 = 111.
+Each term is made from the one before by the same two steps. Find the next term: 2, 7, 17, 37, ?|77|74|71|82|Multiply by 2, then add 3. 37 × 2 + 3 = 77.
+Each term is made from the one before by the same two steps. Find the next term: 6, 16, 46, 136, ?|406|408|410|372|Multiply by 3, then subtract 2. 136 × 3 − 2 = 406.
+Each term is made from the one before by the same two steps. Find the next term: 8, 14, 26, 50, ?|98|100|102|110|Multiply by 2, then subtract 2. 50 × 2 − 2 = 98.
+Each term is made from the one before by the same two steps. Find the next term: 3, 8, 23, 68, ?|203|204|205|254|Multiply by 3, then subtract 1. 68 × 3 − 1 = 203.
+Each term is made from the one before by the same two steps. Find the next term: 2, 3, 5, 9, ?|17|18|19|16|Multiply by 2, then subtract 1. 9 × 2 − 1 = 17.
+Each term is made from the one before by the same two steps. Find the next term: 7, 23, 71, 215, ?|647|645|643|593|Multiply by 3, then add 2. 215 × 3 + 2 = 647.
+Each term is made from the one before by the same two steps. Find the next term: 4, 7, 13, 25, ?|49|50|51|55|Multiply by 2, then subtract 1. 25 × 2 − 1 = 49.
+#Two Series in One
+Two simple series take turns here. Find the next number: 10, 21, 11, 27, 12, 33, 13, 39, ?|14|45|19|8|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 10, 11, 12, 13, 14, rising by 1. The next term is 13 + 1 = 14.
+Two simple series take turns here. Find the next number: 18, 29, 21, 35, 24, 41, 27, 47, ?|30|53|33|26|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 18, 21, 24, 27, 30, rising by 3. The next term is 27 + 3 = 30.
+Two simple series take turns here. Find the next number: 2, 27, 8, 28, 14, 29, 20, 30, ?|26|31|21|25|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 2, 8, 14, 20, 26, rising by 6. The next term is 20 + 6 = 26.
+Two simple series take turns here. Find the next number: 8, 33, 9, 37, 10, 41, 11, 45, ?|12|49|15|4|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 8, 9, 10, 11, 12, rising by 1. The next term is 11 + 1 = 12.
+Two simple series take turns here. Find the next number: 14, 35, 17, 41, 20, 47, 23, 53, ?|26|59|29|32|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 14, 17, 20, 23, 26, rising by 3. The next term is 23 + 3 = 26.
+Two simple series take turns here. Find the next number: 16, 7, 18, 11, 20, 15, 22, 19, ?|24|23|26|27|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 16, 18, 20, 22, 24, rising by 2. The next term is 22 + 2 = 24.
+Two simple series take turns here. Find the next number: 18, 6, 19, 8, 20, 10, 21, 12, ?|22|14|23|25|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 18, 19, 20, 21, 22, rising by 1. The next term is 21 + 1 = 22.
+Two simple series take turns here. Find the next number: 10, 35, 15, 37, 20, 39, 25, 41, ?|30|43|27|29|Two series are mixed. The 1st, 3rd, 5th, 7th and 9th terms are 10, 15, 20, 25, 30, rising by 5. The next term is 25 + 5 = 30.
+#Alternate Steps
+The series goes up and down by a pattern. What comes next: 16, 29, 18, 31, 20, 33, 22, ?|35|11|37|41|Add 13, then subtract 11, and repeat. The last step is + 13: 22 + 13 = 35.
+The series goes up and down by a pattern. What comes next: 8, 16, 11, 19, 14, 22, 17, ?|25|12|26|23|Add 8, then subtract 5, and repeat. The last step is + 8: 17 + 8 = 25.
+The series goes up and down by a pattern. What comes next: 16, 24, 20, 28, 24, 32, 28, ?|36|38|39|34|Add 8, then subtract 4, and repeat. The last step is + 8: 28 + 8 = 36.
+The series goes up and down by a pattern. What comes next: 34, 48, 42, 56, 50, 64, 58, ?|72|52|74|78|Add 14, then subtract 6, and repeat. The last step is + 14: 58 + 14 = 72.
+The series goes up and down by a pattern. What comes next: 12, 24, 17, 29, 22, 34, 27, ?|39|20|45|37|Add 12, then subtract 7, and repeat. The last step is + 12: 27 + 12 = 39.
+The series goes up and down by a pattern. What comes next: 37, 45, 42, 50, 47, 55, 52, ?|60|49|58|61|Add 8, then subtract 3, and repeat. The last step is + 8: 52 + 8 = 60.
+The series goes up and down by a pattern. What comes next: 40, 46, 44, 50, 48, 54, 52, ?|58|56|60|59|Add 6, then subtract 2, and repeat. The last step is + 6: 52 + 6 = 58.
+Two different steps are used in turn. Find the next number: 2, 7, 14, 19, 38, 43, ?|86|48|91|76|Add 5, then multiply by 2, and repeat. The last step is 43 × 2 = 86.
+Two different steps are used in turn. Find the next number: 6, 11, 22, 27, 54, 59, ?|118|64|123|132|Add 5, then multiply by 2, and repeat. The last step is 59 × 2 = 118.
+Two different steps are used in turn. Find the next number: 7, 11, 22, 26, 52, 56, ?|112|60|116|98|Add 4, then multiply by 2, and repeat. The last step is 56 × 2 = 112.
+Two different steps are used in turn. Find the next number: 5, 9, 18, 22, 44, 48, ?|96|52|100|114|Add 4, then multiply by 2, and repeat. The last step is 48 × 2 = 96.
+Two different steps are used in turn. Find the next number: 1, 8, 16, 23, 46, 53, ?|106|60|113|120|Add 7, then multiply by 2, and repeat. The last step is 53 × 2 = 106.
+Two different steps are used in turn. Find the next number: 3, 8, 16, 21, 42, 47, ?|94|52|99|82|Add 5, then multiply by 2, and repeat. The last step is 47 × 2 = 94.
+Two different steps are used in turn. Find the next number: 4, 10, 20, 26, 52, 58, ?|116|64|122|102|Add 6, then multiply by 2, and repeat. The last step is 58 × 2 = 116.
+#Sum of Two Terms
+Each term depends on the two terms before it. Find the next term: 5, 6, 11, 17, 28, 45, ?|73|90|62|65|From the third term on, each term is the sum of the two before it. 28 + 45 = 73.
+Each term depends on the two terms before it. Find the next term: 1, 6, 7, 13, 20, 33, ?|53|66|46|49|From the third term on, each term is the sum of the two before it. 20 + 33 = 53.
+Each term depends on the two terms before it. Find the next term: 6, 7, 13, 20, 33, 53, ?|86|106|73|78|From the third term on, each term is the sum of the two before it. 33 + 53 = 86.
+Each term depends on the two terms before it. Find the next term: 5, 5, 10, 15, 25, 40, ?|65|80|55|71|From the third term on, each term is the sum of the two before it. 25 + 40 = 65.
+Each term depends on the two terms before it. Find the next term: 6, 9, 15, 24, 39, 63, ?|102|126|87|107|From the third term on, each term is the sum of the two before it. 39 + 63 = 102.
+Each term depends on the two terms before it. Find the next term: 2, 2, 4, 6, 10, 16, ?|26|32|22|28|From the third term on, each term is the sum of the two before it. 10 + 16 = 26.
+Each term depends on the two terms before it. Find the next term: 3, 9, 12, 21, 33, 54, ?|87|108|75|83|From the third term on, each term is the sum of the two before it. 33 + 54 = 87.
+#Fractions and Decimals
+Which fraction comes next in the series: 6/7, 8/9, 10/11, 12/13, ?|14/15|14/16|15/16|13/15|The top and bottom numbers both rise by 2. 12 + 2 = 14 and 13 + 2 = 15, so the next is 14/15.
+Which fraction comes next in the series: 5/7, 7/9, 9/11, 11/13, ?|13/15|14/15|13/16|14/16|The top and bottom numbers both rise by 2. 11 + 2 = 13 and 13 + 2 = 15, so the next is 13/15.
+Which fraction comes next in the series: 1/2, 3/4, 5/6, 7/8, ?|9/10|9/11|10/11|8/10|The top and bottom numbers both rise by 2. 7 + 2 = 9 and 8 + 2 = 10, so the next is 9/10.
+Which fraction comes next in the series: 3/5, 5/7, 7/9, 9/11, ?|11/13|12/13|11/14|10/13|The top and bottom numbers both rise by 2. 9 + 2 = 11 and 11 + 2 = 13, so the next is 11/13.
+Which fraction comes next in the series: 3/4, 4/5, 5/6, 6/7, ?|7/8|7/9|8/9|6/8|The top and bottom numbers both rise by 1. 6 + 1 = 7 and 7 + 1 = 8, so the next is 7/8.
+Which fraction comes next in the series: 7/9, 9/11, 11/13, 13/15, ?|15/17|16/17|15/18|16/18|The top and bottom numbers both rise by 2. 13 + 2 = 15 and 15 + 2 = 17, so the next is 15/17.
+Which fraction comes next in the series: 9/10, 11/12, 13/14, 15/16, ?|17/18|17/19|18/19|19/20|The top and bottom numbers both rise by 2. 15 + 2 = 17 and 16 + 2 = 18, so the next is 17/18.
+What is the next number in this decimal series: 4.4, 5.9, 7.4, 8.9, ?|10.4|10.5|10.3|10.6|Each term is 1.5 more than the one before. 8.9 + 1.5 = 10.4.
+What is the next number in this decimal series: 3.3, 3.5, 3.7, 3.9, ?|4.1|4.2|4|5.1|Each term is 0.2 more than the one before. 3.9 + 0.2 = 4.1.
+What is the next number in this decimal series: 4, 5.5, 7, 8.5, ?|10|10.1|9.9|11|Each term is 1.5 more than the one before. 8.5 + 1.5 = 10.
+What is the next number in this decimal series: 3.3, 5.8, 8.3, 10.8, ?|13.3|13.4|13.2|14.3|Each term is 2.5 more than the one before. 10.8 + 2.5 = 13.3.
+What is the next number in this decimal series: 3.8, 4.1, 4.4, 4.7, ?|5|5.1|4.9|6|Each term is 0.3 more than the one before. 4.7 + 0.3 = 5.
+What is the next number in this decimal series: 4.2, 4.4, 4.6, 4.8, ?|5|5.1|4.9|5.2|Each term is 0.2 more than the one before. 4.8 + 0.2 = 5.
+What is the next number in this decimal series: 5.8, 8.3, 10.8, 13.3, ?|15.8|15.9|15.7|16|Each term is 2.5 more than the one before. 13.3 + 2.5 = 15.8.
+#Next Two Terms
+Find the next two numbers in the series: 27, 36, 45, 54, ?, ?|63, 72|63, 73|64, 73|64, 74|Add 9 each time. 54 + 9 = 63 and 63 + 9 = 72.
+Find the next two numbers in the series: 23, 26, 29, 32, ?, ?|35, 38|35, 39|36, 39|35, 37|Add 3 each time. 32 + 3 = 35 and 35 + 3 = 38.
+Find the next two numbers in the series: 40, 43, 46, 49, ?, ?|52, 55|52, 56|53, 56|51, 53|Add 3 each time. 49 + 3 = 52 and 52 + 3 = 55.
+Find the next two numbers in the series: 21, 30, 39, 48, ?, ?|57, 66|57, 67|58, 67|58, 68|Add 9 each time. 48 + 9 = 57 and 57 + 9 = 66.
+Find the next two numbers in the series: 36, 40, 44, 48, ?, ?|52, 56|52, 57|53, 57|53, 58|Add 4 each time. 48 + 4 = 52 and 52 + 4 = 56.
+Find the next two numbers in the series: 30, 42, 54, 66, ?, ?|78, 90|78, 91|79, 91|79, 92|Add 12 each time. 66 + 12 = 78 and 78 + 12 = 90.
+Find the next two numbers in the series: 29, 39, 49, 59, ?, ?|69, 79|69, 80|70, 80|68, 77|Add 10 each time. 59 + 10 = 69 and 69 + 10 = 79.
+#Product Series
+Each term is the product of two neighbouring numbers. What comes next: 132, 156, 182, 210, ?|240|225|256|236|The terms are 11 × 12, 12 × 13, 13 × 14, 14 × 15. Next term = 15 × 16 = 240.
+Each term is the product of two neighbouring numbers. What comes next: 30, 42, 56, 72, ?|90|81|100|88|The terms are 5 × 6, 6 × 7, 7 × 8, 8 × 9. Next term = 9 × 10 = 90.
+Each term is the product of two neighbouring numbers. What comes next: 90, 110, 132, 156, ?|182|169|196|179|The terms are 9 × 10, 10 × 11, 11 × 12, 12 × 13. Next term = 13 × 14 = 182.
+Each term is the product of two neighbouring numbers. What comes next: 2, 6, 12, 20, ?|30|25|36|32|The terms are 1 × 2, 2 × 3, 3 × 4, 4 × 5. Next term = 5 × 6 = 30.
+Each term is the product of two neighbouring numbers. What comes next: 56, 72, 90, 110, ?|132|121|144|129|The terms are 7 × 8, 8 × 9, 9 × 10, 10 × 11. Next term = 11 × 12 = 132.
+Each term is the product of two neighbouring numbers. What comes next: 12, 20, 30, 42, ?|56|49|64|58|The terms are 3 × 4, 4 × 5, 5 × 6, 6 × 7. Next term = 7 × 8 = 56.
+Each term is the product of two neighbouring numbers. What comes next: 6, 12, 20, 30, ?|42|36|49|48|The terms are 2 × 3, 3 × 4, 4 × 5, 5 × 6. Next term = 6 × 7 = 42.
+##Letter Series
+#Single Letters
+Which letter comes next in the series: A, F, K, P, ?|U|V|T|W|Their places in the alphabet are 1, 6, 11, 16, 21, rising by 5. Letter number 21 is U.
+Which letter comes next in the series: C, H, M, R, ?|W|X|V|U|Their places in the alphabet are 3, 8, 13, 18, 23, rising by 5. Letter number 23 is W.
+Which letter comes next in the series: A, C, E, G, ?|I|J|H|L|Their places in the alphabet are 1, 3, 5, 7, 9, rising by 2. Letter number 9 is I.
+Which letter comes next in the series: D, G, J, M, ?|P|Q|O|S|Their places in the alphabet are 4, 7, 10, 13, 16, rising by 3. Letter number 16 is P.
+Which letter comes next in the series: B, F, J, N, ?|R|S|Q|T|Their places in the alphabet are 2, 6, 10, 14, 18, rising by 4. Letter number 18 is R.
+Which letter comes next in the series: A, D, G, J, ?|M|N|L|K|Their places in the alphabet are 1, 4, 7, 10, 13, rising by 3. Letter number 13 is M.
+Which letter comes next in the series: H, K, N, Q, ?|T|U|S|R|Their places in the alphabet are 8, 11, 14, 17, 20, rising by 3. Letter number 20 is T.
+The letters move backward in the alphabet. Which letter comes next: S, P, M, J, ?|G|H|F|J|Move 3 places back each time. 3 places before J is G.
+The letters move backward in the alphabet. Which letter comes next: Y, V, S, P, ?|M|N|L|O|Move 3 places back each time. 3 places before P is M.
+The letters move backward in the alphabet. Which letter comes next: U, S, Q, O, ?|M|N|L|P|Move 2 places back each time. 2 places before O is M.
+The letters move backward in the alphabet. Which letter comes next: V, T, R, P, ?|N|O|M|P|Move 2 places back each time. 2 places before P is N.
+The letters move backward in the alphabet. Which letter comes next: V, S, P, M, ?|J|K|I|L|Move 3 places back each time. 3 places before M is J.
+The letters move backward in the alphabet. Which letter comes next: U, P, K, F, ?|A|B|C|D|Move 5 places back each time. 5 places before F is A.
+The letters move backward in the alphabet. Which letter comes next: X, S, N, I, ?|D|E|C|G|Move 5 places back each time. 5 places before I is D.
+#Growing Gaps
+The gap between the letters grows by 1 each time. Find the next letter: E, H, L, Q, ?|W|V|X|Y|The letters move 3, 4, 5 and 6 places forward. 6 places after Q is W.
+The gap between the letters grows by 1 each time. Find the next letter: K, L, N, Q, ?|U|T|V|W|The letters move 1, 2, 3 and 4 places forward. 4 places after Q is U.
+The gap between the letters grows by 1 each time. Find the next letter: K, M, P, T, ?|Y|X|Z|W|The letters move 2, 3, 4 and 5 places forward. 5 places after T is Y.
+The gap between the letters grows by 1 each time. Find the next letter: B, C, E, H, ?|L|K|N|J|The letters move 1, 2, 3 and 4 places forward. 4 places after H is L.
+The gap between the letters grows by 1 each time. Find the next letter: I, J, L, O, ?|S|R|T|Q|The letters move 1, 2, 3 and 4 places forward. 4 places after O is S.
+The gap between the letters grows by 1 each time. Find the next letter: J, K, M, P, ?|T|S|U|V|The letters move 1, 2, 3 and 4 places forward. 4 places after P is T.
+The gap between the letters grows by 1 each time. Find the next letter: D, F, I, M, ?|R|Q|S|T|The letters move 2, 3, 4 and 5 places forward. 5 places after M is R.
+#Letter Pairs
+Which pair of letters comes next: GH, IJ, KL, MN, ?|OP|PQ|OQ|NP|Both letters move 2 places forward each time. After MN comes OP.
+Which pair of letters comes next: AC, EG, IK, MO, ?|QS|RT|QT|PS|Both letters move 4 places forward each time. After MO comes QS.
+Which pair of letters comes next: IL, LO, OR, RU, ?|UX|VY|UY|VX|Both letters move 3 places forward each time. After RU comes UX.
+Which pair of letters comes next: HK, KN, NQ, QT, ?|TW|UX|TX|UW|Both letters move 3 places forward each time. After QT comes TW.
+Which pair of letters comes next: GH, KL, OP, ST, ?|WX|XY|WY|XX|Both letters move 4 places forward each time. After ST comes WX.
+Which pair of letters comes next: FI, IL, LO, OR, ?|RU|SV|RV|SU|Both letters move 3 places forward each time. After OR comes RU.
+Which pair of letters comes next: BC, FG, JK, NO, ?|RS|ST|RT|QS|Both letters move 4 places forward each time. After NO comes RS.
+In each pair one letter moves forward and one moves back. Find the next pair: CZ, DW, ET, FQ, ?|GN|GO|HN|GM|The first letter moves 1 place forward and the second letter moves 3 places back. After FQ comes GN.
+In each pair one letter moves forward and one moves back. Find the next pair: DU, FR, HO, JL, ?|LI|MI|LH|MJ|The first letter moves 2 places forward and the second letter moves 3 places back. After JL comes LI.
+In each pair one letter moves forward and one moves back. Find the next pair: CZ, EY, GX, IW, ?|KV|KW|LV|KU|The first letter moves 2 places forward and the second letter moves 1 place back. After IW comes KV.
+In each pair one letter moves forward and one moves back. Find the next pair: EX, HU, KR, NO, ?|QL|QM|RL|RM|The first letter moves 3 places forward and the second letter moves 3 places back. After NO comes QL.
+In each pair one letter moves forward and one moves back. Find the next pair: FT, HS, JR, LQ, ?|NP|NQ|NO|OQ|The first letter moves 2 places forward and the second letter moves 1 place back. After LQ comes NP.
+In each pair one letter moves forward and one moves back. Find the next pair: DY, FV, HS, JP, ?|LM|LN|MM|MN|The first letter moves 2 places forward and the second letter moves 3 places back. After JP comes LM.
+In each pair one letter moves forward and one moves back. Find the next pair: EV, GT, IR, KP, ?|MN|MO|NN|NO|The first letter moves 2 places forward and the second letter moves 2 places back. After KP comes MN.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: DW, FU, HS, JQ, ?|LO|LN|LP|MO|In each pair, one letter is as far from A as the other is from Z. The first letter moves 2 places each time, so the next pair is LO.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: GT, HS, IR, JQ, ?|KP|KO|KQ|LP|In each pair, one letter is as far from A as the other is from Z. The first letter moves 1 place each time, so the next pair is KP.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: EV, GT, IR, KP, ?|MN|MM|MO|LN|In each pair, one letter is as far from A as the other is from Z. The first letter moves 2 places each time, so the next pair is MN.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: CX, EV, GT, IR, ?|KP|KO|KQ|LP|In each pair, one letter is as far from A as the other is from Z. The first letter moves 2 places each time, so the next pair is KP.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: DW, EV, FU, GT, ?|HS|HR|HT|IS|In each pair, one letter is as far from A as the other is from Z. The first letter moves 1 place each time, so the next pair is HS.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: CX, DW, EV, FU, ?|GT|GS|GU|FT|In each pair, one letter is as far from A as the other is from Z. The first letter moves 1 place each time, so the next pair is GT.
+The two letters in each pair are at equal distance from the two ends of the alphabet. Find the next pair: FU, GT, HS, IR, ?|JQ|JP|JR|IQ|In each pair, one letter is as far from A as the other is from Z. The first letter moves 1 place each time, so the next pair is JQ.
+#Letter Groups
+Which group of three letters comes next: CDE, DEF, EFG, FGH, ?|GHI|HIJ|GHJ|GIJ|Each group has three letters in order, and the first letter moves 1 place each time. After FGH comes GHI.
+Which group of three letters comes next: EFG, GHI, IJK, KLM, ?|MNO|NOP|MNP|LMN|Each group has three letters in order, and the first letter moves 2 places each time. After KLM comes MNO.
+Which group of three letters comes next: LMN, NOP, PQR, RST, ?|TUV|UVW|TUW|STU|Each group has three letters in order, and the first letter moves 2 places each time. After RST comes TUV.
+Which group of three letters comes next: KLM, MNO, OPQ, QRS, ?|STU|TUV|STV|SUV|Each group has three letters in order, and the first letter moves 2 places each time. After QRS comes STU.
+Which group of three letters comes next: JKL, KLM, LMN, MNO, ?|NOP|OPQ|NOQ|NPQ|Each group has three letters in order, and the first letter moves 1 place each time. After MNO comes NOP.
+Which group of three letters comes next: FGH, HIJ, JKL, LMN, ?|NOP|OPQ|NOQ|MNO|Each group has three letters in order, and the first letter moves 2 places each time. After LMN comes NOP.
+Which group of three letters comes next: GHI, JKL, MNO, PQR, ?|STU|TUV|STV|SUV|Each group has three letters in order, and the first letter moves 3 places each time. After PQR comes STU.
+Each group is written in reverse order of the alphabet. Find the next group: GFE, HGF, IHG, JIH, ?|KJI|IJK|LKJ|KIJ|Each group is three letters written backward, and the first letter moves 1 place each time. After JIH comes KJI.
+Each group is written in reverse order of the alphabet. Find the next group: IHG, KJI, MLK, ONM, ?|QPO|OPQ|RQP|QOP|Each group is three letters written backward, and the first letter moves 2 places each time. After ONM comes QPO.
+Each group is written in reverse order of the alphabet. Find the next group: CBA, FED, IHG, LKJ, ?|ONM|MNO|PON|OMN|Each group is three letters written backward, and the first letter moves 3 places each time. After LKJ comes ONM.
+Each group is written in reverse order of the alphabet. Find the next group: IHG, MLK, QPO, UTS, ?|YXW|WXY|ZYX|XWV|Each group is three letters written backward, and the first letter moves 4 places each time. After UTS comes YXW.
+Each group is written in reverse order of the alphabet. Find the next group: KJI, MLK, ONM, QPO, ?|SRQ|QRS|TSR|SQR|Each group is three letters written backward, and the first letter moves 2 places each time. After QPO comes SRQ.
+Each group is written in reverse order of the alphabet. Find the next group: CBA, EDC, GFE, IHG, ?|KJI|IJK|LKJ|JIH|Each group is three letters written backward, and the first letter moves 2 places each time. After IHG comes KJI.
+Each group is written in reverse order of the alphabet. Find the next group: JIH, NML, RQP, VUT, ?|ZYX|XYZ|YXW|ZXY|Each group is three letters written backward, and the first letter moves 4 places each time. After VUT comes ZYX.
+#Letters with Numbers
+What is the next term: F6, H8, J10, L12, ?|N14|N15|O14|N13|Each number is the place of its letter in the alphabet. The step is 2, so the next number is 12 + 2 = 14, and letter 14 is N.
+What is the next term: D4, H8, L12, P16, ?|T20|T21|U20|T19|Each number is the place of its letter in the alphabet. The step is 4, so the next number is 16 + 4 = 20, and letter 20 is T.
+What is the next term: C3, G7, K11, O15, ?|S19|S20|T19|T20|Each number is the place of its letter in the alphabet. The step is 4, so the next number is 15 + 4 = 19, and letter 19 is S.
+What is the next term: C3, H8, M13, R18, ?|W23|W24|X23|W22|Each number is the place of its letter in the alphabet. The step is 5, so the next number is 18 + 5 = 23, and letter 23 is W.
+What is the next term: C3, D4, E5, F6, ?|G7|G8|H7|H8|Each number is the place of its letter in the alphabet. The step is 1, so the next number is 6 + 1 = 7, and letter 7 is G.
+What is the next term: B2, C3, D4, E5, ?|F6|F7|G6|E5|Each number is the place of its letter in the alphabet. The step is 1, so the next number is 5 + 1 = 6, and letter 6 is F.
+What is the next term: D4, F6, H8, J10, ?|L12|L13|M12|L11|Each number is the place of its letter in the alphabet. The step is 2, so the next number is 10 + 2 = 12, and letter 12 is L.
+Find the next letter and number: I24, L29, O34, R39, ?|U44|U45|V44|T44|The letters move 3 places forward and the numbers rise by 5. 39 + 5 = 44, so the next term is U44.
+Find the next letter and number: F24, H31, J38, L45, ?|N52|N53|O52|O59|The letters move 2 places forward and the numbers rise by 7. 45 + 7 = 52, so the next term is N52.
+Find the next letter and number: A2, E6, I10, M14, ?|Q18|Q19|R18|R22|The letters move 4 places forward and the numbers rise by 4. 14 + 4 = 18, so the next term is Q18.
+Find the next letter and number: A21, E29, I37, M45, ?|Q53|Q54|R53|P53|The letters move 4 places forward and the numbers rise by 8. 45 + 8 = 53, so the next term is Q53.
+Find the next letter and number: C15, G24, K33, O42, ?|S51|S52|T51|S43|The letters move 4 places forward and the numbers rise by 9. 42 + 9 = 51, so the next term is S51.
+Find the next letter and number: E29, F36, G43, H50, ?|I57|I58|J57|J64|The letters move 1 place forward and the numbers rise by 7. 50 + 7 = 57, so the next term is I57.
+Find the next letter and number: H6, L9, P12, T15, ?|X18|X19|Y18|W18|The letters move 4 places forward and the numbers rise by 3. 15 + 3 = 18, so the next term is X18.
+#Two Series in One
+Two letter series take turns. Which letter comes next: C, T, D, S, E, R, ?|F|Q|G|H|The 1st, 3rd and 5th letters are C, D and E, moving 1 place each time. So the next letter is F.
+Two letter series take turns. Which letter comes next: C, L, D, M, E, N, ?|F|O|G|H|The 1st, 3rd and 5th letters are C, D and E, moving 1 place each time. So the next letter is F.
+Two letter series take turns. Which letter comes next: F, U, H, S, J, Q, ?|L|O|M|K|The 1st, 3rd and 5th letters are F, H and J, moving 2 places each time. So the next letter is L.
+Two letter series take turns. Which letter comes next: D, P, F, Q, H, R, ?|J|S|K|I|The 1st, 3rd and 5th letters are D, F and H, moving 2 places each time. So the next letter is J.
+Two letter series take turns. Which letter comes next: E, Q, F, S, G, U, ?|H|W|I|J|The 1st, 3rd and 5th letters are E, F and G, moving 1 place each time. So the next letter is H.
+Two letter series take turns. Which letter comes next: C, Q, D, P, E, O, ?|F|N|G|H|The 1st, 3rd and 5th letters are C, D and E, moving 1 place each time. So the next letter is F.
+Two letter series take turns. Which letter comes next: E, N, F, M, G, L, ?|H|K|I|J|The 1st, 3rd and 5th letters are E, F and G, moving 1 place each time. So the next letter is H.
+#Repeated Letters
+Which group should come next: J, KK, LLL, MMMM, ?|NNNNN|NNNN|OOOOO|MMMMM|The letter moves 1 place each time and is written one more time. The fifth group is N written 5 times.
+Which group should come next: G, JJ, MMM, PPPP, ?|SSSSS|SSSS|TTTTT|RRRRR|The letter moves 3 places each time and is written one more time. The fifth group is S written 5 times.
+Which group should come next: K, NN, QQQ, TTTT, ?|WWWWW|WWWW|XXXXX|VVVVV|The letter moves 3 places each time and is written one more time. The fifth group is W written 5 times.
+Which group should come next: C, FF, III, LLLL, ?|OOOOO|OOOO|PPPPP|OOOOOO|The letter moves 3 places each time and is written one more time. The fifth group is O written 5 times.
+Which group should come next: H, KK, NNN, QQQQ, ?|TTTTT|TTTT|UUUUU|SSSSS|The letter moves 3 places each time and is written one more time. The fifth group is T written 5 times.
+Which group should come next: H, II, JJJ, KKKK, ?|LLLLL|LLLL|MMMMM|LLLLLL|The letter moves 1 place each time and is written one more time. The fifth group is L written 5 times.
+Which group should come next: J, LL, NNN, PPPP, ?|RRRRR|RRRR|SSSSS|RRRRRR|The letter moves 2 places each time and is written one more time. The fifth group is R written 5 times.
+#Fill the Blanks
+A small block of letters repeats again and again: ba_b_ac_b_cb. Which letters fill the blanks in order?|cbba|cbac|ccba|abbc|The block bacb repeats, so the full row is bacbbacbbacb. The blanks are c, b, b, a.
+A small block of letters repeats again and again: cb_c_b_c_bbc. Which letters fill the blanks in order?|bcbc|bccc|ccbc|bbbc|The block cbbc repeats, so the full row is cbbccbbccbbc. The blanks are b, c, b, c.
+A small block of letters repeats again and again: bc_cb_c_b_cc. Which letters fill the blanks in order?|cccc|bcbc|bccb|cbcc|The block bccc repeats, so the full row is bcccbcccbccc. The blanks are c, c, c, c.
+A small block of letters repeats again and again: caa_ca_ac_a_. Which letters fill the blanks in order?|aaaa|aacc|aaca|caaa|The block caaa repeats, so the full row is caaacaaacaaa. The blanks are a, a, a, a.
+A small block of letters repeats again and again: bc_cb_cc_c_c. Which letters fill the blanks in order?|ccbc|bccc|ccbb|bcbb|The block bccc repeats, so the full row is bcccbcccbccc. The blanks are c, c, b, c.
+A small block of letters repeats again and again: ba_b_b_ab_ab. Which letters fill the blanks in order?|babb|baba|bbab|bbbb|The block bab repeats, so the full row is babbabbabbab. The blanks are b, a, b, b.
+A small block of letters repeats again and again: cb_bc_c_c_. Which letters fill the blanks in order?|cbbb|cbcb|bbbb|cccb|The block cb repeats, so the full row is cbcbcbcbcb. The blanks are c, b, b, b.
+A small block of letters repeats again and again: aa_a_b_abaa_. Which letters fill the blanks in order?|baab|aaaa|aabb|baaa|The block aab repeats, so the full row is aabaabaabaab. The blanks are b, a, a, b.
+A small block of letters repeats again and again: baa_b_aab_a_. Which letters fill the blanks in order?|aaaa|bbaa|baba|aaba|The block baaa repeats, so the full row is baaabaaabaaa. The blanks are a, a, a, a.
+#Repeating Row
+The letters KQPSR are written again and again in a row: KQPSRKQPSRKQPSR... Which letter is in the 16th place?|K|P|R|Q|The block has 5 letters. 16 ÷ 5 leaves remainder 1, so it is the 1st letter of the block, K.
+The letters MNSQK are written again and again in a row: MNSQKMNSQKMNSQK... Which letter is in the 37th place?|N|Q|M|K|The block has 5 letters. 37 ÷ 5 leaves remainder 2, so it is the 2nd letter of the block, N.
+The letters PTRLK are written again and again in a row: PTRLKPTRLKPTRLK... Which letter is in the 36th place?|P|K|R|T|The block has 5 letters. 36 ÷ 5 leaves remainder 1, so it is the 1st letter of the block, P.
+The letters QLMK are written again and again in a row: QLMKQLMKQLMK... Which letter is in the 38th place?|L|Q|M|K|The block has 4 letters. 38 ÷ 4 leaves remainder 2, so it is the 2nd letter of the block, L.
+The letters PQLMT are written again and again in a row: PQLMTPQLMTPQLMT... Which letter is in the 40th place?|T|P|L|M|The block has 5 letters. 40 ÷ 5 leaves remainder 0, so it is the last letter of the block, T.
+The letters KRLN are written again and again in a row: KRLNKRLNKRLN... Which letter is in the 22nd place?|R|L|K|N|The block has 4 letters. 22 ÷ 4 leaves remainder 2, so it is the 2nd letter of the block, R.
+The letters SPMTN are written again and again in a row: SPMTNSPMTNSPMTN... Which letter is in the 31st place?|S|M|N|T|The block has 5 letters. 31 ÷ 5 leaves remainder 1, so it is the 1st letter of the block, S.
+#Missing Letter
+Which letter should replace the question mark: F, I, L, ?, R, U|O|P|N|M|The letters move 3 places forward each time. 3 places after L is O.
+Which letter should replace the question mark: A, F, K, ?, U, Z|P|Q|O|S|The letters move 5 places forward each time. 5 places after K is P.
+Which letter should replace the question mark: J, M, P, S, ?, Y|V|W|U|X|The letters move 3 places forward each time. 3 places after S is V.
+Which letter should replace the question mark: I, K, M, ?, Q, S|O|P|N|R|The letters move 2 places forward each time. 2 places after M is O.
+Which letter should replace the question mark: B, F, J, N, ?, V|R|S|Q|T|The letters move 4 places forward each time. 4 places after N is R.
+Which letter should replace the question mark: A, ?, E, G, I, K|C|D|B|A|The letters move 2 places forward each time. 2 places after A is C.
+Which letter should replace the question mark: E, H, K, ?, Q, T|N|O|M|Q|The letters move 3 places forward each time. 3 places after K is N.
+Which letter should replace the question mark: F, ?, J, L, N, P|H|I|G|K|The letters move 2 places forward each time. 2 places after F is H.
+#Next Two Letters
+Find the next two letters: B, F, J, N, ?, ?|R, V|R, W|S, W|Q, U|Move 4 places forward each time. After N come R and V.
+Find the next two letters: G, I, K, M, ?, ?|O, Q|O, R|P, R|N, P|Move 2 places forward each time. After M come O and Q.
+Find the next two letters: D, H, L, P, ?, ?|T, X|T, Y|U, Y|S, W|Move 4 places forward each time. After P come T and X.
+Find the next two letters: C, G, K, O, ?, ?|S, W|S, X|T, X|R, V|Move 4 places forward each time. After O come S and W.
+Find the next two letters: A, E, I, M, ?, ?|Q, U|Q, V|R, V|P, T|Move 4 places forward each time. After M come Q and U.
+Find the next two letters: F, H, J, L, ?, ?|N, P|N, Q|O, Q|N, O|Move 2 places forward each time. After L come N and P.
+Find the next two letters: A, D, G, J, ?, ?|M, P|M, Q|N, Q|L, O|Move 3 places forward each time. After J come M and P.
+##Missing Numbers
+#Missing Term in a Series
+Which number is missing: 45, 49, 53, ?, 61, 65|57|58|56|55|The numbers rise by 4 each time. 53 + 4 = 57, and 57 + 4 = 61.
+Which number is missing: 19, ?, 31, 37, 43, 49|25|26|24|23|The numbers rise by 6 each time. 19 + 6 = 25, and 25 + 6 = 31.
+Which number is missing: 32, 36, 40, ?, 48, 52|44|45|43|47|The numbers rise by 4 each time. 40 + 4 = 44, and 44 + 4 = 48.
+Which number is missing: 28, 39, 50, 61, ?, 83|72|73|71|74|The numbers rise by 11 each time. 61 + 11 = 72, and 72 + 11 = 83.
+Which number is missing: 11, 18, 25, 32, ?, 46|39|40|38|42|The numbers rise by 7 each time. 32 + 7 = 39, and 39 + 7 = 46.
+Which number is missing: 16, 28, 40, ?, 64, 76|52|53|51|48|The numbers rise by 12 each time. 40 + 12 = 52, and 52 + 12 = 64.
+Which number is missing: 26, 35, ?, 53, 62, 71|44|45|43|46|The numbers rise by 9 each time. 35 + 9 = 44, and 44 + 9 = 53.
+Each number is a fixed multiple of the one before. Find the missing number: 6, 12, ?, 48, 96, 192|24|30|36|20|Each number is 2 times the one before. 12 × 2 = 24.
+Each number is a fixed multiple of the one before. Find the missing number: 8, 16, 32, 64, ?, 256|128|160|192|120|Each number is 2 times the one before. 64 × 2 = 128.
+Each number is a fixed multiple of the one before. Find the missing number: 5, 20, ?, 320, 1280|80|170|100|96|Each number is 4 times the one before. 20 × 4 = 80.
+Each number is a fixed multiple of the one before. Find the missing number: 8, 16, 32, ?, 128, 256|64|80|96|56|Each number is 2 times the one before. 32 × 2 = 64.
+Each number is a fixed multiple of the one before. Find the missing number: 9, 18, 36, ?, 144, 288|72|90|108|80|Each number is 2 times the one before. 36 × 2 = 72.
+Each number is a fixed multiple of the one before. Find the missing number: 4, 12, ?, 108, 324|36|60|48|42|Each number is 3 times the one before. 12 × 3 = 36.
+Each number is a fixed multiple of the one before. Find the missing number: 5, 10, 20, ?, 80, 160|40|50|60|36|Each number is 2 times the one before. 20 × 2 = 40.
+The gaps between the numbers change evenly. Find the missing number: 23, 24, 28, 35, ?, 58|45|46|48|43|The differences are 1, 4, 7, 10, 13. The missing number is 35 + 10 = 45.
+The gaps between the numbers change evenly. Find the missing number: 7, 12, ?, 25, 33, 42|18|19|16|17|The differences are 5, 6, 7, 8, 9. The missing number is 12 + 6 = 18.
+The gaps between the numbers change evenly. Find the missing number: 13, 16, 21, 28, ?, 48|37|38|39|40|The differences are 3, 5, 7, 9, 11. The missing number is 28 + 9 = 37.
+The gaps between the numbers change evenly. Find the missing number: 16, 23, 33, ?, 62, 81|46|47|49|44|The differences are 7, 10, 13, 16, 19. The missing number is 33 + 13 = 46.
+The gaps between the numbers change evenly. Find the missing number: 22, 28, ?, 46, 58, 72|36|37|38|35|The differences are 6, 8, 10, 12, 14. The missing number is 28 + 8 = 36.
+The gaps between the numbers change evenly. Find the missing number: 17, 20, 26, ?, 47, 62|35|36|38|37|The differences are 3, 6, 9, 12, 15. The missing number is 26 + 9 = 35.
+The gaps between the numbers change evenly. Find the missing number: 2, 9, 18, 29, ?, 57|42|43|44|46|The differences are 7, 9, 11, 13, 15. The missing number is 29 + 13 = 42.
+These are square numbers in order. Which one is missing: 81, 100, 121, 144, ?, 196|169|170|167|166|These are the squares of 9 to 14. The missing number is 13² = 169.
+These are square numbers in order. Which one is missing: 9, ?, 25, 36, 49, 64|16|17|14|19|These are the squares of 3 to 8. The missing number is 4² = 16.
+These are square numbers in order. Which one is missing: 49, 64, ?, 100, 121, 144|81|82|79|85|These are the squares of 7 to 12. The missing number is 9² = 81.
+These are square numbers in order. Which one is missing: 100, ?, 144, 169, 196, 225|121|122|119|127|These are the squares of 10 to 15. The missing number is 11² = 121.
+These are square numbers in order. Which one is missing: 100, 121, ?, 169, 196, 225|144|145|142|141|These are the squares of 10 to 15. The missing number is 12² = 144.
+These are square numbers in order. Which one is missing: 81, 100, ?, 144, 169, 196|121|122|119|127|These are the squares of 9 to 14. The missing number is 11² = 121.
+These are square numbers in order. Which one is missing: 100, 121, 144, ?, 196, 225|169|170|167|178|These are the squares of 10 to 15. The missing number is 13² = 169.
+#Number Rows
+In each set the last number is made from the first two in the same way: (22, 9, 31), (25, 4, 29), (13, 15, ?). Find the missing number.|28|2|38|30|The third number is the sum of the first two: 22 + 9 = 31. So 13 + 15 = 28.
+In each set the last number is made from the first two in the same way: (29, 22, 51), (19, 11, 30), (30, 22, ?). Find the missing number.|52|8|62|51|The third number is the sum of the first two: 29 + 22 = 51. So 30 + 22 = 52.
+In each set the last number is made from the first two in the same way: (5, 29, 34), (30, 17, 47), (24, 18, ?). Find the missing number.|42|6|52|44|The third number is the sum of the first two: 5 + 29 = 34. So 24 + 18 = 42.
+In each set the last number is made from the first two in the same way: (4, 27, 31), (30, 25, 55), (28, 22, ?). Find the missing number.|50|6|60|48|The third number is the sum of the first two: 4 + 27 = 31. So 28 + 22 = 50.
+In each set the last number is made from the first two in the same way: (17, 6, 23), (20, 26, 46), (19, 25, ?). Find the missing number.|44|6|54|47|The third number is the sum of the first two: 17 + 6 = 23. So 19 + 25 = 44.
+In each set the last number is made from the first two in the same way: (23, 6, 29), (24, 29, 53), (19, 16, ?). Find the missing number.|35|3|45|38|The third number is the sum of the first two: 23 + 6 = 29. So 19 + 16 = 35.
+In each set the last number is made from the first two in the same way: (26, 10, 36), (16, 12, 28), (20, 22, ?). Find the missing number.|42|2|52|40|The third number is the sum of the first two: 26 + 10 = 36. So 20 + 22 = 42.
+Each row follows the same rule. Row 1: 7, 3, 21. Row 2: 10, 12, 120. Row 3: 6, 12, ?. Which number replaces the question mark?|72|18|78|73|The third number is the product of the first two: 7 × 3 = 21. So 6 × 12 = 72.
+Each row follows the same rule. Row 1: 12, 7, 84. Row 2: 6, 11, 66. Row 3: 8, 7, ?. Which number replaces the question mark?|56|15|64|59|The third number is the product of the first two: 12 × 7 = 84. So 8 × 7 = 56.
+Each row follows the same rule. Row 1: 4, 12, 48. Row 2: 8, 9, 72. Row 3: 4, 7, ?. Which number replaces the question mark?|28|11|32|31|The third number is the product of the first two: 4 × 12 = 48. So 4 × 7 = 28.
+Each row follows the same rule. Row 1: 3, 8, 24. Row 2: 4, 12, 48. Row 3: 5, 10, ?. Which number replaces the question mark?|50|15|55|52|The third number is the product of the first two: 3 × 8 = 24. So 5 × 10 = 50.
+Each row follows the same rule. Row 1: 10, 7, 70. Row 2: 9, 4, 36. Row 3: 8, 11, ?. Which number replaces the question mark?|88|19|96|89|The third number is the product of the first two: 10 × 7 = 70. So 8 × 11 = 88.
+Each row follows the same rule. Row 1: 5, 12, 60. Row 2: 12, 8, 96. Row 3: 9, 8, ?. Which number replaces the question mark?|72|17|81|70|The third number is the product of the first two: 5 × 12 = 60. So 9 × 8 = 72.
+Each row follows the same rule. Row 1: 4, 3, 12. Row 2: 10, 4, 40. Row 3: 3, 11, ?. Which number replaces the question mark?|33|14|36|32|The third number is the product of the first two: 4 × 3 = 12. So 3 × 11 = 33.
+The same two steps are used in every row. Row 1: 3, 6, 23. Row 2: 7, 2, 19. Row 3: 8, 4, ?. Find the missing number.|37|32|27|47|Multiply the first two numbers and add 5: 3 × 6 + 5 = 23. So 8 × 4 + 5 = 37.
+The same two steps are used in every row. Row 1: 6, 5, 28. Row 2: 4, 6, 22. Row 3: 2, 4, ?. Find the missing number.|6|8|10|4|Multiply the first two numbers and subtract 2: 6 × 5 − 2 = 28. So 2 × 4 − 2 = 6.
+The same two steps are used in every row. Row 1: 9, 6, 52. Row 2: 6, 4, 22. Row 3: 7, 8, ?. Find the missing number.|54|56|58|52|Multiply the first two numbers and subtract 2: 9 × 6 − 2 = 52. So 7 × 8 − 2 = 54.
+The same two steps are used in every row. Row 1: 7, 8, 58. Row 2: 6, 3, 20. Row 3: 2, 3, ?. Find the missing number.|8|6|4|18|Multiply the first two numbers and add 2: 7 × 8 + 2 = 58. So 2 × 3 + 2 = 8.
+The same two steps are used in every row. Row 1: 8, 3, 29. Row 2: 4, 5, 25. Row 3: 7, 2, ?. Find the missing number.|19|14|9|29|Multiply the first two numbers and add 5: 8 × 3 + 5 = 29. So 7 × 2 + 5 = 19.
+The same two steps are used in every row. Row 1: 9, 8, 75. Row 2: 6, 4, 27. Row 3: 9, 6, ?. Find the missing number.|57|54|51|67|Multiply the first two numbers and add 3: 9 × 8 + 3 = 75. So 9 × 6 + 3 = 57.
+The same two steps are used in every row. Row 1: 2, 7, 15. Row 2: 5, 7, 36. Row 3: 5, 9, ?. Find the missing number.|46|45|44|56|Multiply the first two numbers and add 1: 2 × 7 + 1 = 15. So 5 × 9 + 1 = 46.
+The same two steps are used in every row. Row 1: 4, 9, 38. Row 2: 4, 8, 34. Row 3: 5, 7, ?. Find the missing number.|37|35|33|40|Multiply the first two numbers and add 2: 4 × 9 + 2 = 38. So 5 × 7 + 2 = 37.
+First add, then multiply. 12 and 7 give 57. 2 and 13 give 45. By the same rule, what do 8 and 9 give?|51|17|68|49|Add the first two numbers and multiply by 3: (12 + 7) × 3 = 57. So (8 + 9) × 3 = 51.
+First add, then multiply. 6 and 4 give 30. 8 and 9 give 51. By the same rule, what do 14 and 6 give?|60|20|80|62|Add the first two numbers and multiply by 3: (6 + 4) × 3 = 30. So (14 + 6) × 3 = 60.
+First add, then multiply. 2 and 13 give 30. 11 and 4 give 30. By the same rule, what do 8 and 11 give?|38|19|57|36|Add the first two numbers and multiply by 2: (2 + 13) × 2 = 30. So (8 + 11) × 2 = 38.
+First add, then multiply. 10 and 4 give 42. 3 and 2 give 15. By the same rule, what do 4 and 6 give?|30|10|40|33|Add the first two numbers and multiply by 3: (10 + 4) × 3 = 42. So (4 + 6) × 3 = 30.
+First add, then multiply. 12 and 2 give 28. 11 and 5 give 32. By the same rule, what do 14 and 9 give?|46|23|69|49|Add the first two numbers and multiply by 2: (12 + 2) × 2 = 28. So (14 + 9) × 2 = 46.
+First add, then multiply. 14 and 12 give 78. 4 and 11 give 45. By the same rule, what do 6 and 2 give?|24|8|32|26|Add the first two numbers and multiply by 3: (14 + 12) × 3 = 78. So (6 + 2) × 3 = 24.
+First add, then multiply. 6 and 9 give 30. 13 and 12 give 50. By the same rule, what do 7 and 8 give?|30|15|45|29|Add the first two numbers and multiply by 2: (6 + 9) × 2 = 30. So (7 + 8) × 2 = 30.
+A square is used in this rule. 8 and 4 make 68; 9 and 2 make 83. What do 7 and 5 make?|54|49|19|56|Square the first number and add the second: 8² + 4 = 68. So 7² + 5 = 49 + 5 = 54.
+A square is used in this rule. 7 and 8 make 57; 8 and 10 make 74. What do 10 and 6 make?|106|100|26|104|Square the first number and add the second: 7² + 8 = 57. So 10² + 6 = 100 + 6 = 106.
+A square is used in this rule. 8 and 7 make 71; 8 and 5 make 69. What do 2 and 10 make?|14|4|12|17|Square the first number and add the second: 8² + 7 = 71. So 2² + 10 = 4 + 10 = 14.
+A square is used in this rule. 8 and 5 make 69; 5 and 10 make 35. What do 10 and 6 make?|106|100|26|104|Square the first number and add the second: 8² + 5 = 69. So 10² + 6 = 100 + 6 = 106.
+A square is used in this rule. 4 and 10 make 26; 2 and 4 make 8. What do 2 and 3 make?|7|4|10|9|Square the first number and add the second: 4² + 10 = 26. So 2² + 3 = 4 + 3 = 7.
+A square is used in this rule. 6 and 4 make 40; 10 and 3 make 103. What do 4 and 8 make?|24|16|23|25|Square the first number and add the second: 6² + 4 = 40. So 4² + 8 = 16 + 8 = 24.
+A square is used in this rule. 10 and 4 make 104; 2 and 7 make 11. What do 2 and 9 make?|13|4|11|23|Square the first number and add the second: 10² + 4 = 104. So 2² + 9 = 4 + 9 = 13.
+The number in brackets comes from the two outer numbers: 17 (23) 29; 32 (24) 16; 30 (?) 24. Find the missing number.|27|54|6|26|The number in brackets is half the sum of the outer numbers: (17 + 29) ÷ 2 = 23. So (30 + 24) ÷ 2 = 27.
+The number in brackets comes from the two outer numbers: 19 (14) 9; 5 (16) 27; 29 (?) 39. Find the missing number.|34|68|10|35|The number in brackets is half the sum of the outer numbers: (19 + 9) ÷ 2 = 14. So (29 + 39) ÷ 2 = 34.
+The number in brackets comes from the two outer numbers: 31 (26) 21; 8 (6) 4; 11 (?) 27. Find the missing number.|19|38|16|20|The number in brackets is half the sum of the outer numbers: (31 + 21) ÷ 2 = 26. So (11 + 27) ÷ 2 = 19.
+The number in brackets comes from the two outer numbers: 27 (19) 11; 33 (29) 25; 29 (?) 25. Find the missing number.|27|54|4|37|The number in brackets is half the sum of the outer numbers: (27 + 11) ÷ 2 = 19. So (29 + 25) ÷ 2 = 27.
+The number in brackets comes from the two outer numbers: 5 (13) 21; 10 (21) 32; 35 (?) 11. Find the missing number.|23|46|24|33|The number in brackets is half the sum of the outer numbers: (5 + 21) ÷ 2 = 13. So (35 + 11) ÷ 2 = 23.
+The number in brackets comes from the two outer numbers: 13 (18) 23; 29 (23) 17; 10 (?) 30. Find the missing number.|20|40|19|30|The number in brackets is half the sum of the outer numbers: (13 + 23) ÷ 2 = 18. So (10 + 30) ÷ 2 = 20.
+The number in brackets comes from the two outer numbers: 12 (25) 38; 16 (26) 36; 28 (?) 38. Find the missing number.|33|66|10|32|The number in brackets is half the sum of the outer numbers: (12 + 38) ÷ 2 = 25. So (28 + 38) ÷ 2 = 33.
+The numbers in every row have the same total. Row 1: 16, 7, 22. Row 2: 19, 15, 11. Row 3: 5, 14, ?. What is the missing number?|26|27|25|24|Row 1 total = 16 + 7 + 22 = 45. Missing number = 45 − 5 − 14 = 26.
+The numbers in every row have the same total. Row 1: 24, 24, 9. Row 2: 15, 9, 33. Row 3: 5, 8, ?. What is the missing number?|44|45|43|46|Row 1 total = 24 + 24 + 9 = 57. Missing number = 57 − 5 − 8 = 44.
+The numbers in every row have the same total. Row 1: 20, 10, 7. Row 2: 4, 17, 16. Row 3: 13, 14, ?. What is the missing number?|10|11|9|20|Row 1 total = 20 + 10 + 7 = 37. Missing number = 37 − 13 − 14 = 10.
+The numbers in every row have the same total. Row 1: 6, 25, 14. Row 2: 15, 23, 7. Row 3: 25, 6, ?. What is the missing number?|14|15|13|16|Row 1 total = 6 + 25 + 14 = 45. Missing number = 45 − 25 − 6 = 14.
+The numbers in every row have the same total. Row 1: 8, 23, 23. Row 2: 22, 9, 23. Row 3: 9, 23, ?. What is the missing number?|22|23|21|20|Row 1 total = 8 + 23 + 23 = 54. Missing number = 54 − 9 − 23 = 22.
+The numbers in every row have the same total. Row 1: 22, 18, 19. Row 2: 23, 19, 17. Row 3: 13, 22, ?. What is the missing number?|24|25|23|34|Row 1 total = 22 + 18 + 19 = 59. Missing number = 59 − 13 − 22 = 24.
+The numbers in every row have the same total. Row 1: 15, 7, 25. Row 2: 9, 24, 14. Row 3: 20, 6, ?. What is the missing number?|21|22|20|19|Row 1 total = 15 + 7 + 25 = 47. Missing number = 47 − 20 − 6 = 21.
+The numbers in every row have the same total. Row 1: 13, 19, 8. Row 2: 11, 11, 18. Row 3: 7, 7, ?. What is the missing number?|26|27|25|36|Row 1 total = 13 + 19 + 8 = 40. Missing number = 40 − 7 − 7 = 26.
+#Figures in Words
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 11, 7 and 6, centre 24. Figure 2: corners 4, 7 and 8, centre 19. Figure 3: corners 7, 4 and 3, centre ?. Find the missing number.|14|11|24|15|The centre is the sum of the corners: 11 + 7 + 6 = 24. So 7 + 4 + 3 = 14.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 4, 11 and 15, centre 30. Figure 2: corners 6, 7 and 8, centre 21. Figure 3: corners 5, 2 and 3, centre ?. Find the missing number.|10|7|20|8|The centre is the sum of the corners: 4 + 11 + 15 = 30. So 5 + 2 + 3 = 10.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 7, 15 and 9, centre 31. Figure 2: corners 4, 14 and 9, centre 27. Figure 3: corners 3, 12 and 9, centre ?. Find the missing number.|24|15|34|22|The centre is the sum of the corners: 7 + 15 + 9 = 31. So 3 + 12 + 9 = 24.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 9, 11 and 10, centre 30. Figure 2: corners 10, 9 and 2, centre 21. Figure 3: corners 6, 4 and 15, centre ?. Find the missing number.|25|10|35|27|The centre is the sum of the corners: 9 + 11 + 10 = 30. So 6 + 4 + 15 = 25.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 11, 10 and 7, centre 28. Figure 2: corners 4, 8 and 6, centre 18. Figure 3: corners 15, 4 and 6, centre ?. Find the missing number.|25|19|35|26|The centre is the sum of the corners: 11 + 10 + 7 = 28. So 15 + 4 + 6 = 25.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 13, 5 and 3, centre 21. Figure 2: corners 7, 15 and 2, centre 24. Figure 3: corners 13, 14 and 2, centre ?. Find the missing number.|29|27|39|31|The centre is the sum of the corners: 13 + 5 + 3 = 21. So 13 + 14 + 2 = 29.
+Three triangles have numbers at the corners and in the centre. Figure 1: corners 9, 12 and 10, centre 31. Figure 2: corners 5, 4 and 3, centre 12. Figure 3: corners 10, 8 and 11, centre ?. Find the missing number.|29|18|39|27|The centre is the sum of the corners: 9 + 12 + 10 = 31. So 10 + 8 + 11 = 29.
+In three triangles the centre number is made by multiplying. Figure 1: corners 4, 5 and 6, centre 120. Figure 2: corners 6, 3 and 2, centre 36. Figure 3: corners 5, 2 and 4, centre ?. Find the missing number.|40|11|14|42|The centre is the product of the corners: 4 × 5 × 6 = 120. So 5 × 2 × 4 = 40.
+In three triangles the centre number is made by multiplying. Figure 1: corners 4, 6 and 5, centre 120. Figure 2: corners 6, 4 and 2, centre 48. Figure 3: corners 2, 4 and 3, centre ?. Find the missing number.|24|9|11|26|The centre is the product of the corners: 4 × 6 × 5 = 120. So 2 × 4 × 3 = 24.
+In three triangles the centre number is made by multiplying. Figure 1: corners 6, 5 and 4, centre 120. Figure 2: corners 4, 3 and 2, centre 24. Figure 3: corners 6, 4 and 2, centre ?. Find the missing number.|48|12|26|50|The centre is the product of the corners: 6 × 5 × 4 = 120. So 6 × 4 × 2 = 48.
+In three triangles the centre number is made by multiplying. Figure 1: corners 5, 2 and 4, centre 40. Figure 2: corners 3, 4 and 6, centre 72. Figure 3: corners 6, 5 and 2, centre ?. Find the missing number.|60|13|32|63|The centre is the product of the corners: 5 × 2 × 4 = 40. So 6 × 5 × 2 = 60.
+In three triangles the centre number is made by multiplying. Figure 1: corners 5, 3 and 2, centre 30. Figure 2: corners 4, 5 and 3, centre 60. Figure 3: corners 6, 3 and 2, centre ?. Find the missing number.|36|11|20|35|The centre is the product of the corners: 5 × 3 × 2 = 30. So 6 × 3 × 2 = 36.
+In three triangles the centre number is made by multiplying. Figure 1: corners 6, 3 and 4, centre 72. Figure 2: corners 2, 6 and 4, centre 48. Figure 3: corners 5, 3 and 6, centre ?. Find the missing number.|90|14|21|88|The centre is the product of the corners: 6 × 3 × 4 = 72. So 5 × 3 × 6 = 90.
+In three triangles the centre number is made by multiplying. Figure 1: corners 6, 2 and 3, centre 36. Figure 2: corners 4, 3 and 6, centre 72. Figure 3: corners 2, 6 and 3, centre ?. Find the missing number.|36|11|15|37|The centre is the product of the corners: 6 × 2 × 3 = 36. So 2 × 6 × 3 = 36.
+#Number Sentences
+What number goes in the box: □ + 14 = 63?|49|77|50|51|Work backward: 63 − 14 = 49. Check: 49 + 14 = 63.
+What number goes in the box: □ × 5 = 80?|16|75|17|15|Work backward: 80 ÷ 5 = 16. Check: 16 × 5 = 80.
+What number goes in the box: □ × 7 = 35?|5|28|6|4|Work backward: 35 ÷ 7 = 5. Check: 5 × 7 = 35.
+What number goes in the box: □ × 8 = 152?|19|144|20|29|Work backward: 152 ÷ 8 = 19. Check: 19 × 8 = 152.
+What number goes in the box: □ + 10 = 46?|36|56|37|46|Work backward: 46 − 10 = 36. Check: 36 + 10 = 46.
+What number goes in the box: □ + 23 = 79?|56|102|57|58|Work backward: 79 − 23 = 56. Check: 56 + 23 = 79.
+What number goes in the box: □ ÷ 5 = 16?|80|21|81|79|Work backward: 16 × 5 = 80. Check: 80 ÷ 5 = 16.
+What number goes in the box: □ − 18 = 21?|39|3|40|41|Work backward: 21 + 18 = 39. Check: 39 − 18 = 21.
+Find the number in the box: 5 × □ − 11 = 9|4|5|3|6|5 × □ = 9 + 11 = 20. So □ = 20 ÷ 5 = 4.
+Find the number in the box: 5 × □ + 7 = 72|13|14|12|16|5 × □ = 72 − 7 = 65. So □ = 65 ÷ 5 = 13.
+Find the number in the box: 3 × □ − 15 = 15|10|11|9|8|3 × □ = 15 + 15 = 30. So □ = 30 ÷ 3 = 10.
+Find the number in the box: 4 × □ − 6 = 10|4|5|3|2|4 × □ = 10 + 6 = 16. So □ = 16 ÷ 4 = 4.
+Find the number in the box: 9 × □ + 7 = 97|10|11|9|8|9 × □ = 97 − 7 = 90. So □ = 90 ÷ 9 = 10.
+Find the number in the box: 4 × □ − 7 = 21|7|8|6|5|4 × □ = 21 + 7 = 28. So □ = 28 ÷ 4 = 7.
+Find the number in the box: 9 × □ − 8 = 64|8|9|7|6|9 × □ = 64 + 8 = 72. So □ = 72 ÷ 9 = 8.
+Find the number in the box: 4 × □ + 14 = 58|11|12|10|9|4 × □ = 58 − 14 = 44. So □ = 44 ÷ 4 = 11.
+#Missing Digit
+One digit is hidden by a box: □4 + 43 = 97. What is the hidden digit?|5|6|4|3|97 − 43 = 54. So the hidden digit is 5.
+One digit is hidden by a box: 2□ + 52 = 78. What is the hidden digit?|6|7|5|9|78 − 52 = 26. So the hidden digit is 6.
+One digit is hidden by a box: 2□ + 14 = 41. What is the hidden digit?|7|8|6|9|41 − 14 = 27. So the hidden digit is 7.
+One digit is hidden by a box: □8 + 27 = 75. What is the hidden digit?|4|5|3|6|75 − 27 = 48. So the hidden digit is 4.
+One digit is hidden by a box: 2□ + 29 = 54. What is the hidden digit?|5|6|4|7|54 − 29 = 25. So the hidden digit is 5.
+One digit is hidden by a box: 2□ + 45 = 72. What is the hidden digit?|7|8|6|9|72 − 45 = 27. So the hidden digit is 7.
+One digit is hidden by a box: □5 + 64 = 99. What is the hidden digit?|3|4|2|6|99 − 64 = 35. So the hidden digit is 3.
+One digit is hidden by a box: □5 + 44 = 99. What is the hidden digit?|5|6|4|8|99 − 44 = 55. So the hidden digit is 5.
+#Machine Rule
+A number machine uses one rule. 12 becomes 47, 9 becomes 35 and 11 becomes 43. What does 3 become?|11|12|13|9|The rule is: multiply by 4 and subtract 1. 3 × 4 − 1 = 11.
+A number machine uses one rule. 6 becomes 21, 4 becomes 13 and 8 becomes 29. What does 10 become?|37|40|43|36|The rule is: multiply by 4 and subtract 3. 10 × 4 − 3 = 37.
+A number machine uses one rule. 5 becomes 23, 9 becomes 39 and 12 becomes 51. What does 11 become?|47|44|41|48|The rule is: multiply by 4 and add 3. 11 × 4 + 3 = 47.
+A number machine uses one rule. 9 becomes 38, 7 becomes 30 and 5 becomes 22. What does 4 become?|18|16|14|19|The rule is: multiply by 4 and add 2. 4 × 4 + 2 = 18.
+A number machine uses one rule. 9 becomes 56, 2 becomes 14 and 8 becomes 50. What does 4 become?|26|24|22|32|The rule is: multiply by 6 and add 2. 4 × 6 + 2 = 26.
+A number machine uses one rule. 8 becomes 47, 2 becomes 11 and 7 becomes 41. What does 9 become?|53|54|55|51|The rule is: multiply by 6 and subtract 1. 9 × 6 − 1 = 53.
+A number machine uses one rule. 8 becomes 39, 2 becomes 9 and 10 becomes 49. What does 5 become?|24|25|26|23|The rule is: multiply by 5 and subtract 1. 5 × 5 − 1 = 24.
+#Equal Fractions
+Which number makes the fractions equal: 8/13 = ?/91|56|57|86|63|13 × 7 = 91. Multiply the top by 7 too: 8 × 7 = 56.
+Which number makes the fractions equal: 9/10 = ?/40|36|37|39|40|10 × 4 = 40. Multiply the top by 4 too: 9 × 4 = 36.
+Which number makes the fractions equal: 5/6 = ?/30|25|26|29|30|6 × 5 = 30. Multiply the top by 5 too: 5 × 5 = 25.
+Which number makes the fractions equal: 8/15 = ?/120|64|65|113|16|15 × 8 = 120. Multiply the top by 8 too: 8 × 8 = 64.
+Which number makes the fractions equal: 8/11 = ?/44|32|33|41|12|11 × 4 = 44. Multiply the top by 4 too: 8 × 4 = 32.
+Which number makes the fractions equal: 7/10 = ?/30|21|22|27|20|10 × 3 = 30. Multiply the top by 3 too: 7 × 3 = 21.
+Which number makes the fractions equal: 7/9 = ?/27|21|22|25|24|9 × 3 = 27. Multiply the top by 3 too: 7 × 3 = 21.
+##Odd One Out
+#Numbers
+Which number is different from the other three: 17, 50, 73, 79|50|79|17|73|79, 17 and 73 are odd numbers, but 50 is even.
+Which number is different from the other three: 14, 29, 74, 98|29|74|98|14|74, 98 and 14 are even numbers, but 29 is odd.
+Which number is different from the other three: 31, 57, 72, 79|72|31|79|57|31, 79 and 57 are odd numbers, but 72 is even.
+Which number is different from the other three: 37, 59, 70, 71|70|37|71|59|37, 71 and 59 are odd numbers, but 70 is even.
+Which number is different from the other three: 53, 57, 59, 60|60|53|57|59|53, 57 and 59 are odd numbers, but 60 is even.
+Which number is different from the other three: 41, 73, 76, 97|76|73|41|97|73, 41 and 97 are odd numbers, but 76 is even.
+Which number is different from the other three: 31, 43, 57, 78|78|31|43|57|31, 43 and 57 are odd numbers, but 78 is even.
+Which number is different from the other three: 20, 47, 67, 85|20|85|67|47|85, 67 and 47 are odd numbers, but 20 is even.
+Three of these numbers are multiples of the same number. Which one is not: 10, 19, 35, 70|19|10|70|35|10, 70 and 35 can be divided exactly by 5. 19 ÷ 5 leaves remainder 4.
+Three of these numbers are multiples of the same number. Which one is not: 35, 37, 50, 70|37|35|70|50|35, 70 and 50 can be divided exactly by 5. 37 ÷ 5 leaves remainder 2.
+Three of these numbers are multiples of the same number. Which one is not: 14, 28, 64, 98|64|28|98|14|28, 98 and 14 can be divided exactly by 7. 64 ÷ 7 leaves remainder 1.
+Three of these numbers are multiples of the same number. Which one is not: 10, 30, 42, 50|42|50|10|30|50, 10 and 30 can be divided exactly by 5. 42 ÷ 5 leaves remainder 2.
+Three of these numbers are multiples of the same number. Which one is not: 10, 21, 50, 70|21|70|10|50|70, 10 and 50 can be divided exactly by 5. 21 ÷ 5 leaves remainder 1.
+Three of these numbers are multiples of the same number. Which one is not: 10, 24, 50, 60|24|50|60|10|50, 60 and 10 can be divided exactly by 5. 24 ÷ 5 leaves remainder 4.
+Three of these numbers are multiples of the same number. Which one is not: 54, 63, 125, 126|125|54|63|126|54, 63 and 126 can be divided exactly by 9. 125 ÷ 9 leaves remainder 8.
+Three of these numbers are multiples of the same number. Which one is not: 18, 49, 54, 63|49|54|18|63|54, 18 and 63 can be divided exactly by 9. 49 ÷ 9 leaves remainder 4.
+Three of these numbers are multiples of the same number. Which one is not: 18, 48, 54, 72|48|72|18|54|72, 18 and 54 can be divided exactly by 9. 48 ÷ 9 leaves remainder 3.
+Find the number that does not belong with the others: 36, 81, 227, 324|227|81|324|36|81 = 9², 324 = 18² and 36 = 6². 227 is not a perfect square.
+Find the number that does not belong with the others: 49, 81, 361, 378|378|81|361|49|81 = 9², 361 = 19² and 49 = 7². 378 is not a perfect square.
+Find the number that does not belong with the others: 49, 91, 289, 361|91|361|49|289|361 = 19², 49 = 7² and 289 = 17². 91 is not a perfect square.
+Find the number that does not belong with the others: 25, 81, 225, 311|311|81|25|225|81 = 9², 25 = 5² and 225 = 15². 311 is not a perfect square.
+Find the number that does not belong with the others: 16, 75, 256, 361|75|256|16|361|256 = 16², 16 = 4² and 361 = 19². 75 is not a perfect square.
+Find the number that does not belong with the others: 16, 36, 144, 244|244|36|16|144|36 = 6², 16 = 4² and 144 = 12². 244 is not a perfect square.
+Find the number that does not belong with the others: 16, 36, 200, 324|200|324|16|36|324 = 18², 16 = 4² and 36 = 6². 200 is not a perfect square.
+Three of these numbers are perfect cubes. Which one is not: 27, 215, 343, 729|215|729|27|343|729 = 9³, 27 = 3³ and 343 = 7³. 215 is not a perfect cube.
+Three of these numbers are perfect cubes. Which one is not: 25, 64, 125, 216|25|216|64|125|216 = 6³, 64 = 4³ and 125 = 5³. 25 is not a perfect cube.
+Three of these numbers are perfect cubes. Which one is not: 8, 49, 125, 1000|49|125|1000|8|125 = 5³, 1000 = 10³ and 8 = 2³. 49 is not a perfect cube.
+Three of these numbers are perfect cubes. Which one is not: 24, 343, 512, 1000|24|343|1000|512|343 = 7³, 1000 = 10³ and 512 = 8³. 24 is not a perfect cube.
+Three of these numbers are perfect cubes. Which one is not: 8, 60, 64, 343|60|64|343|8|64 = 4³, 343 = 7³ and 8 = 2³. 60 is not a perfect cube.
+Choose the number that is unlike the other three: 17, 21, 41, 59|21|17|59|41|17, 59 and 41 are prime numbers. 21 = 3 × 7, so it is not prime.
+Choose the number that is unlike the other three: 29, 43, 51, 59|51|29|59|43|29, 59 and 43 are prime numbers. 51 = 3 × 17, so it is not prime.
+Choose the number that is unlike the other three: 31, 41, 71, 81|81|31|41|71|31, 41 and 71 are prime numbers. 81 = 3 × 27, so it is not prime.
+Choose the number that is unlike the other three: 43, 53, 81, 97|81|97|43|53|97, 43 and 53 are prime numbers. 81 = 3 × 27, so it is not prime.
+Choose the number that is unlike the other three: 17, 19, 47, 69|69|19|47|17|19, 47 and 17 are prime numbers. 69 = 3 × 23, so it is not prime.
+Choose the number that is unlike the other three: 39, 43, 47, 73|39|73|47|43|73, 47 and 43 are prime numbers. 39 = 3 × 13, so it is not prime.
+Choose the number that is unlike the other three: 17, 37, 71, 81|81|71|17|37|71, 17 and 37 are prime numbers. 81 = 3 × 27, so it is not prime.
+Choose the number that is unlike the other three: 23, 43, 59, 91|91|59|23|43|59, 23 and 43 are prime numbers. 91 = 7 × 13, so it is not prime.
+Add the digits of each number. Which number is the odd one: 47, 68, 74, 83|68|47|74|83|The digits of 47, 74 and 83 add up to 11. The digits of 68 add up to 14.
+Add the digits of each number. Which number is the odd one: 36, 58, 76, 94|36|94|58|76|The digits of 94, 58 and 76 add up to 13. The digits of 36 add up to 9.
+Add the digits of each number. Which number is the odd one: 18, 25, 54, 81|25|54|81|18|The digits of 54, 81 and 18 add up to 9. The digits of 25 add up to 7.
+Add the digits of each number. Which number is the odd one: 17, 53, 71, 78|78|71|17|53|The digits of 71, 17 and 53 add up to 8. The digits of 78 add up to 15.
+Add the digits of each number. Which number is the odd one: 29, 47, 83, 93|93|29|47|83|The digits of 29, 47 and 83 add up to 11. The digits of 93 add up to 12.
+Add the digits of each number. Which number is the odd one: 29, 38, 47, 64|64|47|38|29|The digits of 47, 38 and 29 add up to 11. The digits of 64 add up to 10.
+Add the digits of each number. Which number is the odd one: 38, 47, 70, 83|70|38|83|47|The digits of 38, 83 and 47 add up to 11. The digits of 70 add up to 7.
+Add the digits of each number. Which number is the odd one: 29, 38, 47, 86|86|47|29|38|The digits of 47, 29 and 38 add up to 11. The digits of 86 add up to 14.
+#Number Pairs
+In which pair is the second number NOT the square of the first? 3 : 19; 5 : 25; 9 : 81; 15 : 225|3 : 19|5 : 25|9 : 81|15 : 225|In the other pairs the second number is the square of the first. But 3² = 9, not 19.
+In which pair is the second number NOT the square of the first? 5 : 25; 7 : 49; 9 : 81; 13 : 156|13 : 156|5 : 25|7 : 49|9 : 81|In the other pairs the second number is the square of the first. But 13² = 169, not 156.
+In which pair is the second number NOT the square of the first? 6 : 36; 10 : 100; 11 : 125; 14 : 196|11 : 125|14 : 196|10 : 100|6 : 36|In the other pairs the second number is the square of the first. But 11² = 121, not 125.
+In which pair is the second number NOT the square of the first? 4 : 18; 11 : 121; 13 : 169; 14 : 196|4 : 18|11 : 121|14 : 196|13 : 169|In the other pairs the second number is the square of the first. But 4² = 16, not 18.
+In which pair is the second number NOT the square of the first? 5 : 25; 7 : 49; 12 : 148; 15 : 225|12 : 148|15 : 225|7 : 49|5 : 25|In the other pairs the second number is the square of the first. But 12² = 144, not 148.
+In which pair is the second number NOT the square of the first? 6 : 36; 8 : 64; 9 : 79; 10 : 100|9 : 79|8 : 64|10 : 100|6 : 36|In the other pairs the second number is the square of the first. But 9² = 81, not 79.
+In which pair is the second number NOT the square of the first? 6 : 36; 7 : 49; 14 : 196; 15 : 223|15 : 223|7 : 49|6 : 36|14 : 196|In the other pairs the second number is the square of the first. But 15² = 225, not 223.
+Which pair does not follow the rule of the other three? 5 : 20; 8 : 24; 10 : 40; 15 : 60|8 : 24|15 : 60|10 : 40|5 : 20|In the other pairs the second number is 4 times the first. But 8 × 4 = 32, not 24.
+Which pair does not follow the rule of the other three? 7 : 35; 9 : 45; 11 : 66; 13 : 65|11 : 66|9 : 45|7 : 35|13 : 65|In the other pairs the second number is 5 times the first. But 11 × 5 = 55, not 66.
+Which pair does not follow the rule of the other three? 8 : 64; 9 : 81; 10 : 80; 14 : 112|9 : 81|10 : 80|14 : 112|8 : 64|In the other pairs the second number is 8 times the first. But 9 × 8 = 72, not 81.
+Which pair does not follow the rule of the other three? 4 : 28; 5 : 30; 11 : 66; 14 : 84|4 : 28|14 : 84|11 : 66|5 : 30|In the other pairs the second number is 6 times the first. But 4 × 6 = 24, not 28.
+Which pair does not follow the rule of the other three? 3 : 9; 7 : 21; 8 : 16; 14 : 42|8 : 16|3 : 9|7 : 21|14 : 42|In the other pairs the second number is 3 times the first. But 8 × 3 = 24, not 16.
+Which pair does not follow the rule of the other three? 5 : 15; 8 : 24; 11 : 33; 12 : 48|12 : 48|8 : 24|5 : 15|11 : 33|In the other pairs the second number is 3 times the first. But 12 × 3 = 36, not 48.
+Which pair does not follow the rule of the other three? 6 : 36; 9 : 45; 13 : 65; 14 : 70|6 : 36|13 : 65|9 : 45|14 : 70|In the other pairs the second number is 5 times the first. But 6 × 5 = 30, not 36.
+Look at the difference in each pair. Which pair is the odd one? 5 : 16; 15 : 24; 43 : 52; 45 : 54|5 : 16|45 : 54|43 : 52|15 : 24|In the other pairs the difference is 9. In 5 : 16 the difference is 11.
+Look at the difference in each pair. Which pair is the odd one? 23 : 38; 33 : 48; 39 : 54; 43 : 55|43 : 55|23 : 38|39 : 54|33 : 48|In the other pairs the difference is 15. In 43 : 55 the difference is 12.
+Look at the difference in each pair. Which pair is the odd one? 8 : 22; 23 : 37; 41 : 53; 44 : 58|41 : 53|8 : 22|23 : 37|44 : 58|In the other pairs the difference is 14. In 41 : 53 the difference is 12.
+Look at the difference in each pair. Which pair is the odd one? 8 : 15; 12 : 19; 20 : 30; 22 : 29|20 : 30|8 : 15|22 : 29|12 : 19|In the other pairs the difference is 7. In 20 : 30 the difference is 10.
+Look at the difference in each pair. Which pair is the odd one? 7 : 15; 16 : 24; 29 : 37; 30 : 40|30 : 40|7 : 15|29 : 37|16 : 24|In the other pairs the difference is 8. In 30 : 40 the difference is 10.
+Look at the difference in each pair. Which pair is the odd one? 12 : 26; 21 : 36; 22 : 36; 48 : 62|21 : 36|22 : 36|48 : 62|12 : 26|In the other pairs the difference is 14. In 21 : 36 the difference is 15.
+Look at the difference in each pair. Which pair is the odd one? 4 : 18; 8 : 22; 24 : 35; 44 : 58|24 : 35|4 : 18|8 : 22|44 : 58|In the other pairs the difference is 14. In 24 : 35 the difference is 11.
+#Wrong Statement
+Three of these are correct and one is wrong. Which one is wrong? 10 × 9 = 91; 108 ÷ 9 = 12; 28 ÷ 4 = 7; 9 × 4 = 36|10 × 9 = 91|9 × 4 = 36|28 ÷ 4 = 7|108 ÷ 9 = 12|10 × 9 = 90, not 91. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 30 + 12 = 42; 63 − 6 = 55; 66 + 24 = 90; 72 ÷ 9 = 8|63 − 6 = 55|66 + 24 = 90|72 ÷ 9 = 8|30 + 12 = 42|63 − 6 = 57, not 55. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 24 + 9 = 33; 45 − 6 = 49; 54 − 8 = 46; 72 + 27 = 99|45 − 6 = 49|24 + 9 = 33|54 − 8 = 46|72 + 27 = 99|45 − 6 = 39, not 49. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 10 × 9 = 92; 24 ÷ 4 = 6; 28 ÷ 4 = 7; 6 × 7 = 42|10 × 9 = 92|28 ÷ 4 = 7|24 ÷ 4 = 6|6 × 7 = 42|10 × 9 = 90, not 92. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 40 ÷ 4 = 10; 48 ÷ 8 = 6; 81 − 6 = 77; 81 − 8 = 73|81 − 6 = 77|40 ÷ 4 = 10|81 − 8 = 73|48 ÷ 8 = 6|81 − 6 = 75, not 77. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 10 × 5 = 50; 12 ÷ 3 = 6; 54 + 24 = 78; 7 × 4 = 28|12 ÷ 3 = 6|54 + 24 = 78|7 × 4 = 28|10 × 5 = 50|12 ÷ 3 = 4, not 6. The other three are correct.
+Three of these are correct and one is wrong. Which one is wrong? 18 ÷ 3 = 6; 66 + 27 = 93; 8 × 4 = 34; 90 ÷ 9 = 10|8 × 4 = 34|90 ÷ 9 = 10|66 + 27 = 93|18 ÷ 3 = 6|8 × 4 = 32, not 34. The other three are correct.
+#Letter Groups
+Count the steps between the letters. Which group is different: DHJ, LPR, PTV, QVX|QVX|DHJ|PTV|LPR|In DHJ, PTV and LPR the letters move +4 and +2. In QVX they move +5 and +2.
+Count the steps between the letters. Which group is different: ABC, IJK, MOQ, OPQ|MOQ|ABC|IJK|OPQ|In ABC, IJK and OPQ the letters move +1 and +1. In MOQ they move +2 and +2.
+Count the steps between the letters. Which group is different: CDG, LMP, RSV, STX|STX|CDG|LMP|RSV|In CDG, LMP and RSV the letters move +1 and +3. In STX they move +1 and +4.
+Count the steps between the letters. Which group is different: FGK, HJO, MNR, NOS|HJO|FGK|MNR|NOS|In FGK, MNR and NOS the letters move +1 and +4. In HJO they move +2 and +5.
+Count the steps between the letters. Which group is different: CEI, GHL, PQU, RSW|CEI|GHL|RSW|PQU|In GHL, RSW and PQU the letters move +1 and +4. In CEI they move +2 and +4.
+Count the steps between the letters. Which group is different: EIL, GKN, OSW, PTW|OSW|PTW|EIL|GKN|In PTW, EIL and GKN the letters move +4 and +3. In OSW they move +4 and +4.
+Count the steps between the letters. Which group is different: DFJ, NPT, QSX, RTX|QSX|RTX|DFJ|NPT|In RTX, DFJ and NPT the letters move +2 and +4. In QSX they move +2 and +5.
+Count the steps between the letters. Which group is different: DHK, GKO, QUX, SWZ|GKO|DHK|QUX|SWZ|In DHK, QUX and SWZ the letters move +4 and +3. In GKO they move +4 and +4.
+Which pair of letters is not like the others: HK, NR, PS, TW|NR|HK|TW|PS|In HK, TW and PS the second letter is 3 places after the first. In NR it is 4 places after.
+Which pair of letters is not like the others: HK, MQ, NQ, VY|MQ|HK|NQ|VY|In HK, NQ and VY the second letter is 3 places after the first. In MQ it is 4 places after.
+Which pair of letters is not like the others: DG, IM, SV, TW|IM|SV|DG|TW|In SV, DG and TW the second letter is 3 places after the first. In IM it is 4 places after.
+Which pair of letters is not like the others: BG, GL, HL, QV|HL|QV|GL|BG|In QV, GL and BG the second letter is 5 places after the first. In HL it is 4 places after.
+Which pair of letters is not like the others: DH, JN, LQ, RV|LQ|DH|JN|RV|In DH, JN and RV the second letter is 4 places after the first. In LQ it is 5 places after.
+Which pair of letters is not like the others: AD, KM, NQ, OR|KM|NQ|OR|AD|In NQ, OR and AD the second letter is 3 places after the first. In KM it is 2 places after.
+Which pair of letters is not like the others: BH, FL, PW, TZ|PW|FL|BH|TZ|In FL, BH and TZ the second letter is 6 places after the first. In PW it is 7 places after.
+Which group of letters is written in a different order: IJK, MLK, TUV, UVW|MLK|UVW|IJK|TUV|UVW, IJK and TUV are in alphabetical order. MLK is in reverse order.
+Which group of letters is written in a different order: ABC, EDC, IJK, OPQ|EDC|IJK|OPQ|ABC|IJK, OPQ and ABC are in alphabetical order. EDC is in reverse order.
+Which group of letters is written in a different order: DEF, KLM, SRQ, TUV|SRQ|TUV|DEF|KLM|TUV, DEF and KLM are in alphabetical order. SRQ is in reverse order.
+Which group of letters is written in a different order: IHG, NOP, PQR, QRS|IHG|PQR|QRS|NOP|PQR, QRS and NOP are in alphabetical order. IHG is in reverse order.
+Which group of letters is written in a different order: CDE, NML, QRS, STU|NML|QRS|CDE|STU|QRS, CDE and STU are in alphabetical order. NML is in reverse order.
+Which group of letters is written in a different order: BCD, EFG, LKJ, UVW|LKJ|EFG|BCD|UVW|EFG, BCD and UVW are in alphabetical order. LKJ is in reverse order.
+Which group of letters is written in a different order: EFG, MLK, UVW, WXY|MLK|EFG|UVW|WXY|EFG, UVW and WXY are in alphabetical order. MLK is in reverse order.
+#Living Things
+Which living thing does not belong to the group: Ant, Bee, Butterfly, Frog|Frog|Ant|Butterfly|Bee|Ant, Butterfly and Bee are insects. Frog is an animal with a backbone, not an insect.
+Which living thing does not belong to the group: Ant, Bee, Frog, Housefly|Frog|Housefly|Bee|Ant|Housefly, Bee and Ant are insects. Frog is an animal with a backbone, not an insect.
+Which living thing does not belong to the group: Cow, Crow, Parrot, Sparrow|Cow|Sparrow|Crow|Parrot|Sparrow, Crow and Parrot are birds. Cow is an animal that gives milk to its young, not a bird.
+Which living thing does not belong to the group: Ant, Bee, Housefly, Lizard|Lizard|Bee|Housefly|Ant|Bee, Housefly and Ant are insects. Lizard is an animal with a backbone, not an insect.
+Which living thing does not belong to the group: Carrot, Hibiscus, Jasmine, Rose|Carrot|Hibiscus|Jasmine|Rose|Hibiscus, Jasmine and Rose are flowers. Carrot is a vegetable.
+Which living thing does not belong to the group: Cow, Goat, Sheep, Tiger|Tiger|Goat|Cow|Sheep|Goat, Cow and Sheep are farm animals. Tiger is a wild animal.
+Which living thing does not belong to the group: Jasmine, Marigold, Onion, Rose|Onion|Rose|Marigold|Jasmine|Rose, Marigold and Jasmine are flowers. Onion is a vegetable.
+Which living thing does not belong to the group: Cow, Crow, Sparrow, Swallow|Cow|Crow|Swallow|Sparrow|Crow, Swallow and Sparrow are birds. Cow is an animal that gives milk to its young, not a bird.
+Which living thing does not belong to the group: Carrot, Hibiscus, Marigold, Rose|Carrot|Hibiscus|Marigold|Rose|Hibiscus, Marigold and Rose are flowers. Carrot is a vegetable.
+Which living thing does not belong to the group: Cow, Goat, Leopard, Sheep|Leopard|Sheep|Cow|Goat|Sheep, Cow and Goat are farm animals. Leopard is a wild animal.
+#Food and Crops
+Which food or crop is the odd one: Jute, Maize, Rice, Wheat|Jute|Maize|Wheat|Rice|Maize, Wheat and Rice are cereal grains. Jute is a fibre crop.
+Which food or crop is the odd one: Apple, Carrot, Mango, Papaya|Carrot|Papaya|Apple|Mango|Papaya, Apple and Mango are fruits. Carrot is a vegetable.
+Which food or crop is the odd one: Cabbage, Carrot, Radish, Turnip|Cabbage|Carrot|Radish|Turnip|Carrot, Radish and Turnip are root vegetables. Cabbage is a leafy vegetable.
+Which food or crop is the odd one: Banana, Mango, Onion, Papaya|Onion|Banana|Mango|Papaya|Banana, Mango and Papaya are fruits. Onion is a vegetable.
+Which food or crop is the odd one: Apple, Banana, Guava, Potato|Potato|Guava|Banana|Apple|Guava, Banana and Apple are fruits. Potato is a vegetable.
+Which food or crop is the odd one: Beetroot, Radish, Spinach, Turnip|Spinach|Turnip|Radish|Beetroot|Turnip, Radish and Beetroot are root vegetables. Spinach is a leafy vegetable.
+Which food or crop is the odd one: Cotton, Maize, Rice, Wheat|Cotton|Maize|Rice|Wheat|Maize, Rice and Wheat are cereal grains. Cotton is a fibre crop.
+Which food or crop is the odd one: Barley, Cotton, Rice, Wheat|Cotton|Wheat|Barley|Rice|Wheat, Barley and Rice are cereal grains. Cotton is a fibre crop.
+Which food or crop is the odd one: Apple, Banana, Carrot, Mango|Carrot|Mango|Banana|Apple|Mango, Banana and Apple are fruits. Carrot is a vegetable.
+Which food or crop is the odd one: Butter, Cardamom, Cumin, Pepper|Butter|Cumin|Cardamom|Pepper|Cumin, Cardamom and Pepper are spices. Butter is a milk product.
+#Places
+Which place is different from the others: Himalayas, Kaveri, Krishna, Tungabhadra|Himalayas|Tungabhadra|Krishna|Kaveri|Tungabhadra, Krishna and Kaveri are rivers. Himalayas is the name of a mountain range.
+Which place is different from the others: Africa, Asia, Europe, Japan|Japan|Asia|Africa|Europe|Asia, Africa and Europe are continents. Japan is a country.
+Which place is different from the others: Bihar, Haryana, Hyderabad, Jharkhand|Hyderabad|Jharkhand|Bihar|Haryana|Jharkhand, Bihar and Haryana are states of India. Hyderabad is a city.
+Which place is different from the others: Bihar, Haryana, Pune, Punjab|Pune|Haryana|Punjab|Bihar|Haryana, Punjab and Bihar are states of India. Pune is a city.
+Which place is different from the others: China, Mumbai, Nepal, Pakistan|Mumbai|Nepal|China|Pakistan|Nepal, China and Pakistan are countries. Mumbai is a city.
+Which place is different from the others: Bangladesh, Delhi, Nepal, Pakistan|Delhi|Pakistan|Bangladesh|Nepal|Pakistan, Bangladesh and Nepal are countries. Delhi is a city.
+Which place is different from the others: Africa, Asia, Europe, India|India|Asia|Africa|Europe|Asia, Africa and Europe are continents. India is a country.
+Which place is different from the others: Godavari, Kaveri, Tungabhadra, Vindhyas|Vindhyas|Godavari|Tungabhadra|Kaveri|Godavari, Tungabhadra and Kaveri are rivers. Vindhyas is the name of a mountain range.
+Which place is different from the others: Aravallis, Kaveri, Krishna, Tungabhadra|Aravallis|Tungabhadra|Krishna|Kaveri|Tungabhadra, Krishna and Kaveri are rivers. Aravallis is the name of a mountain range.
+Which place is different from the others: Godavari, Krishna, Tungabhadra, Vindhyas|Vindhyas|Krishna|Tungabhadra|Godavari|Krishna, Tungabhadra and Godavari are rivers. Vindhyas is the name of a mountain range.
+Which place is different from the others: Bangladesh, Chennai, China, Pakistan|Chennai|China|Pakistan|Bangladesh|China, Pakistan and Bangladesh are countries. Chennai is a city.
+#Science and Measures
+Which term from science is the odd one: Centimetre, Kilometre, Litre, Metre|Litre|Metre|Centimetre|Kilometre|Metre, Centimetre and Kilometre are units of length. Litre is not a unit of length.
+Which term from science is the odd one: Brain, Heart, Liver, Nose|Nose|Brain|Liver|Heart|Brain, Liver and Heart are organs inside the body. Nose is on the outside of the body.
+Which term from science is the odd one: Hexagon, Pentagon, Sphere, Square|Sphere|Pentagon|Hexagon|Square|Pentagon, Hexagon and Square are flat shapes. Sphere is a solid shape.
+Which term from science is the odd one: Hexagon, Sphere, Square, Triangle|Sphere|Triangle|Square|Hexagon|Triangle, Square and Hexagon are flat shapes. Sphere is a solid shape.
+Which term from science is the odd one: Centimetre, Kilogram, Kilometre, Metre|Kilogram|Metre|Kilometre|Centimetre|Metre, Kilometre and Centimetre are units of length. Kilogram is not a unit of length.
+Which term from science is the odd one: Jupiter, Mars, Sun, Venus|Sun|Mars|Jupiter|Venus|Mars, Jupiter and Venus are planets. Sun is a star.
+Which term from science is the odd one: Day, Metre, Second, Week|Metre|Week|Second|Day|Week, Second and Day are units of time. Metre is not a unit of time.
+Which term from science is the odd one: Copper, Nitrogen, Silver, Zinc|Nitrogen|Silver|Zinc|Copper|Silver, Zinc and Copper are metals. Nitrogen is a gas.
+Which term from science is the odd one: Day, Hour, Litre, Minute|Litre|Day|Hour|Minute|Day, Hour and Minute are units of time. Litre is not a unit of time.
+Which term from science is the odd one: Cone, Pentagon, Square, Triangle|Cone|Square|Pentagon|Triangle|Square, Pentagon and Triangle are flat shapes. Cone is a solid shape.
+Which term from science is the odd one: Aluminium, Copper, Nitrogen, Zinc|Nitrogen|Aluminium|Copper|Zinc|Aluminium, Copper and Zinc are metals. Nitrogen is a gas.
+#Things We Use
+Which thing does not fit with the other three: Jacket, Ladder, Shirt, Trousers|Ladder|Trousers|Jacket|Shirt|Trousers, Jacket and Shirt are clothes. Ladder is not a piece of clothing.
+Which thing does not fit with the other three: Bus, Car, Ship, Van|Ship|Bus|Car|Van|Bus, Car and Van are road vehicles. Ship is used on water.
+Which thing does not fit with the other three: Bench, Cot, Plate, Sofa|Plate|Cot|Bench|Sofa|Cot, Bench and Sofa are pieces of furniture. Plate is not furniture.
+Which thing does not fit with the other three: Jacket, Kurta, Ladder, Shirt|Ladder|Shirt|Jacket|Kurta|Shirt, Jacket and Kurta are clothes. Ladder is not a piece of clothing.
+Which thing does not fit with the other three: Bucket, Chair, Cot, Sofa|Bucket|Cot|Chair|Sofa|Cot, Chair and Sofa are pieces of furniture. Bucket is not furniture.
+Which thing does not fit with the other three: Car, Jeep, Ship, Van|Ship|Car|Jeep|Van|Car, Jeep and Van are road vehicles. Ship is used on water.
+Which thing does not fit with the other three: Flute, Guitar, Veena, Violin|Flute|Veena|Violin|Guitar|Veena, Violin and Guitar are string instruments. Flute is played by blowing air.
+Which thing does not fit with the other three: Flute, Guitar, Sitar, Violin|Flute|Violin|Sitar|Guitar|Violin, Sitar and Guitar are string instruments. Flute is played by blowing air.
+Which thing does not fit with the other three: Bucket, Chair, Cot, Table|Bucket|Cot|Table|Chair|Cot, Table and Chair are pieces of furniture. Bucket is not furniture.
+Which thing does not fit with the other three: Kurta, Shirt, Trousers, Umbrella|Umbrella|Kurta|Trousers|Shirt|Kurta, Trousers and Shirt are clothes. Umbrella is not a piece of clothing.
+Which thing does not fit with the other three: Chalk, Crayon, Eraser, Pen|Eraser|Chalk|Crayon|Pen|Chalk, Crayon and Pen are used for writing or drawing. Eraser is not used for writing.
+#Family Words
+Three of these family words are for the same sex, male or female. Which word is different: Brother, Daughter, Father, Uncle|Daughter|Uncle|Brother|Father|Uncle, Brother and Father are male relations. Daughter is a female relation.
+Three of these family words are for the same sex, male or female. Which word is different: Aunt, Daughter, Sister, Son|Son|Daughter|Sister|Aunt|Daughter, Sister and Aunt are female relations. Son is a male relation.
+Three of these family words are for the same sex, male or female. Which word is different: Brother, Mother, Niece, Sister|Brother|Mother|Niece|Sister|Mother, Niece and Sister are female relations. Brother is a male relation.
+Three of these family words are for the same sex, male or female. Which word is different: Brother, Father, Sister, Son|Sister|Son|Brother|Father|Son, Brother and Father are male relations. Sister is a female relation.
+Three of these family words are for the same sex, male or female. Which word is different: Aunt, Brother, Nephew, Uncle|Aunt|Brother|Nephew|Uncle|Brother, Nephew and Uncle are male relations. Aunt is a female relation.
+Three of these family words are for the same sex, male or female. Which word is different: Aunt, Daughter, Father, Niece|Father|Aunt|Niece|Daughter|Aunt, Niece and Daughter are female relations. Father is a male relation.
+Three of these family words are for the same sex, male or female. Which word is different: Mother, Niece, Sister, Son|Son|Niece|Sister|Mother|Niece, Sister and Mother are female relations. Son is a male relation.
+Three of these family words are for the same sex, male or female. Which word is different: Aunt, Nephew, Son, Uncle|Aunt|Son|Uncle|Nephew|Son, Uncle and Nephew are male relations. Aunt is a female relation.
+Three of these family words are for the same sex, male or female. Which word is different: Aunt, Father, Niece, Sister|Father|Niece|Sister|Aunt|Niece, Sister and Aunt are female relations. Father is a male relation.
+#Months
+Count the days in each month. Which month is the odd one: April, August, July, October|April|October|July|August|October, July and August have 31 days each. April has 30 days.
+Count the days in each month. Which month is the odd one: January, March, May, September|September|May|January|March|May, January and March have 31 days each. September has 30 days.
+Count the days in each month. Which month is the odd one: April, May, November, September|May|November|April|September|November, April and September have 30 days each. May has 31 days.
+Count the days in each month. Which month is the odd one: August, June, May, October|June|August|October|May|August, October and May have 31 days each. June has 30 days.
+Count the days in each month. Which month is the odd one: August, June, November, September|August|June|November|September|June, November and September have 30 days each. August has 31 days.
+Count the days in each month. Which month is the odd one: January, July, March, November|November|July|January|March|July, January and March have 31 days each. November has 30 days.
+Count the days in each month. Which month is the odd one: August, December, March, November|November|March|December|August|March, December and August have 31 days each. November has 30 days.
+##Analogy
+#Number Pairs
+Complete the pair: 10 : 100 :: 9 : ?|81|72|84|83|10² = 100, so the second number is the square of the first. 9² = 81.
+Complete the pair: 10 : 100 :: 12 : ?|144|156|132|147|10² = 100, so the second number is the square of the first. 12² = 144.
+Complete the pair: 12 : 144 :: 19 : ?|361|380|363|365|12² = 144, so the second number is the square of the first. 19² = 361.
+Complete the pair: 12 : 144 :: 16 : ?|256|272|240|257|12² = 144, so the second number is the square of the first. 16² = 256.
+Complete the pair: 9 : 81 :: 10 : ?|100|110|103|102|9² = 81, so the second number is the square of the first. 10² = 100.
+Complete the pair: 4 : 16 :: 9 : ?|81|90|82|83|4² = 16, so the second number is the square of the first. 9² = 81.
+Complete the pair: 17 : 289 :: 19 : ?|361|380|342|360|17² = 289, so the second number is the square of the first. 19² = 361.
+The second number is the cube of the first: 9 : 729 :: 6 : ?|216|36|222|213|9 × 9 × 9 = 729, so the second number is the cube of the first. 6 × 6 × 6 = 216.
+The second number is the cube of the first: 9 : 729 :: 10 : ?|1000|100|1010|1001|9 × 9 × 9 = 729, so the second number is the cube of the first. 10 × 10 × 10 = 1000.
+The second number is the cube of the first: 4 : 64 :: 5 : ?|125|25|130|122|4 × 4 × 4 = 64, so the second number is the cube of the first. 5 × 5 × 5 = 125.
+The second number is the cube of the first: 5 : 125 :: 9 : ?|729|81|738|732|5 × 5 × 5 = 125, so the second number is the cube of the first. 9 × 9 × 9 = 729.
+The second number is the cube of the first: 6 : 216 :: 3 : ?|27|9|30|26|6 × 6 × 6 = 216, so the second number is the cube of the first. 3 × 3 × 3 = 27.
+The second number is the cube of the first: 3 : 27 :: 9 : ?|729|738|728|731|3 × 3 × 3 = 27, so the second number is the cube of the first. 9 × 9 × 9 = 729.
+Think of squares and fill the blank: 7 : 48 :: 8 : ?|63|65|60|67|7² − 1 = 48. In the same way, 8² − 1 = 63.
+Think of squares and fill the blank: 6 : 35 :: 12 : ?|143|144|145|146|6² − 1 = 35. In the same way, 12² − 1 = 143.
+Think of squares and fill the blank: 3 : 10 :: 8 : ?|65|64|63|68|3² + 1 = 10. In the same way, 8² + 1 = 65.
+Think of squares and fill the blank: 8 : 65 :: 4 : ?|17|16|15|18|8² + 1 = 65. In the same way, 4² + 1 = 17.
+Think of squares and fill the blank: 5 : 24 :: 10 : ?|99|100|101|103|5² − 1 = 24. In the same way, 10² − 1 = 99.
+Think of squares and fill the blank: 4 : 17 :: 11 : ?|122|121|120|123|4² + 1 = 17. In the same way, 11² + 1 = 122.
+Think of squares and fill the blank: 10 : 99 :: 11 : ?|120|122|124|123|10² − 1 = 99. In the same way, 11² − 1 = 120.
+The second number is a fixed number of times the first: 14 : 98 :: 15 : ?|105|98|108|103|14 × 7 = 98. In the same way, 15 × 7 = 105.
+The second number is a fixed number of times the first: 7 : 35 :: 15 : ?|75|80|70|72|7 × 5 = 35. In the same way, 15 × 5 = 75.
+The second number is a fixed number of times the first: 5 : 15 :: 12 : ?|36|39|33|37|5 × 3 = 15. In the same way, 12 × 3 = 36.
+The second number is a fixed number of times the first: 13 : 91 :: 17 : ?|119|126|112|116|13 × 7 = 91. In the same way, 17 × 7 = 119.
+The second number is a fixed number of times the first: 16 : 80 :: 14 : ?|70|75|65|73|16 × 5 = 80. In the same way, 14 × 5 = 70.
+The second number is a fixed number of times the first: 12 : 72 :: 4 : ?|24|30|18|21|12 × 6 = 72. In the same way, 4 × 6 = 24.
+The second number is a fixed number of times the first: 6 : 30 :: 10 : ?|50|55|45|52|6 × 5 = 30. In the same way, 10 × 5 = 50.
+The second number is a fixed number of times the first: 16 : 128 :: 10 : ?|80|88|72|83|16 × 8 = 128. In the same way, 10 × 8 = 80.
+All the pairs follow one rule. Find the missing number: 6 : 22, 13 : 43 :: 12 : ?|40|36|32|44|Multiply by 3 and add 4: 6 × 3 + 4 = 22 and 13 × 3 + 4 = 43. So 12 × 3 + 4 = 40.
+All the pairs follow one rule. Find the missing number: 12 : 33, 8 : 21 :: 13 : ?|36|39|42|34|Multiply by 3 and subtract 3: 12 × 3 − 3 = 33 and 8 × 3 − 3 = 21. So 13 × 3 − 3 = 36.
+All the pairs follow one rule. Find the missing number: 10 : 49, 8 : 39 :: 7 : ?|34|35|36|37|Multiply by 5 and subtract 1: 10 × 5 − 1 = 49 and 8 × 5 − 1 = 39. So 7 × 5 − 1 = 34.
+All the pairs follow one rule. Find the missing number: 4 : 10, 10 : 22 :: 9 : ?|20|18|16|19|Multiply by 2 and add 2: 4 × 2 + 2 = 10 and 10 × 2 + 2 = 22. So 9 × 2 + 2 = 20.
+All the pairs follow one rule. Find the missing number: 9 : 40, 10 : 44 :: 11 : ?|48|44|40|46|Multiply by 4 and add 4: 9 × 4 + 4 = 40 and 10 × 4 + 4 = 44. So 11 × 4 + 4 = 48.
+All the pairs follow one rule. Find the missing number: 2 : 11, 7 : 41 :: 6 : ?|35|36|37|38|Multiply by 6 and subtract 1: 2 × 6 − 1 = 11 and 7 × 6 − 1 = 41. So 6 × 6 − 1 = 35.
+All the pairs follow one rule. Find the missing number: 11 : 32, 9 : 26 :: 3 : ?|8|9|10|7|Multiply by 3 and subtract 1: 11 × 3 − 1 = 32 and 9 × 3 − 1 = 26. So 3 × 3 − 1 = 8.
+All the pairs follow one rule. Find the missing number: 9 : 17, 8 : 15 :: 2 : ?|3|4|5|7|Multiply by 2 and subtract 1: 9 × 2 − 1 = 17 and 8 × 2 − 1 = 15. So 2 × 2 − 1 = 3.
+Find how the second number is made from the first: 8 : 72, 5 : 30 :: 10 : ?|110|100|90|111|Each number is multiplied by the next number: 8 × 9 = 72. So 10 × 11 = 110.
+Find how the second number is made from the first: 13 : 182, 7 : 56 :: 8 : ?|72|64|56|73|Each number is multiplied by the next number: 13 × 14 = 182. So 8 × 9 = 72.
+Find how the second number is made from the first: 6 : 42, 9 : 90 :: 11 : ?|132|121|110|135|Each number is multiplied by the next number: 6 × 7 = 42. So 11 × 12 = 132.
+Find how the second number is made from the first: 11 : 132, 3 : 12 :: 5 : ?|30|25|20|27|Each number is multiplied by the next number: 11 × 12 = 132. So 5 × 6 = 30.
+Find how the second number is made from the first: 3 : 12, 10 : 110 :: 11 : ?|132|121|110|131|Each number is multiplied by the next number: 3 × 4 = 12. So 11 × 12 = 132.
+Find how the second number is made from the first: 6 : 42, 5 : 30 :: 11 : ?|132|121|110|135|Each number is multiplied by the next number: 6 × 7 = 42. So 11 × 12 = 132.
+Find how the second number is made from the first: 4 : 20, 3 : 12 :: 5 : ?|30|25|20|33|Each number is multiplied by the next number: 4 × 5 = 20. So 5 × 6 = 30.
+#Digit Rules
+The second number comes from the digits of the first: 13 : 4, 86 : 14 :: 78 : ?|15|56|1|14|Add the digits: 1 + 3 = 4. So for 78, 7 + 8 = 15.
+The second number comes from the digits of the first: 28 : 10, 75 : 12 :: 13 : ?|4|3|2|8|Add the digits: 2 + 8 = 10. So for 13, 1 + 3 = 4.
+The second number comes from the digits of the first: 29 : 11, 87 : 15 :: 51 : ?|6|5|4|3|Add the digits: 2 + 9 = 11. So for 51, 5 + 1 = 6.
+The second number comes from the digits of the first: 26 : 8, 73 : 10 :: 41 : ?|5|4|3|7|Add the digits: 2 + 6 = 8. So for 41, 4 + 1 = 5.
+The second number comes from the digits of the first: 63 : 9, 83 : 11 :: 13 : ?|4|3|2|5|Add the digits: 6 + 3 = 9. So for 13, 1 + 3 = 4.
+The second number comes from the digits of the first: 69 : 15, 67 : 13 :: 48 : ?|12|32|4|10|Add the digits: 6 + 9 = 15. So for 48, 4 + 8 = 12.
+The second number comes from the digits of the first: 62 : 8, 47 : 11 :: 75 : ?|12|35|2|15|Add the digits: 6 + 2 = 8. So for 75, 7 + 5 = 12.
+Look at the places of the digits: 89 : 98, 37 : 73 :: 39 : ?|93|12|103|95|The digits change places: 89 becomes 98. So 39 becomes 93.
+Look at the places of the digits: 28 : 82, 83 : 38 :: 26 : ?|62|8|72|63|The digits change places: 28 becomes 82. So 26 becomes 62.
+Look at the places of the digits: 41 : 14, 39 : 93 :: 81 : ?|18|9|28|15|The digits change places: 41 becomes 14. So 81 becomes 18.
+Look at the places of the digits: 31 : 13, 79 : 97 :: 25 : ?|52|7|62|61|The digits change places: 31 becomes 13. So 25 becomes 52.
+Look at the places of the digits: 86 : 68, 89 : 98 :: 92 : ?|29|11|39|31|The digits change places: 86 becomes 68. So 92 becomes 29.
+Look at the places of the digits: 98 : 89, 19 : 91 :: 16 : ?|61|7|71|70|The digits change places: 98 becomes 89. So 16 becomes 61.
+Look at the places of the digits: 87 : 78, 12 : 21 :: 73 : ?|37|10|47|38|The digits change places: 87 becomes 78. So 73 becomes 37.
+#Letter Pairs
+Which group completes the pair: FIL : GJM :: HKN : ?|ILO|JMP|KNQ|ILP|Each letter moves 1 place forward: FIL becomes GJM. So HKN becomes ILO.
+Which group completes the pair: MNO : PQR :: JKL : ?|MNO|NOP|LMN|NNO|Each letter moves 3 places forward: MNO becomes PQR. So JKL becomes MNO.
+Which group completes the pair: NQT : SVY :: EHK : ?|JMP|KNQ|ILO|KMP|Each letter moves 5 places forward: NQT becomes SVY. So EHK becomes JMP.
+Which group completes the pair: LOR : MPS :: EHK : ?|FIL|GJM|HKN|FIM|Each letter moves 1 place forward: LOR becomes MPS. So EHK becomes FIL.
+Which group completes the pair: KNQ : LOR :: ORU : ?|PSV|QTW|RUX|QSV|Each letter moves 1 place forward: KNQ becomes LOR. So ORU becomes PSV.
+Which group completes the pair: IJK : MNO :: HIJ : ?|LMN|MNO|KLM|MMN|Each letter moves 4 places forward: IJK becomes MNO. So HIJ becomes LMN.
+Which group completes the pair: BEH : DGJ :: JMP : ?|LOR|MPS|KNQ|MOR|Each letter moves 2 places forward: BEH becomes DGJ. So JMP becomes LOR.
+Which group completes the pair: GIK : JLN :: BDF : ?|EGI|FHJ|DFH|FGI|Each letter moves 3 places forward: GIK becomes JLN. So BDF becomes EGI.
+The two letters are at equal distance from the two ends of the alphabet: C : X :: M : ?|N|O|P|L|C is letter 3 from A and X is letter 3 from Z. M is letter 13 from A, and letter 13 from Z is N.
+The two letters are at equal distance from the two ends of the alphabet: G : T :: N : ?|M|L|O|K|G is letter 7 from A and T is letter 7 from Z. N is letter 14 from A, and letter 14 from Z is M.
+The two letters are at equal distance from the two ends of the alphabet: E : V :: I : ?|R|S|Q|P|E is letter 5 from A and V is letter 5 from Z. I is letter 9 from A, and letter 9 from Z is R.
+The two letters are at equal distance from the two ends of the alphabet: Q : J :: E : ?|V|W|U|T|Q is letter 17 from A and J is letter 17 from Z. E is letter 5 from A, and letter 5 from Z is V.
+The two letters are at equal distance from the two ends of the alphabet: U : F :: X : ?|C|D|B|E|U is letter 21 from A and F is letter 21 from Z. X is letter 24 from A, and letter 24 from Z is C.
+The two letters are at equal distance from the two ends of the alphabet: W : D :: F : ?|U|V|T|S|W is letter 23 from A and D is letter 23 from Z. F is letter 6 from A, and letter 6 from Z is U.
+The two letters are at equal distance from the two ends of the alphabet: A : Z :: V : ?|E|F|D|C|A is letter 1 from A and Z is letter 1 from Z. V is letter 22 from A, and letter 22 from Z is E.
+Complete the second pair in the same way: TIME : EMIT :: SOIL : ?|LIOS|ILOS|LISO|OILS|TIME is written backward as EMIT. So SOIL becomes LIOS.
+Complete the second pair in the same way: KING : GNIK :: ROPE : ?|EPOR|PEOR|EPRO|OPER|KING is written backward as GNIK. So ROPE becomes EPOR.
+Complete the second pair in the same way: NEST : TSEN :: MILK : ?|KLIM|LKIM|KLMI|ILKM|NEST is written backward as TSEN. So MILK becomes KLIM.
+Complete the second pair in the same way: TRUCK : KCURT :: SHARP : ?|PRAHS|RPAHS|PRASH|HARPS|TRUCK is written backward as KCURT. So SHARP becomes PRAHS.
+Complete the second pair in the same way: WORLD : DLROW :: MOUSE : ?|ESUOM|SEUOM|ESUMO|EUSOM|WORLD is written backward as DLROW. So MOUSE becomes ESUOM.
+Complete the second pair in the same way: LEAF : FAEL :: FISH : ?|HSIF|SHIF|HSFI|ISHF|LEAF is written backward as FAEL. So FISH becomes HSIF.
+Complete the second pair in the same way: BIRD : DRIB :: MILK : ?|KLIM|LKIM|KLMI|ILKM|BIRD is written backward as DRIB. So MILK becomes KLIM.
+#Letters and Numbers
+E is linked to 5 by its place in the alphabet. In the same way, H is linked to which number?|8|9|7|10|E is letter number 5. H is letter number 8.
+Z is linked to 26 by its place in the alphabet. In the same way, X is linked to which number?|24|25|23|3|Z is letter number 26. X is letter number 24.
+R is linked to 18 by its place in the alphabet. In the same way, V is linked to which number?|22|23|21|24|R is letter number 18. V is letter number 22.
+F is linked to 6 by its place in the alphabet. In the same way, L is linked to which number?|12|13|11|10|F is letter number 6. L is letter number 12.
+K is linked to 11 by its place in the alphabet. In the same way, Z is linked to which number?|26|27|25|28|K is letter number 11. Z is letter number 26.
+F is linked to 6 by its place in the alphabet. In the same way, R is linked to which number?|18|19|17|16|F is letter number 6. R is letter number 18.
+X is linked to 24 by its place in the alphabet. In the same way, Y is linked to which number?|25|26|24|2|X is letter number 24. Y is letter number 25.
+#Animals
+Animal and its young one. Cat : Kitten :: Sheep : ?|Lamb|Cub|Chick|Joey|A young cat is called a kitten. A young sheep is called a lamb.
+Animal and its young one. Kangaroo : Joey :: Lion : ?|Cub|Lamb|Calf|Gosling|A young kangaroo is called a joey. A young lion is called a cub.
+Animal and its young one. Lion : Cub :: Cat : ?|Kitten|Lamb|Puppy|Calf|A young lion is called a cub. A young cat is called a kitten.
+Animal and its young one. Pig : Piglet :: Goose : ?|Gosling|Cub|Joey|Puppy|A young pig is called a piglet. A young goose is called a gosling.
+Animal and its young one. Pig : Piglet :: Horse : ?|Foal|Puppy|Kitten|Gosling|A young pig is called a piglet. A young horse is called a foal.
+Animal and its young one. Hen : Chick :: Kangaroo : ?|Joey|Gosling|Piglet|Kitten|A young hen is called a chick. A young kangaroo is called a joey.
+Animal and its young one. Lion : Cub :: Pig : ?|Piglet|Gosling|Lamb|Chick|A young lion is called a cub. A young pig is called a piglet.
+Animal and its sound. Horse : Neigh :: Lion : ?|Roar|Hiss|Quack|Hoot|The sound of a horse is called a neigh. The sound of a lion is called a roar.
+Animal and its sound. Bee : Buzz :: Donkey : ?|Bray|Roar|Quack|Bark|The sound of a bee is called a buzz. The sound of a donkey is called a bray.
+Animal and its sound. Donkey : Bray :: Snake : ?|Hiss|Quack|Hoot|Neigh|The sound of a donkey is called a bray. The sound of a snake is called a hiss.
+Animal and its sound. Lion : Roar :: Cow : ?|Moo|Hiss|Bray|Hoot|The sound of a lion is called a roar. The sound of a cow is called a moo.
+Animal and its sound. Cow : Moo :: Dog : ?|Bark|Quack|Neigh|Hiss|The sound of a cow is called a moo. The sound of a dog is called a bark.
+Animal and its sound. Horse : Neigh :: Sheep : ?|Bleat|Bark|Quack|Moo|The sound of a horse is called a neigh. The sound of a sheep is called a bleat.
+Animal and its sound. Owl : Hoot :: Duck : ?|Quack|Buzz|Roar|Bray|The sound of an owl is called a hoot. The sound of a duck is called a quack.
+Animal and its sound. Bee : Buzz :: Horse : ?|Neigh|Hoot|Bray|Hiss|The sound of a bee is called a buzz. The sound of a horse is called a neigh.
+Animal and its home. Bird : Nest :: Horse : ?|Stable|Kennel|Web|Sty|A bird lives in a nest. A horse lives in a stable.
+Animal and its home. Horse : Stable :: Bee : ?|Hive|Web|Kennel|Sty|A horse lives in a stable. A bee lives in a hive.
+Animal and its home. Bee : Hive :: Pig : ?|Sty|Burrow|Kennel|Stable|A bee lives in a hive. A pig lives in a sty.
+Animal and its home. Dog : Kennel :: Lion : ?|Den|Web|Burrow|Sty|A dog lives in a kennel. A lion lives in a den.
+Animal and its home. Horse : Stable :: Spider : ?|Web|Den|Sty|Kennel|A horse lives in a stable. A spider lives in a web.
+Animal and its home. Lion : Den :: Dog : ?|Kennel|Sty|Hive|Stable|A lion lives in a den. A dog lives in a kennel.
+Animal and its home. Dog : Kennel :: Rabbit : ?|Burrow|Hive|Web|Stable|A dog lives in a kennel. A rabbit lives in a burrow.
+#Places
+Country and its capital. Egypt : Cairo :: Nepal : ?|Kathmandu|Beijing|Dhaka|Moscow|Cairo is the capital of Egypt. Kathmandu is the capital of Nepal.
+Country and its capital. China : Beijing :: Japan : ?|Tokyo|Bangkok|Paris|Moscow|Beijing is the capital of China. Tokyo is the capital of Japan.
+Country and its capital. Pakistan : Islamabad :: Russia : ?|Moscow|Thimphu|Beijing|Cairo|Islamabad is the capital of Pakistan. Moscow is the capital of Russia.
+Country and its capital. China : Beijing :: Thailand : ?|Bangkok|Berlin|Paris|Islamabad|Beijing is the capital of China. Bangkok is the capital of Thailand.
+Country and its capital. Germany : Berlin :: China : ?|Beijing|Islamabad|Thimphu|Moscow|Berlin is the capital of Germany. Beijing is the capital of China.
+Country and its capital. Italy : Rome :: Germany : ?|Berlin|Dhaka|Tokyo|Thimphu|Rome is the capital of Italy. Berlin is the capital of Germany.
+Country and its capital. Pakistan : Islamabad :: Italy : ?|Rome|Cairo|Tokyo|Paris|Islamabad is the capital of Pakistan. Rome is the capital of Italy.
+Country and its capital. Russia : Moscow :: Pakistan : ?|Islamabad|Berlin|Tokyo|Paris|Moscow is the capital of Russia. Islamabad is the capital of Pakistan.
+Country and its capital. China : Beijing :: Egypt : ?|Cairo|Paris|Rome|Thimphu|Beijing is the capital of China. Cairo is the capital of Egypt.
+Indian state and its capital. Jharkhand : Ranchi :: Uttar Pradesh : ?|Lucknow|Bhubaneswar|Chennai|Kolkata|Ranchi is the capital of Jharkhand. Lucknow is the capital of Uttar Pradesh.
+Indian state and its capital. Rajasthan : Jaipur :: Telangana : ?|Hyderabad|Lucknow|Bengaluru|Ranchi|Jaipur is the capital of Rajasthan. Hyderabad is the capital of Telangana.
+Indian state and its capital. Gujarat : Gandhinagar :: Karnataka : ?|Bengaluru|Bhubaneswar|Kolkata|Hyderabad|Gandhinagar is the capital of Gujarat. Bengaluru is the capital of Karnataka.
+Indian state and its capital. Odisha : Bhubaneswar :: Madhya Pradesh : ?|Bhopal|Chennai|Patna|Jaipur|Bhubaneswar is the capital of Odisha. Bhopal is the capital of Madhya Pradesh.
+Indian state and its capital. Karnataka : Bengaluru :: Jharkhand : ?|Ranchi|Panaji|Jaipur|Hyderabad|Bengaluru is the capital of Karnataka. Ranchi is the capital of Jharkhand.
+Indian state and its capital. Odisha : Bhubaneswar :: Goa : ?|Panaji|Bengaluru|Patna|Gandhinagar|Bhubaneswar is the capital of Odisha. Panaji is the capital of Goa.
+Indian state and its capital. Gujarat : Gandhinagar :: Tamil Nadu : ?|Chennai|Hyderabad|Bhubaneswar|Patna|Gandhinagar is the capital of Gujarat. Chennai is the capital of Tamil Nadu.
+Indian state and its capital. Jharkhand : Ranchi :: Odisha : ?|Bhubaneswar|Panaji|Bengaluru|Hyderabad|Ranchi is the capital of Jharkhand. Bhubaneswar is the capital of Odisha.
+Indian state and its capital. Jharkhand : Ranchi :: Bihar : ?|Patna|Hyderabad|Panaji|Bhubaneswar|Ranchi is the capital of Jharkhand. Patna is the capital of Bihar.
+#Work and Tools
+Worker and the tool used. Tailor : Needle :: Carpenter : ?|Saw|Stethoscope|Pen|Loom|A tailor uses a needle. A carpenter uses a saw.
+Worker and the tool used. Farmer : Plough :: Writer : ?|Pen|Saw|Brush|Net|A farmer uses a plough. A writer uses a pen.
+Worker and the tool used. Writer : Pen :: Cricketer : ?|Bat|Needle|Stethoscope|Saw|A writer uses a pen. A cricketer uses a bat.
+Worker and the tool used. Fisherman : Net :: Doctor : ?|Stethoscope|Plough|Bat|Brush|A fisherman uses a net. A doctor uses a stethoscope.
+Worker and the tool used. Farmer : Plough :: Fisherman : ?|Net|Pen|Loom|Bat|A farmer uses a plough. A fisherman uses a net.
+Worker and the tool used. Fisherman : Net :: Tailor : ?|Needle|Plough|Stethoscope|Pen|A fisherman uses a net. A tailor uses a needle.
+Worker and the tool used. Doctor : Stethoscope :: Weaver : ?|Loom|Brush|Pen|Bat|A doctor uses a stethoscope. A weaver uses a loom.
+Person and place of work. Doctor : Hospital :: Teacher : ?|School|Stage|Kitchen|Court|A doctor works in a hospital. A teacher works in a school.
+Person and place of work. Cook : Kitchen :: Sailor : ?|Ship|Garage|Court|School|A cook works in a kitchen. A sailor works on a ship.
+Person and place of work. Doctor : Hospital :: Farmer : ?|Field|Court|School|Garage|A doctor works in a hospital. A farmer works in a field.
+Person and place of work. Sailor : Ship :: Mechanic : ?|Garage|Field|Kitchen|School|A sailor works on a ship. A mechanic works in a garage.
+Person and place of work. Farmer : Field :: Librarian : ?|Library|Hospital|Stage|Kitchen|A farmer works in a field. A librarian works in a library.
+Person and place of work. Farmer : Field :: Actor : ?|Stage|Kitchen|Hospital|Court|A farmer works in a field. An actor works on a stage.
+Person and place of work. Farmer : Field :: Judge : ?|Court|Ship|Library|Stage|A farmer works in a field. A judge works in a court.
+#Tools and Measures
+Instrument and what it measures. Thermometer : Temperature :: Speedometer : ?|Speed|Weight|Time|Voltage|A thermometer measures temperature. A speedometer measures speed.
+Instrument and what it measures. Voltmeter : Voltage :: Weighing scale : ?|Weight|Rainfall|Air pressure|Speed|A voltmeter measures voltage. A weighing scale measures weight.
+Instrument and what it measures. Clock : Time :: Hygrometer : ?|Humidity|Rainfall|Temperature|Speed|A clock measures time. A hygrometer measures humidity.
+Instrument and what it measures. Voltmeter : Voltage :: Barometer : ?|Air pressure|Time|Humidity|Rainfall|A voltmeter measures voltage. A barometer measures air pressure.
+Instrument and what it measures. Clock : Time :: Rain gauge : ?|Rainfall|Weight|Voltage|Temperature|A clock measures time. A rain gauge measures rainfall.
+Instrument and what it measures. Weighing scale : Weight :: Thermometer : ?|Temperature|Time|Speed|Humidity|A weighing scale measures weight. A thermometer measures temperature.
+Instrument and what it measures. Barometer : Air pressure :: Voltmeter : ?|Voltage|Speed|Humidity|Temperature|A barometer measures air pressure. A voltmeter measures voltage.
+#Word Meanings
+Word and its opposite. Happy : Sad :: Wet : ?|Dry|Night|Cold|Late|Sad is the opposite of happy. Dry is the opposite of wet.
+Word and its opposite. Happy : Sad :: Near : ?|Far|Dry|Empty|Sell|Sad is the opposite of happy. Far is the opposite of near.
+Word and its opposite. Hot : Cold :: True : ?|False|Late|Slow|Sad|Cold is the opposite of hot. False is the opposite of true.
+Word and its opposite. Buy : Sell :: Happy : ?|Sad|Far|Late|Dry|Sell is the opposite of buy. Sad is the opposite of happy.
+Word and its opposite. Day : Night :: Buy : ?|Sell|Dry|Lose|Late|Night is the opposite of day. Sell is the opposite of buy.
+Word and its opposite. Wet : Dry :: Day : ?|Night|Cold|Poor|Lose|Dry is the opposite of wet. Night is the opposite of day.
+Word and its opposite. Day : Night :: Fast : ?|Slow|Far|False|Poor|Night is the opposite of day. Slow is the opposite of fast.
+Word and its opposite. Near : Far :: Full : ?|Empty|Slow|Sad|Late|Far is the opposite of near. Empty is the opposite of full.
+Word and its opposite. Buy : Sell :: Early : ?|Late|Sad|Far|Lose|Sell is the opposite of buy. Late is the opposite of early.
+Male and female words. Father : Mother :: Cock : ?|Hen|Aunt|Daughter|Queen|Mother is the female word for father. Hen is the female word for cock.
+Male and female words. Father : Mother :: King : ?|Queen|Daughter|Aunt|Hen|Mother is the female word for father. Queen is the female word for king.
+Male and female words. Husband : Wife :: Bull : ?|Cow|Hen|Daughter|Sister|Wife is the female word for husband. Cow is the female word for bull.
+Male and female words. Nephew : Niece :: Prince : ?|Princess|Cow|Daughter|Aunt|Niece is the female word for nephew. Princess is the female word for prince.
+Male and female words. Brother : Sister :: Lion : ?|Lioness|Cow|Daughter|Niece|Sister is the female word for brother. Lioness is the female word for lion.
+Male and female words. Lion : Lioness :: Nephew : ?|Niece|Queen|Daughter|Cow|Lioness is the female word for lion. Niece is the female word for nephew.
+Male and female words. Lion : Lioness :: Father : ?|Mother|Aunt|Cow|Niece|Lioness is the female word for lion. Mother is the female word for father.
+Male and female words. Prince : Princess :: Uncle : ?|Aunt|Niece|Hen|Sister|Princess is the female word for prince. Aunt is the female word for uncle.
+#Things and Groups
+Thing and the group it belongs to. Hockey : Game :: Chair : ?|Furniture|Continent|Day|Bird|Hockey belongs to the group "game". Chair belongs to the group "furniture".
+Thing and the group it belongs to. Ant : Insect :: Ganga : ?|River|Continent|Language|Fruit|Ant belongs to the group "insect". Ganga belongs to the group "river".
+Thing and the group it belongs to. Chair : Furniture :: Iron : ?|Metal|River|Planet|Language|Chair belongs to the group "furniture". Iron belongs to the group "metal".
+Thing and the group it belongs to. Mars : Planet :: Asia : ?|Continent|River|Bird|Day|Mars belongs to the group "planet". Asia belongs to the group "continent".
+Thing and the group it belongs to. Ant : Insect :: Mars : ?|Planet|Fruit|Game|Continent|Ant belongs to the group "insect". Mars belongs to the group "planet".
+Thing and the group it belongs to. Hindi : Language :: Hockey : ?|Game|Furniture|Continent|Insect|Hindi belongs to the group "language". Hockey belongs to the group "game".
+Thing and the group it belongs to. Iron : Metal :: Mango : ?|Fruit|Language|Bird|Furniture|Iron belongs to the group "metal". Mango belongs to the group "fruit".
+Product and what it is made from. Glass : Sand :: Curd : ?|Milk|Sugarcane|Grapes|Rubber|Glass is made from sand. Curd is made from milk.
+Product and what it is made from. Glass : Sand :: Chocolate : ?|Cocoa|Clay|Grapes|Wood|Glass is made from sand. Chocolate is made from cocoa.
+Product and what it is made from. Chapati : Wheat :: Jaggery : ?|Sugarcane|Wood|Grapes|Clay|Chapati is made from wheat. Jaggery is made from sugarcane.
+Product and what it is made from. Chapati : Wheat :: Brick : ?|Clay|Sugarcane|Grapes|Cocoa|Chapati is made from wheat. Brick is made from clay.
+Product and what it is made from. Raisin : Grapes :: Chapati : ?|Wheat|Milk|Cocoa|Wood|Raisin is made from grapes. Chapati is made from wheat.
+Product and what it is made from. Chocolate : Cocoa :: Paper : ?|Wood|Sand|Grapes|Clay|Chocolate is made from cocoa. Paper is made from wood.
+Product and what it is made from. Chapati : Wheat :: Glass : ?|Sand|Rubber|Cocoa|Wood|Chapati is made from wheat. Glass is made from sand.
+##Coding and Decoding
+#Letters Moved
+In a code, SHARP is written as TIBSQ. How is SALT written in that code?|TBMU|UCNV|TBMT|TAMU|Each letter moves 1 place forward: SHARP becomes TIBSQ. In the same way SALT becomes TBMU.
+In a code, BREAD is written as DTGCF. How is FRUIT written in that code?|HTWKV|DPSGR|IUXLW|HTWKU|Each letter moves 2 places forward: BREAD becomes DTGCF. In the same way FRUIT becomes HTWKV.
+In a code, KITE is written as MKVG. How is COURT written in that code?|EQWTV|AMSPR|FRXUW|EPWTV|Each letter moves 2 places forward: KITE becomes MKVG. In the same way COURT becomes EQWTV.
+In a code, SHIP is written as TIJQ. How is GREEN written in that code?|HSFFO|FQDDM|ITGGP|HSGFO|Each letter moves 1 place forward: SHIP becomes TIJQ. In the same way GREEN becomes HSFFO.
+In a code, LUNCH is written as MVODI. How is SILK written in that code?|TJML|RHKJ|UKNM|TJMM|Each letter moves 1 place forward: LUNCH becomes MVODI. In the same way SILK becomes TJML.
+In a code, MANGO is written as PDQJR. How is SILK written in that code?|VLON|PFIH|WMPO|VLPN|Each letter moves 3 places forward: MANGO becomes PDQJR. In the same way SILK becomes VLON.
+In a code, DREAM is written as FTGCO. How is STATE written in that code?|UVCVG|VWDWH|UVDVG|UVCVF|Each letter moves 2 places forward: DREAM becomes FTGCO. In the same way STATE becomes UVCVG.
+In a code, CLOUD is written as DMPVE. How is MANGO written in that code?|NBOHP|OCPIQ|NBPHP|NBOHO|Each letter moves 1 place forward: CLOUD becomes DMPVE. In the same way MANGO becomes NBOHP.
+If FOOD is coded as DMMB, what is the code for MONTH?|KMLRF|OQPVJ|JLKQE|KMLRE|Each letter moves 2 places back: FOOD becomes DMMB. In the same way MONTH becomes KMLRF.
+If PRIZE is coded as MOFWB, what is the code for MONTH?|JLKQE|PRQWK|IKJPD|KLKQE|Each letter moves 3 places back: PRIZE becomes MOFWB. In the same way MONTH becomes JLKQE.
+If GIRL is coded as DFOI, what is the code for PRIZE?|MOFWB|LNEVA|MNFWB|MOGWB|Each letter moves 3 places back: GIRL becomes DFOI. In the same way PRIZE becomes MOFWB.
+If TREE is coded as SQDD, what is the code for KITE?|JHSD|LJUF|IGRC|KHSD|Each letter moves 1 place back: TREE becomes SQDD. In the same way KITE becomes JHSD.
+If DESK is coded as CDRJ, what is the code for FIVE?|EHUD|GJWF|DGTC|EHUE|Each letter moves 1 place back: DESK becomes CDRJ. In the same way FIVE becomes EHUD.
+If CROP is coded as APMN, what is the code for SOUTH?|QMSRF|UQWVJ|PLRQE|QLSRF|Each letter moves 2 places back: CROP becomes APMN. In the same way SOUTH becomes QMSRF.
+If IRON is coded as GPML, what is the code for HOUSE?|FMSQC|JQWUG|ELRPB|FMTQC|Each letter moves 2 places back: IRON becomes GPML. In the same way HOUSE becomes FMSQC.
+If SHOP is coded as RGNO, what is the code for FIVE?|EHUD|GJWF|DGTC|EHVD|Each letter moves 1 place back: SHOP becomes RGNO. In the same way FIVE becomes EHUD.
+The letters of a word move forward and back in turn, so FRAME becomes HPCKG. What does CLOTH become?|EJQRJ|ANMVF|ENQVJ|EJQRI|The letters move +2 and −2 in turn: FRAME becomes HPCKG. So CLOTH becomes EJQRJ.
+The letters of a word move forward and back in turn, so FISH becomes GHTG. What does PLANE become?|QKBMF|QMBOF|QKBME|QKBMG|The letters move +1 and −1 in turn: FISH becomes GHTG. So PLANE becomes QKBMF.
+The letters of a word move forward and back in turn, so GOAT becomes HNBS. What does LIGHT become?|MHHGU|KJFIS|MJHIU|NHHGU|The letters move +1 and −1 in turn: GOAT becomes HNBS. So LIGHT becomes MHHGU.
+The letters of a word move forward and back in turn, so WOOD becomes XNPC. What does GOAT become?|HNBS|HPBU|INBS|HNBR|The letters move +1 and −1 in turn: WOOD becomes XNPC. So GOAT becomes HNBS.
+The letters of a word move forward and back in turn, so PLANE becomes QKBMF. What does ROPE become?|SNQD|QPOF|SPQF|SNRD|The letters move +1 and −1 in turn: PLANE becomes QKBMF. So ROPE becomes SNQD.
+The letters of a word move forward and back in turn, so TRUCK becomes UQVBL. What does CITY become?|DHUX|BJSZ|DJUZ|DGUX|The letters move +1 and −1 in turn: TRUCK becomes UQVBL. So CITY becomes DHUX.
+The letters of a word move forward and back in turn, so CLOUD becomes EJQSF. What does SMALL become?|UKCJN|UOCNN|VKCJN|UJCJN|The letters move +2 and −2 in turn: CLOUD becomes EJQSF. So SMALL becomes UKCJN.
+The letters of a word move forward and back in turn, so FLOOD becomes HJQMF. What does CLOCK become?|EJQAM|ANMEI|ENQEM|EJRAM|The letters move +2 and −2 in turn: FLOOD becomes HJQMF. So CLOCK becomes EJQAM.
+#Opposite Letters
+In a code, A is written as Z, B as Y, C as X and so on, so QUEEN is JFVVM. What is DATE in this code?|WZGV|VGZW|WZGW|WYGV|A is changed to Z, B to Y, C to X and so on. So DATE becomes WZGV.
+In a code, A is written as Z, B as Y, C as X and so on, so GOLD is TLOW. What is SOAP in this code?|HLZK|KZLH|HLZL|HLZJ|A is changed to Z, B to Y, C to X and so on. So SOAP becomes HLZK.
+In a code, A is written as Z, B as Y, C as X and so on, so SALT is HZOG. What is CART in this code?|XZIG|GIZX|XZIH|XZIF|A is changed to Z, B to Y, C to X and so on. So CART becomes XZIG.
+In a code, A is written as Z, B as Y, C as X and so on, so WORD is DLIW. What is SALT in this code?|HZOG|GOZH|HZOF|IZOG|A is changed to Z, B to Y, C to X and so on. So SALT becomes HZOG.
+In a code, A is written as Z, B as Y, C as X and so on, so NEST is MVHG. What is WATER in this code?|DZGVI|IVGZD|DYGVI|EZGVI|A is changed to Z, B to Y, C to X and so on. So WATER becomes DZGVI.
+In a code, A is written as Z, B as Y, C as X and so on, so YARD is BZIW. What is SPORT in this code?|HKLIG|ILMJH|GILKH|HKLIH|A is changed to Z, B to Y, C to X and so on. So SPORT becomes HKLIG.
+In a code, A is written as Z, B as Y, C as X and so on, so ROOF is ILLU. What is WHEEL in this code?|DSVVO|ETWWP|OVVSD|DSVVP|A is changed to Z, B to Y, C to X and so on. So WHEEL becomes DSVVO.
+In a code, A is written as Z, B as Y, C as X and so on, so FLAG is UOZT. What is WIND in this code?|DRMW|ESNX|WMRD|DRMV|A is changed to Z, B to Y, C to X and so on. So WIND becomes DRMW.
+#Changed Order
+A boy writes LAMP as PMAL. How will he write SOIL?|LIOS|OILS|LSOI|LISO|The word is written backward: LAMP becomes PMAL. So SOIL becomes LIOS.
+A boy writes SOUTH as HTUOS. How will he write ROSE?|ESOR|OSER|EROS|SEOR|The word is written backward: SOUTH becomes HTUOS. So ROSE becomes ESOR.
+A boy writes FIVE as EVIF. How will he write BOAT?|TAOB|OATB|TBOA|ATOB|The word is written backward: FIVE becomes EVIF. So BOAT becomes TAOB.
+A boy writes MARCH as HCRAM. How will he write ROPE?|EPOR|OPER|EROP|EPRO|The word is written backward: MARCH becomes HCRAM. So ROPE becomes EPOR.
+A boy writes SOUND as DNUOS. How will he write MIND?|DNIM|INDM|DMIN|NDIM|The word is written backward: SOUND becomes DNUOS. So MIND becomes DNIM.
+A boy writes FACE as ECAF. How will he write NAME?|EMAN|AMEN|ENAM|EMNA|The word is written backward: FACE becomes ECAF. So NAME becomes EMAN.
+A boy writes COURT as TRUOC. How will he write SOUND?|DNUOS|OUNDS|DSOUN|NDUOS|The word is written backward: COURT becomes TRUOC. So SOUND becomes DNUOS.
+The letters of a word change places two by two, so DRUM becomes RDMU. What does GROUND become?|RGUODN|DNUORG|UNDGRO|ROUNDG|Swap the letters in each pair: GR OU ND becomes RG UO DN. The code is RGUODN.
+The letters of a word change places two by two, so ORANGE becomes RONAEG. What does SAND become?|ASDN|DNAS|NDSA|DSAN|Swap the letters in each pair: SA ND becomes AS DN. The code is ASDN.
+The letters of a word change places two by two, so COLD becomes OCDL. What does GOAT become?|OGTA|TAOG|ATGO|TGOA|Swap the letters in each pair: GO AT becomes OG TA. The code is OGTA.
+The letters of a word change places two by two, so GROUND becomes RGUODN. What does BRIDGE become?|RBDIEG|EGDIRB|DGEBRI|EBRIDG|Swap the letters in each pair: BR ID GE becomes RB DI EG. The code is RBDIEG.
+The letters of a word change places two by two, so SILVER becomes ISVLRE. What does SHOP become?|HSPO|POHS|OPSH|PSHO|Swap the letters in each pair: SH OP becomes HS PO. The code is HSPO.
+The letters of a word change places two by two, so SCHOOL becomes CSOHLO. What does CAMP become?|ACPM|PMAC|MPCA|PCAM|Swap the letters in each pair: CA MP becomes AC PM. The code is ACPM.
+The letters of a word change places two by two, so TENT becomes ETTN. What does ROAD become?|ORDA|DAOR|ADRO|DROA|Swap the letters in each pair: RO AD becomes OR DA. The code is ORDA.
+#Letters as Numbers
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is WEST written?|23-5-19-20|24-5-19-20|23-4-19-20|23-5-20-20|The places are W = 23, E = 5, S = 19, T = 20. So WEST is 23-5-19-20.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is TENT written?|20-5-14-20|21-5-14-20|20-4-14-20|20-5-15-20|The places are T = 20, E = 5, N = 14, T = 20. So TENT is 20-5-14-20.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is DOOR written?|4-15-15-18|5-15-15-18|4-14-15-18|18-15-15-4|The places are D = 4, O = 15, O = 15, R = 18. So DOOR is 4-15-15-18.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is TEN written?|20-5-14|21-5-14|20-4-14|20-5-15|The places are T = 20, E = 5, N = 14. So TEN is 20-5-14.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is HOME written?|8-15-13-5|9-15-13-5|8-14-13-5|8-15-14-5|The places are H = 8, O = 15, M = 13, E = 5. So HOME is 8-15-13-5.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is GOLD written?|7-15-12-4|8-15-12-4|7-14-12-4|4-12-15-7|The places are G = 7, O = 15, L = 12, D = 4. So GOLD is 7-15-12-4.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is CITY written?|3-9-20-25|4-9-20-25|3-8-20-25|3-9-21-25|The places are C = 3, I = 9, T = 20, Y = 25. So CITY is 3-9-20-25.
+If A = 1, B = 2, C = 3 and so on up to Z = 26, how is TOWN written?|20-15-23-14|21-15-23-14|20-14-23-14|14-23-15-20|The places are T = 20, O = 15, W = 23, N = 14. So TOWN is 20-15-23-14.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of COW?|41|42|40|43|3 + 15 + 23 = 41.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of MILK?|45|46|44|48|13 + 9 + 12 + 11 = 45.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of TOWN?|72|73|71|70|20 + 15 + 23 + 14 = 72.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of LINE?|40|41|39|43|12 + 9 + 14 + 5 = 40.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of ROSE?|57|58|56|59|18 + 15 + 19 + 5 = 57.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of AIR?|28|29|27|31|1 + 9 + 18 = 28.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of CORN?|50|51|49|52|3 + 15 + 18 + 14 = 50.
+If A = 1, B = 2, C = 3 and so on, what is the sum of the letters of GATE?|33|34|32|35|7 + 1 + 20 + 5 = 33.
+In a code, MILK = 45 because its letter places are added. What is FLAG in the same code?|26|27|25|31|MILK: 13 + 9 + 12 + 11 = 45. FLAG: 6 + 12 + 1 + 7 = 26.
+In a code, FACE = 15 because its letter places are added. What is ROCK in the same code?|47|48|46|50|FACE: 6 + 1 + 3 + 5 = 15. ROCK: 18 + 15 + 3 + 11 = 47.
+In a code, POND = 49 because its letter places are added. What is LAKE in the same code?|29|30|28|32|POND: 16 + 15 + 14 + 4 = 49. LAKE: 12 + 1 + 11 + 5 = 29.
+In a code, LAKE = 29 because its letter places are added. What is ROPE in the same code?|54|55|53|59|LAKE: 12 + 1 + 11 + 5 = 29. ROPE: 18 + 15 + 16 + 5 = 54.
+In a code, YEAR = 49 because its letter places are added. What is CAMP in the same code?|33|34|32|36|YEAR: 25 + 5 + 1 + 18 = 49. CAMP: 3 + 1 + 13 + 16 = 33.
+In a code, NOSE = 53 because its letter places are added. What is NEST in the same code?|58|59|57|61|NOSE: 14 + 15 + 19 + 5 = 53. NEST: 14 + 5 + 19 + 20 = 58.
+In a code, IRON = 56 because its letter places are added. What is SHOP in the same code?|58|59|57|61|IRON: 9 + 18 + 15 + 14 = 56. SHOP: 19 + 8 + 15 + 16 = 58.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is BOAT written?|25-12-26-7|2-15-1-20|26-12-26-7|25-13-26-7|Count from Z: B = 25, O = 12, A = 26, T = 7. So BOAT is 25-12-26-7.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is BAG written?|25-26-20|2-1-7|26-26-20|25-25-20|Count from Z: B = 25, A = 26, G = 20. So BAG is 25-26-20.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is TEA written?|7-22-26|20-5-1|8-22-26|7-23-26|Count from Z: T = 7, E = 22, A = 26. So TEA is 7-22-26.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is COIN written?|24-12-18-13|3-15-9-14|25-12-18-13|24-12-17-13|Count from Z: C = 24, O = 12, I = 18, N = 13. So COIN is 24-12-18-13.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is DESK written?|23-22-8-16|4-5-19-11|24-22-8-16|23-23-8-16|Count from Z: D = 23, E = 22, S = 8, K = 16. So DESK is 23-22-8-16.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is FAN written?|21-26-13|6-1-14|22-26-13|21-26-12|Count from Z: F = 21, A = 26, N = 13. So FAN is 21-26-13.
+If Z = 1, Y = 2, X = 3 and so on down to A = 26, how is ICE written?|18-24-22|9-3-5|19-24-22|18-25-22|Count from Z: I = 18, C = 24, E = 22. So ICE is 18-24-22.
+#Letter and Digit Codes
+Each letter has one digit. EARTH is written as 93570 and HAND as 0381. How is DATE written?|1379|9731|3179|1739|From the two words, D = 1, A = 3, T = 7, E = 9. So DATE is 1379.
+Each letter has one digit. TRUCK is written as 59780 and YEAR as 2649. How is CART written?|8495|5948|4895|8945|From the two words, C = 8, A = 4, R = 9, T = 5. So CART is 8495.
+Each letter has one digit. FLOOD is written as 62771 and GLASS as 02955. How is GOLD written?|0721|1270|7021|0271|From the two words, G = 0, O = 7, L = 2, D = 1. So GOLD is 0721.
+Each letter has one digit. SOUND is written as 69701 and TRAIN as 84230. How is RAIN written?|4230|0324|2430|4320|From the two words, R = 4, A = 2, I = 3, N = 0. So RAIN is 4230.
+Each letter has one digit. COIN is written as 7391 and GRAPE as 02658. How is GRAIN written?|02691|19620|20691|02619|From the two words, G = 0, R = 2, A = 6, I = 9, N = 1. So GRAIN is 02691.
+Each letter has one digit. PLATE is written as 68320 and WIND as 4195. How is PAINT written?|63192|29136|36192|63129|From the two words, P = 6, A = 3, I = 1, N = 9, T = 2. So PAINT is 63192.
+Each letter has one digit. SMALL is written as 79566 and PARK as 3524. How is LAMP written?|6593|3956|5693|6539|From the two words, L = 6, A = 5, M = 9, P = 3. So LAMP is 6593.
+Each letter has one digit. GIRL is written as 8265 and CAMP as 4103. How is LAMP written?|5103|3015|1503|5013|From the two words, L = 5, A = 1, M = 0, P = 3. So LAMP is 5103.
+Each letter has one digit. BOAT is written as 3429 and FLAG as 0527. How is GOAT written?|7429|9247|4729|7249|From the two words, G = 7, O = 4, A = 2, T = 9. So GOAT is 7429.
+If PLANT is coded as 53241, what is the code for ANT?|241|214|124|421|The letters match the digits in order: A = 2, N = 4, T = 1. So ANT is 241.
+If METAL is coded as 94857, what is the code for EAT?|458|584|548|485|The letters match the digits in order: E = 4, A = 5, T = 8. So EAT is 458.
+If LAMP is coded as 4759, what is the code for MAP?|579|795|597|975|The letters match the digits in order: M = 5, A = 7, P = 9. So MAP is 579.
+If PLATE is coded as 51973, what is the code for EAT?|397|379|973|937|The letters match the digits in order: E = 3, A = 9, T = 7. So EAT is 397.
+If PRICE is coded as 75426, what is the code for ICE?|426|642|264|246|The letters match the digits in order: I = 4, C = 2, E = 6. So ICE is 426.
+If LAMP is coded as 2487, what is the code for MAP?|847|487|478|748|The letters match the digits in order: M = 8, A = 4, P = 7. So MAP is 847.
+If SLATE is coded as 61387, what is the code for EAT?|738|837|378|783|The letters match the digits in order: E = 7, A = 3, T = 8. So EAT is 738.
+#Find the Word
+In a code each letter is replaced by the letter 3 places after it. Which word is written as IDFH?|FACE|LGIK|GBDF|FACF|Move each letter 3 places back: IDFH becomes FACE.
+In a code each letter is replaced by the letter 3 places after it. Which word is written as ILHOG?|FIELD|LOKRJ|GJFME|FIELE|Move each letter 3 places back: ILHOG becomes FIELD.
+In a code each letter is replaced by the letter 2 places after it. Which word is written as LWFIG?|JUDGE|NYHKI|KVEHF|ITCFD|Move each letter 2 places back: LWFIG becomes JUDGE.
+In a code each letter is replaced by the letter 1 place after it. Which word is written as EVTU?|DUST|FWUV|EVTU|CTRS|Move each letter 1 place back: EVTU becomes DUST.
+In a code each letter is replaced by the letter 1 place after it. Which word is written as TUBUF?|STATE|UVCVG|TUBUF|STATF|Move each letter 1 place back: TUBUF becomes STATE.
+In a code each letter is replaced by the letter 1 place after it. Which word is written as QSJDF?|PRICE|RTKEG|QSJDF|OQHBD|Move each letter 1 place back: QSJDF becomes PRICE.
+In a code each letter is replaced by the letter 3 places after it. Which word is written as OLQH?|LINE|ROTK|MJOF|LINF|Move each letter 3 places back: OLQH becomes LINE.
+In a code each letter is replaced by the letter 2 places after it. Which word is written as YQTNF?|WORLD|XPSME|VNQKC|WORLE|Move each letter 2 places back: YQTNF becomes WORLD.
+#Changed Names
+In a code language, green is called white, white is called brown, brown is called black, black is called blue. What is the colour of coal?|blue|black|green|brown|The true answer is black. In this code black is called blue, so the answer is blue.
+In a code language, pink is called black, black is called blue, blue is called yellow, yellow is called white. What is the colour of a clear sky by day?|yellow|blue|pink|black|The true answer is blue. In this code blue is called yellow, so the answer is yellow.
+In a code language, pink is called white, white is called black, black is called red, red is called blue. What is the colour of milk?|black|white|pink|blue|The true answer is white. In this code white is called black, so the answer is black.
+In a code language, pink is called black, black is called green, green is called blue, blue is called brown. What is the colour of a clear sky by day?|brown|blue|pink|green|The true answer is blue. In this code blue is called brown, so the answer is brown.
+In a code language, blue is called pink, pink is called green, green is called white, white is called black. What is the colour of a clear sky by day?|pink|blue|green|black|The true answer is blue. In this code blue is called pink, so the answer is pink.
+In a code language, white is called blue, blue is called red, red is called yellow, yellow is called brown. What is the colour of milk?|blue|white|red|brown|The true answer is white. In this code white is called blue, so the answer is blue.
+In a code language, brown is called red, red is called pink, pink is called yellow, yellow is called white. What is the colour of blood?|pink|red|brown|yellow|The true answer is red. In this code red is called pink, so the answer is pink.
+In a code language, blue is called brown, brown is called black, black is called red, red is called white. What is the colour of blood?|white|red|blue|black|The true answer is red. In this code red is called white, so the answer is white.
+In a code language, black is called red, red is called green, green is called pink, pink is called blue. What is the colour of blood?|green|red|black|blue|The true answer is red. In this code red is called green, so the answer is green.
+Suppose key is called shoes, shoes is called plate, plate is called pen, pen is called scissors. What do we use to write in a notebook?|scissors|pen|key|shoes|The true answer is pen. In this code pen is called scissors, so the answer is scissors.
+Suppose table is called scissors, scissors is called shoes, shoes is called key, key is called plate. What do we use to cut cloth?|shoes|scissors|table|key|The true answer is scissors. In this code scissors is called shoes, so the answer is shoes.
+Suppose water is called table, table is called key, key is called pen, pen is called shoes. Where do fish live?|table|water|key|shoes|The true answer is water. In this code water is called table, so the answer is table.
+Suppose road is called table, table is called key, key is called scissors, scissors is called shoes. What do we use to cut cloth?|shoes|scissors|road|key|The true answer is scissors. In this code scissors is called shoes, so the answer is shoes.
+Suppose road is called scissors, scissors is called water, water is called sun, sun is called key. What do we use to cut cloth?|water|scissors|road|key|The true answer is scissors. In this code scissors is called water, so the answer is water.
+Suppose shoes is called pen, pen is called road, road is called sky, sky is called table. What do we use to write in a notebook?|road|pen|shoes|sky|The true answer is pen. In this code pen is called road, so the answer is road.
+Suppose key is called table, table is called shoes, shoes is called plate, plate is called sky. What do we use to open a lock?|table|key|shoes|sky|The true answer is key. In this code key is called table, so the answer is table.
+Suppose water is called scissors, scissors is called table, table is called shoes, shoes is called plate. What do we wear on our feet?|plate|shoes|water|table|The true answer is shoes. In this code shoes is called plate, so the answer is plate.
+Suppose sky is called plate, plate is called sun, sun is called key, key is called scissors. Where do birds fly?|plate|sky|sun|key|The true answer is sky. In this code sky is called plate, so the answer is plate.
+#Sentence Codes
+In a code language, "fresh milk is sweet" is "tu pi mi lo" and "girls sing sweet songs" is "ka de si tu". The code words may be in any order. What is the code for "sweet"?|tu|mi|pi|ka|"sweet" is the only word in both sentences, and "tu" is the only code in both. So "sweet" is "tu".
+In a code language, "girls play well daily" is "mi ne tu zu" and "we study daily here" is "zu ba ka pi". The code words may be in any order. What is the code for "daily"?|zu|ne|mi|pi|"daily" is the only word in both sentences, and "zu" is the only code in both. So "daily" is "zu".
+In a code language, "trees give fresh air" is "de zu ro si" and "cold air is good" is "si tu ma lo". The code words may be in any order. What is the code for "air"?|si|de|zu|tu|"air" is the only word in both sentences, and "si" is the only code in both. So "air" is "si".
+In a code language, "boys drink fresh milk" is "si ne pi lo" and "milk is very good" is "ba pi ma tu". The code words may be in any order. What is the code for "milk"?|pi|ne|si|ba|"milk" is the only word in both sentences, and "pi" is the only code in both. So "milk" is "pi".
+In a code language, "cold air is good" is "si pi zu tu" and "good boys study well" is "de zu mi ma". The code words may be in any order. What is the code for "good"?|zu|pi|tu|ma|"good" is the only word in both sentences, and "zu" is the only code in both. So "good" is "zu".
+In a code language, "boys drink fresh milk" is "ro tu pi ma" and "milk is very good" is "tu ba si de". The code words may be in any order. What is the code for "milk"?|tu|ro|ma|ba|"milk" is the only word in both sentences, and "tu" is the only code in both. So "milk" is "tu".
+In a code language, "good boys study well" is "ne ka mi lo" and "cold air is good" is "tu ba lo de". The code words may be in any order. What is the code for "good"?|lo|ne|ka|ba|"good" is the only word in both sentences, and "lo" is the only code in both. So "good" is "lo".
+In a code language, "trees give fresh air" is "ba pi ka ne" and "cold air is good" is "ba ro zu tu". The code words may be in any order. What is the code for "air"?|ba|pi|ka|zu|"air" is the only word in both sentences, and "ba" is the only code in both. So "air" is "ba".
+In a code language, "milk is very good" is "lo si pi ro" and "boys drink fresh milk" is "mi ka si de". The code words may be in any order. What is the code for "milk"?|si|ro|pi|ka|"milk" is the only word in both sentences, and "si" is the only code in both. So "milk" is "si".
+##Alphabet and Word Order
+#Letter Positions
+Which is the 15th letter of the English alphabet?|O|P|N|Q|Count from A = 1. Letter number 15 is O.
+Which is the 20th letter of the English alphabet?|T|U|S|R|Count from A = 1. Letter number 20 is T.
+Which is the 17th letter of the English alphabet?|Q|R|P|S|Count from A = 1. Letter number 17 is Q.
+Which is the 6th letter of the English alphabet?|F|G|E|U|Count from A = 1. Letter number 6 is F.
+Which is the 18th letter of the English alphabet?|R|S|Q|T|Count from A = 1. Letter number 18 is R.
+Which is the 13th letter of the English alphabet?|M|N|L|O|Count from A = 1. Letter number 13 is M.
+Which is the 10th letter of the English alphabet?|J|K|I|Q|Count from A = 1. Letter number 10 is J.
+Which letter is 3rd from the right end of the English alphabet?|X|C|Y|Z|Place from the left = 27 − 3 = 24. Letter number 24 is X.
+Which letter is 19th from the right end of the English alphabet?|H|S|I|G|Place from the left = 27 − 19 = 8. Letter number 8 is H.
+Which letter is 11th from the right end of the English alphabet?|P|K|Q|R|Place from the left = 27 − 11 = 16. Letter number 16 is P.
+Which letter is 22nd from the right end of the English alphabet?|E|V|F|D|Place from the left = 27 − 22 = 5. Letter number 5 is E.
+Which letter is 21st from the right end of the English alphabet?|F|U|G|H|Place from the left = 27 − 21 = 6. Letter number 6 is F.
+Which letter is 9th from the right end of the English alphabet?|R|I|S|Q|Place from the left = 27 − 9 = 18. Letter number 18 is R.
+Which letter is 17th from the right end of the English alphabet?|J|Q|K|H|Place from the left = 27 − 17 = 10. Letter number 10 is J.
+Which letter is 12th from the right end of the English alphabet?|O|L|P|Q|Place from the left = 27 − 12 = 15. Letter number 15 is O.
+Which letter is 6 places to the right of the 6th letter from the left in the English alphabet?|L|O|M|N|6 + 6 = 12. Letter number 12 from the left is L.
+Which letter is 6 places to the right of the 8th letter from the left in the English alphabet?|N|B|O|M|8 + 6 = 14. Letter number 14 from the left is N.
+Which letter is 7 places to the right of the 12th letter from the left in the English alphabet?|S|E|T|Q|12 + 7 = 19. Letter number 19 from the left is S.
+Which letter is 8 places to the right of the 11th letter from the left in the English alphabet?|S|C|T|R|11 + 8 = 19. Letter number 19 from the left is S.
+Which letter is 9 places to the right of the 10th letter from the left in the English alphabet?|S|A|T|R|10 + 9 = 19. Letter number 19 from the left is S.
+Which letter is 6 places to the right of the 14th letter from the left in the English alphabet?|T|H|U|V|14 + 6 = 20. Letter number 20 from the left is T.
+Which letter is 8 places to the right of the 16th letter from the left in the English alphabet?|X|H|Y|V|16 + 8 = 24. Letter number 24 from the left is X.
+Which letter is 6 places to the left of the 6th letter from the right in the English alphabet?|O|P|N|M|The 6th letter from the right is number 21 from the left. 21 − 6 = 15, which is O.
+Which letter is 2 places to the left of the 14th letter from the right in the English alphabet?|K|O|L|J|The 14th letter from the right is number 13 from the left. 13 − 2 = 11, which is K.
+Which letter is 4 places to the left of the 5th letter from the right in the English alphabet?|R|Z|S|T|The 5th letter from the right is number 22 from the left. 22 − 4 = 18, which is R.
+Which letter is 5 places to the left of the 13th letter from the right in the English alphabet?|I|S|J|K|The 13th letter from the right is number 14 from the left. 14 − 5 = 9, which is I.
+Which letter is 6 places to the left of the 7th letter from the right in the English alphabet?|N|Z|O|M|The 7th letter from the right is number 20 from the left. 20 − 6 = 14, which is N.
+Which letter is 8 places to the left of the 6th letter from the right in the English alphabet?|M|N|L|O|The 6th letter from the right is number 21 from the left. 21 − 8 = 13, which is M.
+Which letter is 6 places to the left of the 13th letter from the right in the English alphabet?|H|T|I|F|The 13th letter from the right is number 14 from the left. 14 − 6 = 8, which is H.
+#Letters Between
+How many letters are there between K and V in the English alphabet?|10|11|9|8|K is letter 11 and V is letter 22. Letters between them = 22 − 11 − 1 = 10.
+How many letters are there between T and Y in the English alphabet?|4|5|3|2|T is letter 20 and Y is letter 25. Letters between them = 25 − 20 − 1 = 4.
+How many letters are there between S and Y in the English alphabet?|5|6|4|7|S is letter 19 and Y is letter 25. Letters between them = 25 − 19 − 1 = 5.
+How many letters are there between E and O in the English alphabet?|9|10|8|11|E is letter 5 and O is letter 15. Letters between them = 15 − 5 − 1 = 9.
+How many letters are there between C and P in the English alphabet?|12|13|11|14|C is letter 3 and P is letter 16. Letters between them = 16 − 3 − 1 = 12.
+How many letters are there between F and N in the English alphabet?|7|8|6|9|F is letter 6 and N is letter 14. Letters between them = 14 − 6 − 1 = 7.
+How many letters are there between E and X in the English alphabet?|18|19|17|20|E is letter 5 and X is letter 24. Letters between them = 24 − 5 − 1 = 18.
+Which letter is exactly in the middle between R and X in the English alphabet?|U|V|T|W|R is letter 18 and X is letter 24. The middle is (18 + 24) ÷ 2 = 21, which is U.
+Which letter is exactly in the middle between E and M in the English alphabet?|I|J|H|K|E is letter 5 and M is letter 13. The middle is (5 + 13) ÷ 2 = 9, which is I.
+Which letter is exactly in the middle between V and Z in the English alphabet?|X|Y|W|Z|V is letter 22 and Z is letter 26. The middle is (22 + 26) ÷ 2 = 24, which is X.
+Which letter is exactly in the middle between R and Z in the English alphabet?|V|W|U|X|R is letter 18 and Z is letter 26. The middle is (18 + 26) ÷ 2 = 22, which is V.
+Which letter is exactly in the middle between H and N in the English alphabet?|K|L|J|M|H is letter 8 and N is letter 14. The middle is (8 + 14) ÷ 2 = 11, which is K.
+Which letter is exactly in the middle between E and K in the English alphabet?|H|I|G|F|E is letter 5 and K is letter 11. The middle is (5 + 11) ÷ 2 = 8, which is H.
+Which letter is exactly in the middle between E and O in the English alphabet?|J|K|I|L|E is letter 5 and O is letter 15. The middle is (5 + 15) ÷ 2 = 10, which is J.
+#Dictionary Order
+Which word comes first in a dictionary: ICE, INK, ISLAND, IRON?|ICE|INK|IRON|ISLAND|In dictionary order the words are ICE, INK, IRON, ISLAND. ICE comes first.
+Which word comes first in a dictionary: WIND, WRITE, WEST, WORLD?|WEST|WIND|WORLD|WRITE|In dictionary order the words are WEST, WIND, WORLD, WRITE. WEST comes first.
+Which word comes first in a dictionary: FROG, FARM, FOOD, FOREST?|FARM|FOOD|FOREST|FROG|In dictionary order the words are FARM, FOOD, FOREST, FROG. FARM comes first.
+Which word comes first in a dictionary: MARCH, MOUSE, MILK, MANGO?|MANGO|MARCH|MILK|MOUSE|In dictionary order the words are MANGO, MARCH, MILK, MOUSE. MANGO comes first.
+Which word comes first in a dictionary: FIVE, FISH, FAN, FROG?|FAN|FISH|FIVE|FROG|In dictionary order the words are FAN, FISH, FIVE, FROG. FAN comes first.
+Which word comes first in a dictionary: MARCH, MANGO, MARKET, MAP?|MANGO|MAP|MARCH|MARKET|In dictionary order the words are MANGO, MAP, MARCH, MARKET. MANGO comes first.
+Which word comes first in a dictionary: WATER, WIND, WEST, WHEEL?|WATER|WEST|WHEEL|WIND|In dictionary order the words are WATER, WEST, WHEEL, WIND. WATER comes first.
+Which word comes first in a dictionary: SHIP, SHIRT, SHOP, SHARP?|SHARP|SHIP|SHIRT|SHOP|In dictionary order the words are SHARP, SHIP, SHIRT, SHOP. SHARP comes first.
+Which word comes first in a dictionary: SILVER, SOIL, STAR, SILK?|SILK|SILVER|SOIL|STAR|In dictionary order the words are SILK, SILVER, SOIL, STAR. SILK comes first.
+The words COAT, CLOCK, CAP, CROP and CART are put in dictionary order. Which word is 2nd?|CART|CAP|CROP|CLOCK|The order is CAP, CART, CLOCK, COAT, CROP. The 2nd word is CART.
+The words STAR, SOUND, SOIL, SILK and SHARP are put in dictionary order. Which word is 4th?|SOUND|SOIL|STAR|SHARP|The order is SHARP, SILK, SOIL, SOUND, STAR. The 4th word is SOUND.
+The words WHEAT, WORLD, WORD, WHEEL and WOOD are put in dictionary order. Which word is 3rd?|WOOD|WHEAT|WORLD|WORD|The order is WHEAT, WHEEL, WOOD, WORD, WORLD. The 3rd word is WOOD.
+The words COLD, CLOCK, CLEAN, CROP and CAR are put in dictionary order. Which word is 2nd?|CLEAN|CAR|CROP|CLOCK|The order is CAR, CLEAN, CLOCK, COLD, CROP. The 2nd word is CLEAN.
+The words PAPER, PLANT, PAINT, PENCIL and PALM are put in dictionary order. Which word is 2nd?|PALM|PAINT|PENCIL|PLANT|The order is PAINT, PALM, PAPER, PENCIL, PLANT. The 2nd word is PALM.
+The words PLANE, POLICE, PALM, PAINT and PAPER are put in dictionary order. Which word is 3rd?|PAPER|PALM|PAINT|PLANE|The order is PAINT, PALM, PAPER, PLANE, POLICE. The 3rd word is PAPER.
+The words HORSE, HEART, HAT, HAND and HOUSE are put in dictionary order. Which word is 4th?|HORSE|HAND|HOUSE|HAT|The order is HAND, HAT, HEART, HORSE, HOUSE. The 4th word is HORSE.
+The words STAR, SOAP, STONE, SCALE and SILK are put in dictionary order. Which word is 3rd?|SOAP|STAR|SCALE|STONE|The order is SCALE, SILK, SOAP, STAR, STONE. The 3rd word is SOAP.
+The words FARM, FOOD, FIVE, FRUIT and FRIEND are put in dictionary order. Which word is 4th?|FRIEND|FRUIT|FOOD|FIVE|The order is FARM, FIVE, FOOD, FRIEND, FRUIT. The 4th word is FRIEND.
+Arrange in dictionary order: 1. POND, 2. PAPER, 3. POCKET, 4. PRICE|2, 3, 1, 4|1, 2, 3, 4|1, 3, 2, 4|4, 3, 1, 2|The dictionary order is PAPER, POCKET, POND, PRICE, that is 2, 3, 1, 4.
+Arrange in dictionary order: 1. CLOCK, 2. CLEAN, 3. CLOUD, 4. CLOTH|2, 1, 4, 3|2, 3, 1, 4|1, 4, 2, 3|4, 1, 2, 3|The dictionary order is CLEAN, CLOCK, CLOTH, CLOUD, that is 2, 1, 4, 3.
+Arrange in dictionary order: 1. WHEEL, 2. WORLD, 3. WINTER, 4. WORD|1, 3, 4, 2|2, 3, 4, 1|1, 2, 4, 3|4, 1, 3, 2|The dictionary order is WHEEL, WINTER, WORD, WORLD, that is 1, 3, 4, 2.
+Arrange in dictionary order: 1. INK, 2. ISLAND, 3. IRON, 4. ICE|4, 1, 3, 2|4, 1, 2, 3|3, 1, 2, 4|3, 4, 1, 2|The dictionary order is ICE, INK, IRON, ISLAND, that is 4, 1, 3, 2.
+Arrange in dictionary order: 1. BOY, 2. BAG, 3. BUS, 4. BAT|2, 4, 1, 3|1, 2, 4, 3|4, 1, 2, 3|2, 1, 3, 4|The dictionary order is BAG, BAT, BOY, BUS, that is 2, 4, 1, 3.
+Arrange in dictionary order: 1. GRAIN, 2. GRASS, 3. GRAPE, 4. GREEN|1, 3, 2, 4|1, 2, 3, 4|3, 2, 1, 4|2, 1, 3, 4|The dictionary order is GRAIN, GRAPE, GRASS, GREEN, that is 1, 3, 2, 4.
+Arrange in dictionary order: 1. NOSE, 2. NAME, 3. NORTH, 4. NIGHT|2, 4, 3, 1|2, 1, 3, 4|1, 4, 3, 2|4, 3, 2, 1|The dictionary order is NAME, NIGHT, NORTH, NOSE, that is 2, 4, 3, 1.
+Arrange in dictionary order: 1. HEART, 2. HOME, 3. HAT, 4. HOUSE|3, 1, 2, 4|1, 3, 2, 4|4, 3, 2, 1|3, 2, 1, 4|The dictionary order is HAT, HEART, HOME, HOUSE, that is 3, 1, 2, 4.
+#Sensible Order
+Arrange these from youngest to oldest: 1. Teenager, 2. Child, 3. Adult, 4. Baby|4, 2, 1, 3|3, 2, 4, 1|1, 2, 4, 3|1, 4, 2, 3|The correct order is Baby, Child, Teenager, Adult, that is 4, 2, 1, 3.
+Arrange these from smallest to largest: 1. Mandal, 2. Village, 3. State, 4. District, 5. Country|2, 1, 4, 3, 5|2, 5, 1, 3, 4|1, 2, 4, 3, 5|2, 1, 3, 5, 4|The correct order is Village, Mandal, District, State, Country, that is 2, 1, 4, 3, 5.
+Arrange these in the order in which they happen: 1. Sowing, 2. Ploughing, 3. Harvesting, 4. Watering|2, 1, 4, 3|4, 2, 1, 3|3, 1, 4, 2|2, 1, 3, 4|The correct order is Ploughing, Sowing, Watering, Harvesting, that is 2, 1, 4, 3.
+Arrange these from smallest to largest: 1. Centimetre, 2. Metre, 3. Millimetre, 4. Kilometre|3, 1, 2, 4|3, 4, 2, 1|2, 3, 1, 4|4, 1, 2, 3|The correct order is Millimetre, Centimetre, Metre, Kilometre, that is 3, 1, 2, 4.
+Arrange these in the order in which they happen: 1. Breakfast, 2. Sleep, 3. Lunch, 4. Dinner|1, 3, 4, 2|1, 3, 2, 4|3, 1, 4, 2|3, 2, 4, 1|The correct order is Breakfast, Lunch, Dinner, Sleep, that is 1, 3, 4, 2.
+Arrange these from smallest to largest: 1. Sentence, 2. Word, 3. Chapter, 4. Letter, 5. Paragraph|4, 2, 1, 5, 3|5, 2, 4, 1, 3|1, 2, 5, 4, 3|4, 5, 1, 2, 3|The correct order is Letter, Word, Sentence, Paragraph, Chapter, that is 4, 2, 1, 5, 3.
+Arrange these in the order in which they happen: 1. Pupa, 2. Butterfly, 3. Caterpillar, 4. Egg|4, 3, 1, 2|4, 1, 3, 2|1, 3, 4, 2|4, 2, 3, 1|The correct order is Egg, Caterpillar, Pupa, Butterfly, that is 4, 3, 1, 2.
+Arrange these from smallest to largest: 1. Goat, 2. Cat, 3. Elephant, 4. Mouse|4, 2, 1, 3|2, 1, 4, 3|4, 1, 3, 2|1, 4, 2, 3|The correct order is Mouse, Cat, Goat, Elephant, that is 4, 2, 1, 3.
+Arrange these from smallest to largest: 1. Second, 2. Hour, 3. Day, 4. Minute, 5. Week|1, 4, 2, 3, 5|2, 4, 5, 3, 1|3, 4, 2, 5, 1|3, 4, 2, 1, 5|The correct order is Second, Minute, Hour, Day, Week, that is 1, 4, 2, 3, 5.
+#Making Words
+Which word CANNOT be made from the letters of CELEBRATION? Use each letter only as many times as it is there.|BIRD|REAL|CORN|ACT|BIRD needs the letter D, but CELEBRATION has no D.
+Which word CANNOT be made from the letters of TRANSPORT? Use each letter only as many times as it is there.|BOAT|SOAP|ANT|ART|BOAT needs the letter B, but TRANSPORT has no B.
+Which word CANNOT be made from the letters of GOVERNMENT? Use each letter only as many times as it is there.|MONTH|NOTE|NET|MEET|MONTH needs the letter H, but GOVERNMENT has no H.
+Which word CANNOT be made from the letters of EDUCATION? Use each letter only as many times as it is there.|WIND|COAT|DIET|CAT|WIND needs the letter W, but EDUCATION has no W.
+Which word CANNOT be made from the letters of TEACHER? Use each letter only as many times as it is there.|NEAT|REACH|HERE|TEA|NEAT needs the letter N, but TEACHER has no N.
+Which word CANNOT be made from the letters of HANDWRITING? Use each letter only as many times as it is there.|DATE|RAT|AIR|ART|DATE needs the letter E, but HANDWRITING has no E.
+Which word CANNOT be made from the letters of MOUNTAIN? Use each letter only as many times as it is there.|IRON|NOT|MAIN|MINT|IRON needs the letter R, but MOUNTAIN has no R.
+Which word CANNOT be made from the letters of NEWSPAPER? Use each letter only as many times as it is there.|NAME|PEAR|WEAR|NEAR|NAME needs the letter M, but NEWSPAPER has no M.
+Which word CANNOT be made from the letters of CONSTABLE? Use each letter only as many times as it is there.|DATE|TEN|OCEAN|SLATE|DATE needs the letter D, but CONSTABLE has no D.
+Which word can be made using only letters of MOUNTAIN?|MINT|TRAIN|NEAT|GAIN|All the letters of MINT are in MOUNTAIN. TRAIN needs R, NEAT needs E and GAIN needs G, and MOUNTAIN does not have them.
+Which word can be made using only letters of NEIGHBOUR?|IRON|HILL|COIN|BOIL|All the letters of IRON are in NEIGHBOUR. HILL needs L, COIN needs C and BOIL needs L, and NEIGHBOUR does not have them.
+Which word can be made using only letters of CHILDREN?|RIDE|WIND|CLAN|UNDER|All the letters of RIDE are in CHILDREN. WIND needs W, CLAN needs A and UNDER needs U, and CHILDREN does not have them.
+Which word can be made using only letters of EDUCATION?|DANCE|NOSE|RATE|STATE|All the letters of DANCE are in EDUCATION. NOSE needs S, RATE needs R and STATE needs S, and EDUCATION does not have them.
+Which word can be made using only letters of CORPORATION?|COIN|TOUR|PLANT|POND|All the letters of COIN are in CORPORATION. TOUR needs U, PLANT needs L and POND needs D, and CORPORATION does not have them.
+Which word can be made using only letters of SECRETARIAT?|TREE|PEAR|CHEAT|LATE|All the letters of TREE are in SECRETARIAT. PEAR needs P, CHEAT needs H and LATE needs L, and SECRETARIAT does not have them.
+Which word can be made using only letters of TRANSPORT?|PORT|COAT|DOOR|NEAR|All the letters of PORT are in TRANSPORT. COAT needs C, DOOR needs D and NEAR needs E, and TRANSPORT does not have them.
+Which word can be made using only letters of PRESIDENT?|SIDE|PAINT|STAR|TEAR|All the letters of SIDE are in PRESIDENT. PAINT needs A, STAR needs A and TEAR needs A, and PRESIDENT does not have it.
+Which word can be made using only letters of TEACHER?|HEART|GATE|NEAR|MARCH|All the letters of HEART are in TEACHER. GATE needs G, NEAR needs N and MARCH needs M, and TEACHER does not have them.
+#Letters in a Word
+How many vowels are there in the word STATEMENT, counting repeats?|3|4|2|5|The vowels are A, E, E. That makes 3.
+How many vowels are there in the word INSTRUMENT, counting repeats?|3|4|2|7|The vowels are I, U, E. That makes 3.
+How many vowels are there in the word FOREST, counting repeats?|2|3|1|4|The vowels are O, E. That makes 2.
+How many vowels are there in the word BRIDGE, counting repeats?|2|3|1|4|The vowels are I, E. That makes 2.
+How many vowels are there in the word SILVER, counting repeats?|2|3|1|4|The vowels are I, E. That makes 2.
+How many vowels are there in the word HOSPITAL, counting repeats?|3|4|2|5|The vowels are O, I, A. That makes 3.
+How many vowels are there in the word GOVERNMENT, counting repeats?|3|4|2|7|The vowels are O, E, E. That makes 3.
+How many vowels are there in the word CORPORATION, counting repeats?|5|6|4|7|The vowels are O, O, A, I, O. That makes 5.
+The letters of PRESIDENT are put in alphabetical order. How many letters stay in the same place?|2|3|4|5|PRESIDENT becomes DEEINPRST. E and T stay in the same place, so the answer is 2.
+The letters of GARDEN are put in alphabetical order. How many letters stay in the same place?|None|1|2|3|GARDEN becomes ADEGNR. No letter stays in the same place.
+The letters of ORANGE are put in alphabetical order. How many letters stay in the same place?|1|2|3|None|ORANGE becomes AEGNOR. Only N stays in the same place, so the answer is 1.
+The letters of SCHOOL are put in alphabetical order. How many letters stay in the same place?|2|3|4|5|SCHOOL becomes CHLOOS. O and O stay in the same place, so the answer is 2.
+The letters of FOREST are put in alphabetical order. How many letters stay in the same place?|2|3|4|1|FOREST becomes EFORST. S and T stay in the same place, so the answer is 2.
+The letters of MOUNTAIN are put in alphabetical order. How many letters stay in the same place?|1|2|3|4|MOUNTAIN becomes AIMNNOTU. Only N stays in the same place, so the answer is 1.
+The letters of GROUND are put in alphabetical order. How many letters stay in the same place?|None|1|2|3|GROUND becomes DGNORU. No letter stays in the same place.
+The letters of TRANSPORT are put in alphabetical order. How many letters stay in the same place?|1|2|3|None|TRANSPORT becomes ANOPRRSTT. Only T stays in the same place, so the answer is 1.
+If the letters of NEIGHBOUR are arranged in alphabetical order, which letter is 6th from the left?|N|O|R|I|In order the letters are BEGHINORU. The 6th letter is N.
+If the letters of CUSTOMER are arranged in alphabetical order, which letter is 6th from the left?|S|R|T|U|In order the letters are CEMORSTU. The 6th letter is S.
+If the letters of BLANKET are arranged in alphabetical order, which letter is 5th from the left?|L|K|N|E|In order the letters are ABEKLNT. The 5th letter is L.
+If the letters of POCKET are arranged in alphabetical order, which letter is 3rd from the left?|K|O|P|C|In order the letters are CEKOPT. The 3rd letter is K.
+If the letters of TEACHER are arranged in alphabetical order, which letter is 4th from the left?|E|C|H|A|In order the letters are ACEEHRT. The 4th letter is E.
+If the letters of WINTER are arranged in alphabetical order, which letter is 3rd from the left?|N|R|I|E|In order the letters are EINRTW. The 3rd letter is N.
+If the letters of CONSTABLE are arranged in alphabetical order, which letter is 5th from the left?|L|N|O|E|In order the letters are ABCELNOST. The 5th letter is L.
+If the letters of KITCHEN are arranged in alphabetical order, which letter is 5th from the left?|K|I|H|E|In order the letters are CEHIKNT. The 5th letter is K.
+The word WINTER is written backward. Which letter is 4th from the left now?|N|T|I|E|Written backward, it is RETNIW. The 4th letter is N.
+The word COMPUTER is written backward. Which letter is 2nd from the left now?|E|O|T|C|Written backward, it is RETUPMOC. The 2nd letter is E.
+The word PENCIL is written backward. Which letter is 2nd from the left now?|I|E|C|P|Written backward, it is LICNEP. The 2nd letter is I.
+The word FLOWER is written backward. Which letter is 3rd from the left now?|W|O|E|L|Written backward, it is REWOLF. The 3rd letter is W.
+The word PRESIDENT is written backward. Which letter is 4th from the left now?|D|S|I|P|Written backward, it is TNEDISERP. The 4th letter is D.
+The word KITCHEN is written backward. Which letter is 5th from the left now?|T|H|I|K|Written backward, it is NEHCTIK. The 5th letter is T.
+The word PENCIL is written backward. Which letter is 3rd from the left now?|C|N|I|E|Written backward, it is LICNEP. The 3rd letter is C.
+The word WINTER is written backward. Which letter is 3rd from the left now?|T|N|E|I|Written backward, it is RETNIW. The 3rd letter is T.
+How many pairs of letters in GRASS have as many letters between them in the word as in the alphabet? Count forward and backward.|None|1|2|3|No pair of letters fits, so the answer is None.
+How many pairs of letters in MANGO have as many letters between them in the word as in the alphabet? Count forward and backward.|None|1|2|3|No pair of letters fits, so the answer is None.
+How many pairs of letters in HEART have as many letters between them in the word as in the alphabet? Count forward and backward.|None|1|2|3|No pair of letters fits, so the answer is None.
+How many pairs of letters in POLICE have as many letters between them in the word as in the alphabet? Count forward and backward.|1|2|None|3|The pair is PO. So the answer is 1.
+How many pairs of letters in STATE have as many letters between them in the word as in the alphabet? Count forward and backward.|1|2|None|4|The pair is ST. So the answer is 1.
+How many pairs of letters in PLANT have as many letters between them in the word as in the alphabet? Count forward and backward.|2|3|1|4|The pairs are PT and LN. So the answer is 2.
+How many pairs of letters in SPORT have as many letters between them in the word as in the alphabet? Count forward and backward.|2|3|1|5|The pairs are PO and PR. So the answer is 2.
+How many pairs of letters in SCHOOL have as many letters between them in the word as in the alphabet? Count forward and backward.|1|2|None|4|The pair is SO. So the answer is 1.
+##Symbols and Operations
+#Changed Signs
+If + means −, − means ×, × means ÷ and ÷ means +, find the value of 17 ÷ 3 − 11 + 19.|31|201|33|30|Put in the new signs and do × and ÷ first: 17 + 3 × 11 − 19 = 17 + 33 − 19 = 31.
+If + means ×, − means +, × means ÷ and ÷ means −, find the value of 2 − 10 + 20 ÷ 8.|194|232|195|198|Put in the new signs and do × and ÷ first: 2 + 10 × 20 − 8 = 2 + 200 − 8 = 194.
+If + means ×, − means ÷, × means + and ÷ means −, find the value of 7 + 6 ÷ 20 × 6.|28|38|26|27|Put in the new signs and do × and ÷ first: 7 × 6 − 20 + 6 = 42 − 20 + 6 = 28.
+If + means −, − means ÷, × means + and ÷ means ×, find the value of 14 × 5 ÷ 16 + 8.|86|296|84|85|Put in the new signs and do × and ÷ first: 14 + 5 × 16 − 8 = 14 + 80 − 8 = 86.
+If + means ÷, − means ×, × means − and ÷ means +, find the value of 17 ÷ 8 − 18 × 20.|141|430|143|140|Put in the new signs and do × and ÷ first: 17 + 8 × 18 − 20 = 17 + 144 − 20 = 141.
+If + means ÷, − means +, × means − and ÷ means ×, find the value of 20 + 2 − 16 × 16.|10|8|14|9|Put in the new signs and do × and ÷ first: 20 ÷ 2 + 16 − 16 = 10 + 16 − 16 = 10.
+If + means −, − means ×, × means ÷ and ÷ means +, find the value of 8 ÷ 19 − 6 + 14.|108|148|106|118|Put in the new signs and do × and ÷ first: 8 + 19 × 6 − 14 = 8 + 114 − 14 = 108.
+If + means ×, − means +, × means ÷ and ÷ means −, find the value of 12 − 7 ÷ 4 + 3.|7|45|17|5|Put in the new signs and do × and ÷ first: 12 + 7 − 4 × 3 = 12 + 7 − 12 = 7.
+If + means ÷, − means +, × means − and ÷ means ×, find the value of 4 − 8 ÷ 15 × 3.|121|177|125|120|Put in the new signs and do × and ÷ first: 4 + 8 × 15 − 3 = 4 + 120 − 3 = 121.
+The signs + and × are interchanged. What is the new value of 15 + 5 × 4?|79|35|83|81|After the change it is 15 × 5 + 4 = 75 + 4 = 79.
+The signs + and × are interchanged. What is the new value of 20 × 5 + 12?|80|112|300|78|After the change it is 20 + 5 × 12 = 20 + 60 = 80.
+The signs + and × are interchanged. What is the new value of 14 + 3 × 6?|48|32|52|47|After the change it is 14 × 3 + 6 = 42 + 6 = 48.
+The signs + and − are interchanged. What is the new value of 9 + 6 − 12?|15|3|14|17|After the change it is 9 − 6 + 12 = 15.
+The signs + and − are interchanged. What is the new value of 20 − 14 + 16?|18|22|16|20|After the change it is 20 + 14 − 16 = 18.
+The signs × and ÷ are interchanged. What is the new value of 8 × 4 ÷ 11?|22|23|26|21|After the change it is 8 ÷ 4 × 11 = 22.
+The signs + and ÷ are interchanged. What is the new value of 14 ÷ 9 + 3?|17|15|27|21|After the change it is 14 + 9 ÷ 3 = 14 + 3 = 17.
+The signs + and − are interchanged. What is the new value of 12 + 6 − 8?|14|10|13|15|After the change it is 12 − 6 + 8 = 14.
+Which equation becomes correct when ÷ and − are interchanged? Choose from: 10 ÷ 18 − 6 = 10; 15 ÷ 8 − 2 = 14; 9 ÷ 10 − 5 = 6; 9 ÷ 8 − 4 = 7|9 ÷ 8 − 4 = 7|10 ÷ 18 − 6 = 10|9 ÷ 10 − 5 = 6|15 ÷ 8 − 2 = 14|After the change, 9 ÷ 8 − 4 becomes 9 − 8 ÷ 4 = 7, which is correct.
+Which equation becomes correct when + and ÷ are interchanged? Choose from: 12 + 3 ÷ 14 = 18; 16 ÷ 8 + 2 = 19; 18 + 6 ÷ 5 = 10; 6 ÷ 16 + 2 = 17|12 + 3 ÷ 14 = 18|6 ÷ 16 + 2 = 17|18 + 6 ÷ 5 = 10|16 ÷ 8 + 2 = 19|After the change, 12 + 3 ÷ 14 becomes 12 ÷ 3 + 14 = 18, which is correct.
+Which equation becomes correct when + and − are interchanged? Choose from: 10 − 9 + 15 = 3; 13 − 5 + 14 = 5; 16 − 9 + 6 = 13; 17 + 3 − 13 = 27|17 + 3 − 13 = 27|16 − 9 + 6 = 13|13 − 5 + 14 = 5|10 − 9 + 15 = 3|After the change, 17 + 3 − 13 becomes 17 − 3 + 13 = 27, which is correct.
+Which equation becomes correct when + and × are interchanged? Choose from: 13 × 11 + 5 = 68; 4 + 7 × 15 = 109; 8 × 8 + 10 = 89; 9 + 6 × 17 = 73|13 × 11 + 5 = 68|4 + 7 × 15 = 109|9 + 6 × 17 = 73|8 × 8 + 10 = 89|After the change, 13 × 11 + 5 becomes 13 + 11 × 5 = 68, which is correct.
+Which equation becomes correct when ÷ and × are interchanged? Choose from: 12 × 3 ÷ 12 = 50; 12 × 6 ÷ 5 = 13; 20 × 2 ÷ 4 = 10; 6 × 3 ÷ 20 = 40|6 × 3 ÷ 20 = 40|20 × 2 ÷ 4 = 10|12 × 6 ÷ 5 = 13|12 × 3 ÷ 12 = 50|After the change, 6 × 3 ÷ 20 becomes 6 ÷ 3 × 20 = 40, which is correct.
+Which equation becomes correct when + and − are interchanged? Choose from: 13 − 14 + 18 = 10; 16 − 15 + 8 = 9; 19 + 17 − 4 = 5; 19 − 5 + 20 = 4|19 − 5 + 20 = 4|16 − 15 + 8 = 9|13 − 14 + 18 = 10|19 + 17 − 4 = 5|After the change, 19 − 5 + 20 becomes 19 + 5 − 20 = 4, which is correct.
+Which equation becomes correct when × and ÷ are interchanged? Choose from: 18 × 9 ÷ 14 = 28; 20 × 10 ÷ 15 = 32; 20 × 2 ÷ 18 = 182; 8 × 2 ÷ 4 = 15|18 × 9 ÷ 14 = 28|20 × 10 ÷ 15 = 32|20 × 2 ÷ 18 = 182|8 × 2 ÷ 4 = 15|After the change, 18 × 9 ÷ 14 becomes 18 ÷ 9 × 14 = 28, which is correct.
+Which equation becomes correct when ÷ and × are interchanged? Choose from: 10 × 2 ÷ 12 = 61; 10 × 2 ÷ 5 = 24; 16 × 2 ÷ 12 = 98; 18 × 9 ÷ 18 = 36|18 × 9 ÷ 18 = 36|10 × 2 ÷ 12 = 61|16 × 2 ÷ 12 = 98|10 × 2 ÷ 5 = 24|After the change, 18 × 9 ÷ 18 becomes 18 ÷ 9 × 18 = 36, which is correct.
+#Letters for Signs
+If Q stands for +, R stands for ×, T stands for ÷ and W stands for −, what is 15 R 2 Q 16 W 4?|42|43|52|44|Put in the signs and do × and ÷ first: 15 × 2 + 16 − 4 = 30 + 16 − 4 = 42.
+If P stands for ÷, S stands for −, T stands for + and W stands for ×, what is 12 W 4 T 19 S 10?|57|56|59|58|Put in the signs and do × and ÷ first: 12 × 4 + 19 − 10 = 48 + 19 − 10 = 57.
+If P stands for +, Q stands for −, R stands for ÷ and W stands for ×, what is 9 Q 5 P 10 W 6?|64|84|62|66|Put in the signs and do × and ÷ first: 9 − 5 + 10 × 6 = 9 − 5 + 60 = 64.
+If Q stands for +, R stands for ×, T stands for ÷ and W stands for −, what is 13 R 8 W 8 Q 4?|100|102|104|99|Put in the signs and do × and ÷ first: 13 × 8 − 8 + 4 = 104 − 8 + 4 = 100.
+If P stands for ×, R stands for ÷, T stands for + and W stands for −, what is 16 P 5 W 11 T 15?|84|88|94|83|Put in the signs and do × and ÷ first: 16 × 5 − 11 + 15 = 80 − 11 + 15 = 84.
+If Q stands for ÷, R stands for +, S stands for × and W stands for −, what is 18 R 9 S 6 W 6?|66|156|68|76|Put in the signs and do × and ÷ first: 18 + 9 × 6 − 6 = 18 + 54 − 6 = 66.
+If Q stands for ÷, R stands for −, T stands for + and W stands for ×, what is 11 T 17 W 9 R 10?|154|242|153|164|Put in the signs and do × and ÷ first: 11 + 17 × 9 − 10 = 11 + 153 − 10 = 154.
+If Q stands for +, R stands for ÷, S stands for − and T stands for ×, what is 7 T 5 S 15 Q 11?|31|35|33|41|Put in the signs and do × and ÷ first: 7 × 5 − 15 + 11 = 35 − 15 + 11 = 31.
+If P stands for ÷, Q stands for ×, R stands for − and T stands for +, what is 5 R 2 T 16 Q 3?|51|57|49|61|Put in the signs and do × and ÷ first: 5 − 2 + 16 × 3 = 5 − 2 + 48 = 51.
+#New Operations
+If a & b = 5a + 3b, find 6 & 12.|66|78|18|65|5 × 6 + 3 × 12 = 30 + 36 = 66.
+If a @ b = 4a + b, find 3 @ 8.|20|35|11|30|4 × 3 + 8 = 12 + 8 = 20.
+If a # b = 4a + 3b, find 5 # 8.|44|47|13|54|4 × 5 + 3 × 8 = 20 + 24 = 44.
+If a * b = 3a + 2b, find 12 * 8.|52|48|20|56|3 × 12 + 2 × 8 = 36 + 16 = 52.
+If a @ b = 4a + 2b, find 6 @ 2.|28|20|8|26|4 × 6 + 2 × 2 = 24 + 4 = 28.
+If a & b = 4a + 2b, find 6 & 12.|48|60|18|58|4 × 6 + 2 × 12 = 24 + 24 = 48.
+If a @ b = 3a + 4b, find 11 @ 2.|41|50|13|42|3 × 11 + 4 × 2 = 33 + 8 = 41.
+If a # b = 4a + 3b, find 5 # 7.|41|43|12|40|4 × 5 + 3 × 7 = 20 + 21 = 41.
+If a @ b = a² − b, what is 10 @ 14?|86|6|114|90|10² − 14 = 100 − 14 = 86.
+If a @ b = a² + b, what is 7 @ 9?|58|23|40|60|7² + 9 = 49 + 9 = 58.
+If a @ b = a² + b, what is 6 @ 9?|45|21|27|55|6² + 9 = 36 + 9 = 45.
+If a * b = a² + b, what is 9 * 17?|98|35|64|108|9² + 17 = 81 + 17 = 98.
+If a * b = a² − b, what is 7 * 8?|41|6|57|45|7² − 8 = 49 − 8 = 41.
+If a # b = a² + b, what is 4 # 20?|36|28|46|35|4² + 20 = 16 + 20 = 36.
+If a * b = a² + b, what is 11 * 10?|131|32|111|130|11² + 10 = 121 + 10 = 131.
+If a & b = a² + b, what is 3 & 4?|13|10|5|17|3² + 4 = 9 + 4 = 13.
+If a * b = a + b + 3, find (2 * 6) * 7.|21|11|22|20|First 2 * 6 = 2 + 6 + 3 = 11. Then 11 * 7 = 11 + 7 + 3 = 21.
+If a & b = a + b + 3, find (7 & 2) & 6.|21|12|20|22|First 7 & 2 = 7 + 2 + 3 = 12. Then 12 & 6 = 12 + 6 + 3 = 21.
+If a & b = 2 × a + b, find (2 & 7) & 5.|27|11|23|29|First 2 & 7 = 2 × 2 + 7 = 11. Then 11 & 5 = 2 × 11 + 5 = 27.
+If a * b = a × b − b, find (3 * 6) * 2.|22|12|20|23|First 3 * 6 = 3 × 6 − 6 = 12. Then 12 * 2 = 12 × 2 − 2 = 22.
+If a * b = a × b − 1, find (2 * 7) * 3.|38|13|39|48|First 2 * 7 = 2 × 7 − 1 = 13. Then 13 * 3 = 13 × 3 − 1 = 38.
+If a * b = a + b + 3, find (6 * 3) * 4.|19|12|18|17|First 6 * 3 = 6 + 3 + 3 = 12. Then 12 * 4 = 12 + 4 + 3 = 19.
+If a * b = a × b + 1, find (3 * 2) * 7.|50|7|46|48|First 3 * 2 = 3 × 2 + 1 = 7. Then 7 * 7 = 7 × 7 + 1 = 50.
+If a @ b = a × b − b, find (6 @ 5) @ 2.|48|25|40|58|First 6 @ 5 = 6 × 5 − 5 = 25. Then 25 @ 2 = 25 × 2 − 2 = 48.
+#Find the Rule
+The sign * follows a secret rule: 8 * 6 = 15 and 4 * 3 = 8. Find 4 * 6.|11|24|10|12|The rule is: add the numbers and then add 1. For 4 and 6 this gives 11.
+The sign * follows a secret rule: 3 * 9 = 13 and 7 * 8 = 16. Find 2 * 8.|11|16|10|12|The rule is: add the numbers and then add 1. For 2 and 8 this gives 11.
+The sign @ follows a secret rule: 3 @ 2 = 8 and 8 @ 7 = 58. Find 3 @ 5.|17|15|8|18|The rule is: multiply the numbers and add 2. For 3 and 5 this gives 17.
+The sign * follows a secret rule: 6 * 4 = 20 and 6 * 9 = 30. Find 5 * 3.|16|15|8|14|The rule is: add the numbers and double the result. For 5 and 3 this gives 16.
+The sign @ follows a secret rule: 2 @ 3 = 7 and 6 @ 8 = 20. Find 4 @ 5.|13|20|9|11|The rule is: double the first number and add the second. For 4 and 5 this gives 13.
+The sign # follows a secret rule: 7 # 6 = 41 and 3 # 9 = 26. Find 5 # 3.|14|15|8|16|The rule is: multiply the numbers and subtract 1. For 5 and 3 this gives 14.
+The sign * follows a secret rule: 6 * 3 = 19 and 7 * 3 = 22. Find 6 * 8.|49|48|14|53|The rule is: multiply the numbers and add 1. For 6 and 8 this gives 49.
+The sign * follows a secret rule: 5 * 4 = 22 and 9 * 2 = 20. Find 6 * 5.|32|30|11|33|The rule is: multiply the numbers and add 2. For 6 and 5 this gives 32.
+The sign & follows a secret rule: 2 & 7 = 53 and 8 & 5 = 89. Find 8 & 9.|145|72|17|144|The rule is: square both numbers and add. For 8 and 9 this gives 145.
+#Missing Signs
+Which sign makes this correct: 24 ? 2 = 48|×|+|−|÷|24 × 2 = 48, so the sign is ×.
+Which sign makes this correct: 30 ? 10 = 40|+|−|×|÷|30 + 10 = 40, so the sign is +.
+Which sign makes this correct: 17 ? 12 = 29|+|−|×|÷|17 + 12 = 29, so the sign is +.
+Which sign makes this correct: 84 ? 12 = 7|÷|+|−|×|84 ÷ 12 = 7, so the sign is ÷.
+Which sign makes this correct: 24 ? 12 = 2|÷|+|−|×|24 ÷ 12 = 2, so the sign is ÷.
+Which sign makes this correct: 60 ? 5 = 12|÷|+|−|×|60 ÷ 5 = 12, so the sign is ÷.
+Which sign makes this correct: 24 ? 8 = 192|×|+|−|÷|24 × 8 = 192, so the sign is ×.
+Which sign makes this correct: 14 ? 6 = 84|×|+|−|÷|14 × 6 = 84, so the sign is ×.
+Which sign makes this correct: 29 ? 10 = 39|+|−|×|÷|29 + 10 = 39, so the sign is +.
+Which two signs, in order, make this correct: 18 ? 9 ? 19 = 143|× and −|− and ×|− and +|× and +|18 × 9 − 19 = 143, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 2 ? 7 ? 5 = 19|× and +|+ and ×|× and ×|÷ and ÷|2 × 7 + 5 = 19, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 14 ? 10 ? 12 = 134|+ and ×|× and +|+ and −|÷ and ×|14 + 10 × 12 = 134, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 8 ? 8 ? 2 = 24|+ and ×|× and +|× and ÷|− and ×|8 + 8 × 2 = 24, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 9 ? 7 ? 16 = 121|+ and ×|× and +|+ and −|÷ and −|9 + 7 × 16 = 121, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 4 ? 17 ? 3 = 71|× and +|+ and ×|÷ and ×|+ and +|4 × 17 + 3 = 71, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 17 ? 5 ? 2 = 14|− and +|+ and −|÷ and ÷|÷ and −|17 − 5 + 2 = 14.
+Which two signs, in order, make this correct: 10 ? 2 ? 2 = 18|× and −|− and ×|− and +|÷ and ÷|10 × 2 − 2 = 18, doing × and ÷ before + and −.
+Which two signs, in order, make this correct: 10 ? 8 ? 16 = 96|× and +|+ and ×|÷ and ÷|− and +|10 × 8 + 16 = 96, doing × and ÷ before + and −.
+#Order of Operations
+Find the value: 17 − 9 + 3 × 14|50|154|48|60|Do × and ÷ before + and −. 17 − 9 + 3 × 14 = 17 − 9 + 42 = 50.
+Find the value: 19 − 5 + 4 × 8|46|144|56|45|Do × and ÷ before + and −. 19 − 5 + 4 × 8 = 19 − 5 + 32 = 46.
+Find the value: 13 − 18 ÷ 3 + 18|25|29|35|27|Do × and ÷ before + and −. 13 − 18 ÷ 3 + 18 = 13 − 6 + 18 = 25.
+Find the value: 16 + 4 × 7 − 18|26|122|36|27|Do × and ÷ before + and −. 16 + 4 × 7 − 18 = 16 + 28 − 18 = 26.
+Find the value: 20 − 18 + 4 × 18|74|108|72|84|Do × and ÷ before + and −. 20 − 18 + 4 × 18 = 20 − 18 + 72 = 74.
+Find the value: 8 + 10 × 9 − 11|87|151|89|88|Do × and ÷ before + and −. 8 + 10 × 9 − 11 = 8 + 90 − 11 = 87.
+Find the value: 14 + 18 ÷ 9 × 2|18|19|17|28|Do × and ÷ before + and −. 14 + 18 ÷ 9 × 2 = 14 + 4 = 18.
+Find the value: 11 − 6 + 8 ÷ 4|7|17|6|8|Do × and ÷ before + and −. 11 − 6 + 8 ÷ 4 = 11 − 6 + 2 = 7.
+Find the value: 17 + 8 × 6 − 9|56|141|57|60|Do × and ÷ before + and −. 17 + 8 × 6 − 9 = 17 + 48 − 9 = 56.
+#Counting in a Row
+How many times is 4 followed at once by 9 in this row? 5 5 7 8 7 5 6 6 4 9 7 7|1|2|None|3|4 is followed by 9 at place 9 from the left. The count is 1.
+How many times is 7 followed at once by 5 in this row? 8 4 7 5 7 5 4 5 7 5 8 9|3|4|2|5|7 is followed by 5 at places 3, 5 and 9 from the left. The count is 3.
+How many times is 4 followed at once by 5 in this row? 3 9 4 5 5 5 3 6 8 9 3 8 5 9|1|2|None|3|4 is followed by 5 at place 3 from the left. The count is 1.
+How many times is 9 followed at once by 5 in this row? 6 3 5 5 5 6 3 9 5 6 6 5|1|2|None|3|9 is followed by 5 at place 8 from the left. The count is 1.
+How many times is 5 followed at once by 7 in this row? 5 3 5 7 3 3 7 8 5 6 5 7 7 7 5|2|3|1|4|5 is followed by 7 at places 3 and 11 from the left. The count is 2.
+How many times is 5 followed at once by 7 in this row? 3 7 5 7 5 9 7 3 3 7 7 5 7 6|2|3|1|4|5 is followed by 7 at places 3 and 12 from the left. The count is 2.
+How many times is 7 followed at once by 5 in this row? 3 5 7 5 5 5 5 4 5 7 5 8 5 7 7|2|3|1|4|7 is followed by 5 at places 3 and 10 from the left. The count is 2.
+Look at this row: ○ □ △ + = % @ & *. Which sign is 3 places to the right of the 4th sign from the left end?|@|○|+|%|The 4th sign from the left is +. The sign 3 places to its right is @.
+Look at this row: # △ □ & % * = @ + ○ ☆. Which sign is 3 places to the left of the 5th sign from the right end?|&|○|=|%|The 5th sign from the right is =. The sign 3 places to its left is &.
+Look at this row: * ☆ □ & + ○ △ =. Which sign is 4 places to the right of the 3rd sign from the left end?|△|□|=|○|The 3rd sign from the left is □. The sign 4 places to its right is △.
+Look at this row: = * & ○ % + □ @ △ #. Which sign is 4 places to the right of the 4th sign from the left end?|@|○|△|*|The 4th sign from the left is ○. The sign 4 places to its right is @.
+Look at this row: = @ ☆ % □ & ○ # * + △. Which sign is 3 places to the right of the 5th sign from the left end?|#|@|□|*|The 5th sign from the left is □. The sign 3 places to its right is #.
+Look at this row: % * = □ # ☆ & + @. Which sign is 2 places to the right of the 2nd sign from the left end?|□|*|#|☆|The 2nd sign from the left is *. The sign 2 places to its right is □.
+Look at this row: & □ ☆ = + △ * % @. Which sign is 2 places to the left of the 3rd sign from the right end?|+|@|*|=|The 3rd sign from the right is *. The sign 2 places to its left is +.
+Look at this row: + % △ = ☆ @ # & ○. Which sign is 3 places to the right of the 3rd sign from the left end?|@|△|#|+|The 3rd sign from the left is △. The sign 3 places to its right is @.
+#Repeating Signs
+These signs repeat in the same order: □ ○ # △ □ ○ # △ ... Which sign is in the 43rd place?|#|□|△|○|The block has 4 signs. 43 ÷ 4 leaves remainder 3, so it is the 3rd sign of the block: #.
+These signs repeat in the same order: △ ☆ @ ○ # △ ☆ @ ○ # ... Which sign is in the 36th place?|△|@|○|#|The block has 5 signs. 36 ÷ 5 leaves remainder 1, so it is the 1st sign of the block: △.
+These signs repeat in the same order: @ △ □ # ○ @ △ □ # ○ ... Which sign is in the 44th place?|#|@|○|△|The block has 5 signs. 44 ÷ 5 leaves remainder 4, so it is the 4th sign of the block: #.
+These signs repeat in the same order: ○ △ & * ○ △ & * ... Which sign is in the 40th place?|*|△|○|&|The block has 4 signs. 40 ÷ 4 leaves remainder 0, so it is the last sign of the block: *.
+These signs repeat in the same order: ○ @ ☆ & ○ @ ☆ & ... Which sign is in the 43rd place?|☆|@|&|○|The block has 4 signs. 43 ÷ 4 leaves remainder 3, so it is the 3rd sign of the block: ☆.
+These signs repeat in the same order: ○ & □ * # ○ & □ * # ... Which sign is in the 15th place?|#|&|*|○|The block has 5 signs. 15 ÷ 5 leaves remainder 0, so it is the last sign of the block: #.
+These signs repeat in the same order: # @ □ △ # @ □ △ ... Which sign is in the 38th place?|@|□|#|△|The block has 4 signs. 38 ÷ 4 leaves remainder 2, so it is the 2nd sign of the block: @.
+#Signs as Numbers
+If ○ = 4 and □ = 8, what is ○ × ○ − □?|8|32|12|7|Put in the numbers: 4 × 4 − 8 = 8.
+If △ = 2 and ○ = 10, what is △ × ○ − ○?|10|20|12|9|Put in the numbers: 2 × 10 − 10 = 10.
+If □ = 6 and △ = 2, what is □ × △ + □?|18|12|8|16|Put in the numbers: 6 × 2 + 6 = 18.
+If □ = 4 and △ = 10, what is □ × △ − △?|30|40|14|29|Put in the numbers: 4 × 10 − 10 = 30.
+If □ = 8 and ☆ = 11, what is □ × ☆ + □?|96|88|19|106|Put in the numbers: 8 × 11 + 8 = 96.
+If □ = 5 and ○ = 8, what is □ × □ − ○?|17|40|13|15|Put in the numbers: 5 × 5 − 8 = 17.
+If ☆ = 3 and ○ = 4, what is ☆ × ○ − ☆?|9|12|7|10|Put in the numbers: 3 × 4 − 3 = 9.
+If △ = 10 and ○ = 2, what is △ × △ − ○?|98|20|12|99|Put in the numbers: 10 × 10 − 2 = 98.
+If ○ + ○ + ○ + ○ = 32 and ○ + ☆ = 10, what number is ☆?|2|8|10|6|○ = 32 ÷ 4 = 8. So ☆ = 10 − 8 = 2.
+If ○ + ○ + ○ + ○ = 56 and ○ + □ = 23, what number is □?|9|14|23|7|○ = 56 ÷ 4 = 14. So □ = 23 − 14 = 9.
+If □ + □ + □ = 27 and □ + △ = 23, what number is △?|14|9|23|15|□ = 27 ÷ 3 = 9. So △ = 23 − 9 = 14.
+If △ + △ + △ = 21 and △ + ○ = 9, what number is ○?|2|7|9|4|△ = 21 ÷ 3 = 7. So ○ = 9 − 7 = 2.
+If △ + △ + △ + △ = 24 and △ + □ = 19, what number is □?|13|6|19|17|△ = 24 ÷ 4 = 6. So □ = 19 − 6 = 13.
+If □ + □ + □ + □ = 60 and □ + ☆ = 26, what number is ☆?|11|15|26|13|□ = 60 ÷ 4 = 15. So ☆ = 26 − 15 = 11.
+If ○ + ○ = 16 and ○ + △ = 19, what number is △?|11|8|19|10|○ = 16 ÷ 2 = 8. So △ = 19 − 8 = 11.
+If ○ + ○ + ○ = 24 and ○ + ☆ = 15, what number is ☆?|7|8|15|6|○ = 24 ÷ 3 = 8. So ☆ = 15 − 8 = 7.
+#Comparing with Signs
+If # means is equal to, % means is greater than and & means is less than, which statement is true? 2 × 5 # 10; 4 × 4 # 17; 4 × 9 # 37; 7 × 6 # 44|2 × 5 # 10|7 × 6 # 44|4 × 4 # 17|4 × 9 # 37|2 × 5 = 10, and 10 is equal to 10. The other three are false.
+If # means is equal to, % means is greater than and @ means is less than, which statement is true? 4 × 7 % 51; 6 × 4 % 35; 6 × 6 # 36; 9 × 8 # 74|6 × 6 # 36|4 × 7 % 51|9 × 8 # 74|6 × 4 % 35|6 × 6 = 36, and 36 is equal to 36. The other three are false.
+If % means is equal to, & means is less than and @ means is greater than, which statement is true? 6 × 5 & 13; 7 × 3 & 42; 8 × 6 % 49; 9 × 5 % 46|7 × 3 & 42|8 × 6 % 49|6 × 5 & 13|9 × 5 % 46|7 × 3 = 21, and 21 is less than 42. The other three are false.
+If # means is greater than, % means is equal to and * means is less than, which statement is true? 2 × 4 % 9; 2 × 5 * 14; 3 × 9 # 42; 6 × 6 * 24|2 × 5 * 14|3 × 9 # 42|2 × 4 % 9|6 × 6 * 24|2 × 5 = 10, and 10 is less than 14. The other three are false.
+If % means is greater than, & means is equal to and * means is less than, which statement is true? 3 × 8 & 23; 5 × 2 & 12; 7 × 5 & 36; 8 × 5 % 35|8 × 5 % 35|5 × 2 & 12|3 × 8 & 23|7 × 5 & 36|8 × 5 = 40, and 40 is greater than 35. The other three are false.
+If # means is greater than, % means is equal to and @ means is less than, which statement is true? 3 × 5 # 33; 5 × 8 # 44; 7 × 4 % 28; 8 × 7 @ 27|7 × 4 % 28|3 × 5 # 33|8 × 7 @ 27|5 × 8 # 44|7 × 4 = 28, and 28 is equal to 28. The other three are false.
+If # means is less than, * means is greater than and @ means is equal to, which statement is true? 5 × 2 * 40; 5 × 5 @ 26; 9 × 4 * 37; 9 × 9 @ 81|9 × 9 @ 81|5 × 5 @ 26|5 × 2 * 40|9 × 4 * 37|9 × 9 = 81, and 81 is equal to 81. The other three are false.
+If % means is greater than, & means is less than and @ means is equal to, which statement is true? 4 × 4 & 11; 5 × 6 & 30; 8 × 6 @ 48; 9 × 6 % 59|8 × 6 @ 48|9 × 6 % 59|5 × 6 & 30|4 × 4 & 11|8 × 6 = 48, and 48 is equal to 48. The other three are false.
+If Q < P and P < S, which statement is surely true?|S is greater than Q|Q is greater than S|S is equal to Q|Q is greater than P|S > P and P > Q, so S > Q.
+If Q > T and T > R, which statement is surely true?|Q is greater than R|R is greater than Q|Q is equal to R|T is greater than Q|Q > T and T > R, so Q > R.
+If Q < R and R < U, which statement is surely true?|U is greater than Q|Q is greater than U|U is equal to Q|R is greater than U|U > R and R > Q, so U > Q.
+If U > T and T > S, which statement is surely true?|U is greater than S|S is greater than U|U is equal to S|T is greater than U|U > T and T > S, so U > S.
+If Q < W and W < V, which statement is surely true?|V is greater than Q|Q is greater than V|V is equal to Q|Q is greater than W|V > W and W > Q, so V > Q.
+If T > R and R > P, which statement is surely true?|T is greater than P|P is greater than T|T is equal to P|R is greater than T|T > R and R > P, so T > P.
+If V > T and T > P, which statement is surely true?|V is greater than P|P is greater than V|V is equal to P|T is greater than V|V > T and T > P, so V > P.
+#Changed Numbers
+Which two numbers must change places to make this correct: 11 + 4 − 7 = 14?|4 and 7|11 and 4|11 and 7|No change is needed|After changing 4 and 7: 11 + 7 − 4 = 14.
+Which two numbers must change places to make this correct: 9 − 2 × 29 = 11?|9 and 29|9 and 2|2 and 29|No change is needed|After changing 9 and 29: 29 − 2 × 9 = 11.
+Which two numbers must change places to make this correct: 2 − 21 × 4 = 13?|2 and 21|21 and 4|2 and 4|No change is needed|After changing 2 and 21: 21 − 2 × 4 = 13.
+Which two numbers must change places to make this correct: 12 ÷ 7 + 2 = 13?|7 and 2|12 and 7|12 and 2|No change is needed|After changing 7 and 2: 12 ÷ 2 + 7 = 13.
+Which two numbers must change places to make this correct: 22 ÷ 7 − 2 = 4?|7 and 2|22 and 7|22 and 2|No change is needed|After changing 7 and 2: 22 ÷ 2 − 7 = 4.
+Which two numbers must change places to make this correct: 3 + 12 ÷ 25 = 29?|3 and 25|3 and 12|12 and 25|No change is needed|After changing 3 and 25: 25 + 12 ÷ 3 = 29.
+Which two numbers must change places to make this correct: 2 ÷ 22 × 8 = 88?|2 and 22|22 and 8|2 and 8|No change is needed|After changing 2 and 22: 22 ÷ 2 × 8 = 88.
+Which two numbers must change places to make this correct: 6 × 4 − 2 = 8?|4 and 2|6 and 4|6 and 2|No change is needed|After changing 4 and 2: 6 × 2 − 4 = 8.

@@ -1,101 +1,90 @@
 import { useDeferredValue, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Bubbles } from '../components/Bits.jsx'
-import Icon from '../components/Icon.jsx'
-import { banks, num, totalQuestions } from '../lib/content.js'
+import { RowLink, Search } from '../components/Bits.jsx'
+import { banks, num, plural, totalQuestions } from '../lib/content.js'
+import { groupPapers } from '../lib/groups.js'
 import { bankTally, dayKey, streak, useStore } from '../lib/store.js'
 
-const topicIndex = banks.flatMap((b) =>
-  b.mock ? [] : b.sections.flatMap((s) =>
-    s.topics.map((t, i) => ({
-      bank: b, section: s, topic: t, i, hay: `${t.name} ${t.nameTe || ''}`.toLowerCase(),
-    })),
-  ),
-)
+const groups = groupPapers(banks)
+
+// Everything the search looks through: papers, their sections and their topics.
+const entry = (to, title, sub, count, te = '') => ({ to, title, sub, count, hay: `${title} ${te}`.toLowerCase() })
+const index = [
+  ...banks.map((b) => entry(`/paper/${b.id}`, b.title, 'Paper', b.count)),
+  ...banks.filter((b) => !b.mock).flatMap((b) => b.sections.flatMap((s) => {
+    const to = `/paper/${b.id}/practice?s=${s.id}`
+    return [
+      ...(b.sections.length > 1 ? [entry(to, s.name, b.title, s.count, s.nameTe)] : []),
+      ...s.topics.map((t, i) => entry(`${to}&t=${i}`, t.name, `${b.title} · ${s.name}`, t.count, t.nameTe)),
+    ]
+  })),
+]
 
 export default function Home() {
-  const answers = useStore((s) => s.answers)
   const days = useStore((s) => s.days)
-  const last = useStore((s) => s.last)
   const [text, setText] = useState('')
   const term = useDeferredValue(text).trim().toLowerCase()
-  const found = useMemo(
-    () => (term.length < 2 ? null : topicIndex.filter((t) => t.hay.includes(term))),
-    [term],
-  )
+  const found = useMemo(() => (term.length < 2 ? null : index.filter((t) => t.hay.includes(term))), [term])
   const today = days[dayKey()] || 0
   const run = streak(days)
 
   return (
     <>
-      <section className="hero">
-        <div>
-          <h1>Pick a paper. Start practising.</h1>
-          <p className="lead">
-            {num(totalQuestions)} questions in {banks.length} papers, with timed tests. Your answers stay on this device.
-          </p>
-        </div>
-        {(today > 0 || run > 0) && (
-          <dl className="today">
-            <div><dt>Answered today</dt><dd>{num(today)}</dd></div>
-            <div><dt>Days in a row</dt><dd>{run}</dd></div>
-          </dl>
-        )}
-      </section>
+      <div>
+        <h1>Choose a paper</h1>
+        <p className="lead">
+          {run > 0
+            ? `${today ? `${num(today)} answered today · ` : ''}${plural(run, 'day')} in a row`
+            : `${num(totalQuestions)} questions in ${plural(banks.length, 'paper')}`}
+        </p>
+      </div>
+      <Search label="Find a topic" value={text} onChange={setText} placeholder="Find a topic, such as Gupta" />
+      {found ? <Found list={found} /> : <Papers />}
+    </>
+  )
+}
 
-      <label className="search">
-        <Icon name="search" />
-        <span className="sr">Find a topic</span>
-        <input type="search" value={text} onChange={(e) => setText(e.target.value)}
-          placeholder="Find a topic, such as Gupta or Monsoon" />
-      </label>
+function Found({ list }) {
+  return (
+    <section>
+      <h2 className="h-sec" role="status">{list.length ? `${num(list.length)} found` : 'Nothing found'}</h2>
+      {list.length ? (
+        <ul className="rows">
+          {list.slice(0, 60).map((t) => <li key={t.to}><RowLink to={t.to} title={t.title} sub={t.sub} end={num(t.count)} /></li>)}
+        </ul>
+      ) : <p className="muted">Try a shorter or different word.</p>}
+      {list.length > 60 && <p className="muted note">Showing the first 60. Type more letters to narrow the list.</p>}
+    </section>
+  )
+}
 
-      {found ? (
+function Papers() {
+  const answers = useStore((s) => s.answers)
+  const last = useStore((s) => s.last)
+  const active = useStore((s) => s.active)
+  return (
+    <>
+      {(active || last) && (
         <section>
-          <h2 className="h-sec">
-            {found.length ? `${num(found.length)} ${found.length === 1 ? 'topic' : 'topics'} found` : 'No topic found'}
-          </h2>
-          {!found.length && <p className="muted">Try a shorter or different word.</p>}
-          <ul className="topics">
-            {found.slice(0, 60).map(({ bank, section, topic, i }) => (
-              <li key={`${bank.id}/${section.id}/${i}`}>
-                <Link to={`/paper/${bank.id}/practice?s=${section.id}&t=${i}`}>
-                  <span><b>{topic.name}</b><small>{bank.title} · {section.name}</small></span>
-                  <span className="n">{topic.count}</span>
-                </Link>
+          <h2 className="h-sec">Continue</h2>
+          <ul className="rows continue">
+            {active && <li><RowLink to="/test" title={active.title} sub="Test still open" end="Resume" /></li>}
+            {last && <li><RowLink to={last.path} title={last.bank} sub={last.label} /></li>}
+          </ul>
+        </section>
+      )}
+      {groups.map(({ title, papers }) => (
+        <section key={title}>
+          <h2 className="h-sec">{title}</h2>
+          <ul className="rows">
+            {papers.map(({ bank, line }) => (
+              <li key={bank.id}>
+                <RowLink to={`/paper/${bank.id}`} title={bank.title} sub={line} end={num(bank.count)}
+                  done={bankTally(answers[bank.id]).done} total={bank.count} />
               </li>
             ))}
           </ul>
-          {found.length > 60 && <p className="muted">Showing the first 60. Type more letters to narrow the list.</p>}
         </section>
-      ) : (
-        <>
-          {last && (
-            <Link className="continue" to={last.path}>
-              <span><small>Continue where you stopped</small><b>{last.bank}</b>{last.label}</span>
-              <Icon name="next" />
-            </Link>
-          )}
-          <ul className="cards">
-            {banks.map((b) => {
-              const t = bankTally(answers[b.id])
-              return (
-                <li key={b.id}>
-                  <Link className="card" to={`/paper/${b.id}`}>
-                    <span className="card-tag">{b.tag}{b.bilingual && <em>English + తెలుగు</em>}</span>
-                    <h2>{b.title}</h2>
-                    <p>{b.blurb}</p>
-                    <span className="card-foot">
-                      <Bubbles value={t.done} total={b.count} />
-                      <span>{t.done ? `${num(t.done)} of ${num(b.count)} done` : `${num(b.count)} questions`}</span>
-                    </span>
-                  </Link>
-                </li>
-              )
-            })}
-          </ul>
-        </>
-      )}
+      ))}
     </>
   )
 }

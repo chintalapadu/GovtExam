@@ -40,18 +40,23 @@ export default function Question({ q, label, meta, lang, chosen, reveal, onChoos
       <div className="q-text"><Text en={q.q} te={q.qt} lang={lang} math={q.m} /></div>
       <ul className="opts">
         {q.o.map((o, i) => {
-          let cls = 'opt'
-          let mark = ''
-          if (reveal && i === q.a) { cls += ' right'; mark = 'Right answer' }
-          else if (reveal && i === chosen) { cls += ' wrong'; mark = 'Your answer' }
-          else if (!reveal && i === chosen) cls += ' picked'
+          const right = reveal && i === q.a
+          const wrong = reveal && !right && i === chosen
+          const cls = `opt${right ? ' right' : wrong ? ' wrong' : !reveal && i === chosen ? ' picked' : ''}`
+          const mark = right ? (i === chosen ? 'Your answer, correct' : 'Correct answer') : wrong ? 'Your answer, wrong' : ''
+          const inside = (
+            <>
+              <span className="bub">{LETTERS[i]}</span>
+              <span className="opt-t"><Text en={o} te={q.ot?.[i]} lang={lang} math={q.m} /></span>
+              {mark && <span className="opt-mark"><Icon name={right ? 'tick' : 'close'} /> {mark}</span>}
+            </>
+          )
           return (
             <li key={i}>
-              <button className={cls} aria-pressed={chosen === i} disabled={reveal || !onChoose} onClick={() => onChoose(i)}>
-                <span className="bub">{LETTERS[i]}</span>
-                <span className="opt-t"><Text en={o} te={q.ot?.[i]} lang={lang} math={q.m} /></span>
-                {mark && <span className="opt-mark">{mark}</span>}
-              </button>
+              {/* An answered option stays focusable, so the keyboard does not lose its place. */}
+              {onChoose
+                ? <button className={cls} aria-pressed={chosen === i} aria-disabled={reveal} onClick={() => reveal || onChoose(i)}>{inside}</button>
+                : <div className={cls}>{inside}</div>}
             </li>
           )
         })}

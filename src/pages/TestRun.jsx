@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { Confirm, Empty, LangSwitch, LoadError, Loading } from '../components/Bits.jsx'
 import Icon from '../components/Icon.jsx'
 import Question from '../components/Question.jsx'
-import { findBank, findSection, useQuestions } from '../lib/content.js'
+import { findBank, findSection, partName, useQuestions } from '../lib/content.js'
 import { clock, submitTest } from '../lib/tests.js'
 import { getState, setActive, useStore } from '../lib/store.js'
 
@@ -17,7 +17,7 @@ export default function TestRun() {
   const leaving = useRef(false)
   if (!active) {
     if (leaving.current) return null // on the way to the result page
-    return <Empty title="No test is open" action={<Link className="btn" to="/">Pick a paper</Link>}>Open a paper to start one.</Empty>
+    return <Empty title="No test is open" action={<Link className="btn" to="/">Choose a paper</Link>}>Open a paper to start one.</Empty>
   }
   return <Runner key={active.id} t={active} leaving={leaving} />
 }
@@ -100,8 +100,9 @@ function Runner({ t, leaving }) {
   }, [])
 
   useEffect(() => {
-    if (!ready || t.paused || ask) return
+    if (!ready || t.paused) return
     const onKey = (e) => {
+      if (document.querySelector('dialog[open]')) return
       if (e.target.closest?.('input, select, textarea') || e.ctrlKey || e.metaKey || e.altKey) return
       const i = ['1', '2', '3', '4'].indexOf(e.key)
       const j = ['a', 'b', 'c', 'd'].indexOf(e.key.toLowerCase())
@@ -111,13 +112,19 @@ function Runner({ t, leaving }) {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [ready, t.paused, t.at, ask, choose, go])
+  }, [ready, t.paused, t.at, choose, go])
+
+  const drop = () => {
+    leaving.current = true
+    navigate(`/paper/${bank.id}`, { replace: true })
+    setActive(null)
+  }
 
   if (error) return <LoadError retry={retry} />
   if (outdated) {
     return (
       <Empty title="This test is out of date"
-        action={<button className="btn" onClick={() => { leaving.current = true; navigate(`/paper/${bank.id}`, { replace: true }); setActive(null) }}>Delete it and start again</button>}>
+        action={<button className="btn" onClick={drop}>Delete it and start again</button>}>
         Some of its questions have since been replaced.
       </Empty>
     )
@@ -128,7 +135,7 @@ function Runner({ t, leaving }) {
   const q = questions.find((x) => x.s === secId && x.i === qId)
   const answered = Object.keys(t.answers).length
   const blank = t.items.length - answered
-  const meta = bank.mock ? `${bank.mock.partLabel || 'Part'} ${q.k}: ${bank.mock.parts[q.k]}` : findSection(bank, secId).topics[q.t].name
+  const meta = bank.mock ? partName(bank, q) : findSection(bank, secId).topics[q.t].name
   const mark = () => {
     const marked = { ...t.marked }
     if (marked[t.at]) delete marked[t.at]
@@ -137,14 +144,14 @@ function Runner({ t, leaving }) {
   }
 
   return (
-    <div className="runner">
+    <div>
       <div className="run-bar">
-        <div className="run-title"><b>{t.title}</b><small>{answered} of {t.items.length} answered</small></div>
+        <div className="run-title"><h1>{t.title}</h1><small>{answered} of {t.items.length} answered</small></div>
         <button className={`timer${left < 60 ? ' low' : ''}`} onClick={() => patch({ paused: !t.paused, left: leftRef.current })}
-          aria-label={t.paused ? 'Resume the clock' : 'Pause the clock'}>
+          aria-label={`${clock(left)} left. ${t.paused ? 'Resume' : 'Pause'} the clock`}>
           <Icon name={t.paused ? 'play' : 'pause'} /> {clock(left)}
         </button>
-        <button className="btn small" onClick={() => setAsk('submit')}>Submit</button>
+        <button className="btn small ghost" onClick={() => setAsk('submit')}>Submit</button>
         <span className="run-line" style={{ width: `${(answered / t.items.length) * 100}%` }} />
       </div>
       {failed && <p className="no" role="alert">The test could not be submitted. Check your internet connection and press Submit again.</p>}
@@ -187,7 +194,7 @@ function Runner({ t, leaving }) {
             </div>
             <ul className="legend">
               <li><i className="done" />Answered</li>
-              <li><i className="seen" />Skipped</li>
+              <li><i className="seen" />Seen, no answer</li>
               <li><i className="mark" />Marked</li>
             </ul>
             <button className="link danger" onClick={() => setAsk('quit')}>Delete this test</button>
@@ -201,8 +208,7 @@ function Runner({ t, leaving }) {
         </Confirm>
       )}
       {ask === 'quit' && (
-        <Confirm title="Delete this test?" yes="Delete test" danger onNo={() => setAsk(null)}
-          onYes={() => { leaving.current = true; navigate(`/paper/${bank.id}`, { replace: true }); setActive(null) }}>
+        <Confirm title="Delete this test?" yes="Delete test" danger onNo={() => setAsk(null)} onYes={drop}>
           Your answers in this test will be lost.
         </Confirm>
       )}

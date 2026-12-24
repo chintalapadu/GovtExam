@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
-import { Crumb, Empty, LangSwitch, LoadError, Loading } from '../components/Bits.jsx'
+import { Crumb, Empty, LangSwitch, LoadError, Loading, NoPaper } from '../components/Bits.jsx'
 import Icon from '../components/Icon.jsx'
 import Question, { LETTERS } from '../components/Question.jsx'
-import { findBank, findSection, num, useQuestions } from '../lib/content.js'
+import { findBank, findSection, num, plural, useQuestions } from '../lib/content.js'
 import { choiceOf, clearAnswer, getState, isRight, recordAnswers, setLast, toggleSaved, useStore } from '../lib/store.js'
 
 const PER_PAGE = 20
@@ -18,8 +18,7 @@ const NONE = {
 export default function Practice() {
   const { bankId } = useParams()
   const bank = findBank(bankId)
-  if (!bank) return <Empty title="Paper not found" action={<Link className="btn" to="/">Go to papers</Link>} />
-  return <Inner key={bankId} bank={bank} />
+  return bank ? <Inner key={bankId} bank={bank} /> : <NoPaper />
 }
 
 function Inner({ bank }) {
@@ -33,9 +32,10 @@ function Inner({ bank }) {
   const to = +params.get('to') || 0
   const query = params.get('q') || ''
   const term = query.trim().toLowerCase()
-  const [text, setText] = useState(query)
+  const [open, setOpen] = useState(false)
   const [round, setRound] = useState(0)
   const lang = useStore((s) => s.prefs.lang)
+  const isNew = useStore((s) => !Object.keys(s.days).length)
 
   // Mistakes and saved only need the sections that hold some.
   const ids = useMemo(() => {
@@ -81,7 +81,7 @@ function Inner({ bank }) {
     const next = new URLSearchParams(params)
     if (!('page' in patch)) next.delete('page')
     for (const [k, v] of Object.entries(patch)) {
-      if (v === '' || v === 'all') next.delete(k)
+      if (v === '' || (k === 'mode' && v === 'all')) next.delete(k)
       else next.set(k, v)
     }
     setParams(next, { replace: true })
@@ -90,19 +90,19 @@ function Inner({ bank }) {
     change({ page: p === 1 ? '' : p })
     window.scrollTo(0, 0)
   }
-  const showAll = () => {
-    setText('')
-    change({ mode: '', q: '', type: '', from: '', to: '' })
-  }
+  const parts = bank.mock ? Object.entries(bank.mock.parts).map(([k, v]) => [k, `${k}: ${v}`]) : bank.types?.map((t) => [t, t])
+  const partLabel = bank.mock ? bank.mock.partLabel || 'Part' : 'Question type'
 
-  // Search shortly after typing stops.
-  const changeRef = useRef(change)
-  useEffect(() => { changeRef.current = change })
-  useEffect(() => {
-    if (text === query) return
-    const timer = setTimeout(() => changeRef.current({ q: text }), 250)
-    return () => clearTimeout(timer)
-  }, [text, query])
+  // Active filters: [name, what removing it changes]
+  const chips = [
+    section && [section.name, { s: '', t: '' }],
+    topic !== null && [section.topics[topic].name, { t: '' }],
+    mode !== 'all' && [MODES[mode], { mode: '' }],
+    type && [bank.mock ? `${partLabel} ${type}` : type, { type: '' }],
+    bank.hasPages && (from || to) && [pageRange(from, to), { from: '', to: '' }],
+    query && [`“${query}”`, { q: '' }],
+  ].filter(Boolean)
+  const clearAll = () => change({ s: '', t: '', mode: '', type: '', from: '', to: '', q: '' })
 
   const place = topic !== null ? section.topics[topic].name : section ? section.name : MODES[mode]
   useEffect(() => {
@@ -115,49 +115,37 @@ function Inner({ bank }) {
   return (
     <>
       <Crumb to={`/paper/${bank.id}`}>{bank.title}</Crumb>
-      <div className="page-head">
-        <h1>{place}</h1>
+      <h1 className="h-small">{place}</h1>
+
+      <div className="toolbar">
+        <button className={`btn small ghost${open ? ' on' : ''}`} aria-expanded={open} aria-controls="filters" onClick={() => setOpen(!open)}>
+          <Icon name="filter" /> Filters{chips.length > 0 && <span className="badge">{chips.length}<span className="sr"> active</span></span>}
+        </button>
         {bank.bilingual && <LangSwitch />}
+        {chips.length > 0 && (
+          <ul className="chips" aria-label="Active filters">
+            {chips.map(([name, patch], i) => (
+              <li key={i}>
+                <button className="chip" aria-label={`Remove filter: ${name}`} onClick={() => change(patch)}>
+                  <span>{name}</span><Icon name="close" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
 
-      <div className="filters">
+      <div id="filters" className="panel filters" hidden={!open}>
         {bank.sections.length > 1 && (
-          <label><span>{bank.sectionLabel}</span>
-            <select value={section?.id || ''} onChange={(e) => change({ s: e.target.value, t: '' })}>
-              <option value="">All</option>
-              {bank.sections.map((s) => <option key={s.id} value={s.id}>{s.name} ({num(s.count)})</option>)}
-            </select>
-          </label>
+          <Select label={bank.sectionLabel} value={section?.id || ''} onPick={(s) => change({ s, t: '' })}
+            options={bank.sections.map((s) => [s.id, `${s.name} (${num(s.count)})`])} />
         )}
         {section && section.topics.length > 1 && (
-          <label><span>Topic</span>
-            <select value={topic ?? ''} onChange={(e) => change({ t: e.target.value })}>
-              <option value="">All</option>
-              {section.topics.map((t, i) => <option key={i} value={i}>{t.name} ({t.count})</option>)}
-            </select>
-          </label>
+          <Select label="Topic" value={topic ?? ''} onPick={(t) => change({ t })}
+            options={section.topics.map((t, i) => [i, `${t.name} (${t.count})`])} />
         )}
-        <label><span>Show</span>
-          <select value={mode} onChange={(e) => change({ mode: e.target.value })}>
-            {Object.entries(MODES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-          </select>
-        </label>
-        {bank.types && (
-          <label><span>Question type</span>
-            <select value={type} onChange={(e) => change({ type: e.target.value })}>
-              <option value="">All</option>
-              {bank.types.map((t) => <option key={t}>{t}</option>)}
-            </select>
-          </label>
-        )}
-        {bank.mock && (
-          <label><span>{bank.mock.partLabel || 'Part'}</span>
-            <select value={type} onChange={(e) => change({ type: e.target.value })}>
-              <option value="">All</option>
-              {Object.entries(bank.mock.parts).map(([k, v]) => <option key={k} value={k}>{k}: {v}</option>)}
-            </select>
-          </label>
-        )}
+        <Select label="Show" value={mode} onPick={(m) => change({ mode: m })} options={Object.entries(MODES)} all={false} />
+        {parts && <Select label={partLabel} value={type} onPick={(t) => change({ type: t })} options={parts} />}
         {bank.hasPages && (
           <fieldset>
             <legend>Book pages</legend>
@@ -169,20 +157,22 @@ function Inner({ bank }) {
             </div>
           </fieldset>
         )}
-        <label className="grow"><span>Search</span>
-          <input type="search" value={text} placeholder="Words in the question or options"
-            onChange={(e) => setText(e.target.value)} />
-        </label>
+        <WordSearch value={query} onSearch={(q) => change({ q })} />
+        <div className="actions">
+          <button className="btn small" onClick={() => setOpen(false)}>Show questions</button>
+          {chips.length > 0 && <button className="link" onClick={clearAll}>Clear all</button>}
+        </div>
       </div>
 
       {error ? <LoadError retry={retry} /> : !list ? <Loading /> : !list.length ? (
-        <Empty title={NONE[mode]} action={<button className="btn" onClick={showAll}>Show all questions</button>}>
+        <Empty title={NONE[mode]} action={<button className="btn" onClick={clearAll}>Clear filters</button>}>
           {from > to && to > 0 ? 'The “from” page is after the “to” page.' : 'Change the filters to see more.'}
         </Empty>
       ) : (
         <>
-          <p className="muted" aria-live="polite">
-            {num(start + 1)} to {num(start + shown.length)} of {num(list.length)} questions. Tap an option to check it.
+          <p className="muted count" aria-live="polite">
+            {pages > 1 ? `${num(start + 1)}–${num(start + shown.length)} of ${num(list.length)} questions` : plural(list.length, 'question')}
+            {isNew && '. Tap an option to check it.'}
           </p>
           {shown.map((q, n) => (
             <PracticeCard key={`${q.s}/${q.i}/${mode}/${round}`} bank={bank} q={q} lang={lang} no={start + n + 1}
@@ -207,6 +197,44 @@ function Inner({ bank }) {
   )
 }
 
+const pageRange = (from, to) => (!to ? `From page ${from}` : !from ? `Up to page ${to}` : `Pages ${from} to ${to}`)
+
+function Select({ label, value, options, onPick, all = true }) {
+  return (
+    <label><span>{label}</span>
+      <select value={value} onChange={(e) => onPick(e.target.value)}>
+        {all && <option value="">All</option>}
+        {options.map(([v, text]) => <option key={v} value={v}>{text}</option>)}
+      </select>
+    </label>
+  )
+}
+
+/** Searches shortly after typing stops. */
+function WordSearch({ value, onSearch }) {
+  const [text, setText] = useState(value)
+  const [known, setKnown] = useState(value)
+  if (known !== value) { // changed from outside, such as by removing its chip
+    setKnown(value)
+    setText(value)
+  }
+  const search = useRef(onSearch)
+  useEffect(() => { search.current = onSearch })
+  const timer = useRef(0)
+  useEffect(() => () => clearTimeout(timer.current), [])
+  return (
+    <label className="grow"><span>Words</span>
+      <input type="search" value={text} placeholder="In the question or options"
+        onChange={(e) => {
+          const next = e.target.value
+          setText(next)
+          clearTimeout(timer.current)
+          timer.current = setTimeout(() => search.current(next), 250)
+        }} />
+    </label>
+  )
+}
+
 function PracticeCard({ bank, q, no, lang, redo, showSection, showTopic }) {
   const stored = useStore((s) => s.answers[bank.id]?.[q.s]?.[q.i])
   const saved = useStore((s) => s.saved[bank.id]?.[q.s]?.[q.i])
@@ -215,7 +243,7 @@ function PracticeCard({ bank, q, no, lang, redo, showSection, showTopic }) {
   const chosen = hidden ? undefined : choiceOf(stored)
   const done = chosen !== undefined
   const sec = findSection(bank, q.s)
-  const meta = [showSection && sec.name, showTopic && sec.topics[q.t].name, q.p && `pages ${q.p}`]
+  const meta = [showSection && sec.name, showTopic && sec.topics[q.t].name, q.p && `Pages ${q.p}`]
     .filter(Boolean).join(' · ')
 
   const choose = (choice) => {
@@ -230,7 +258,7 @@ function PracticeCard({ bank, q, no, lang, redo, showSection, showTopic }) {
       {done && (
         <div className="verdict">
           <span role="status" className={chosen === q.a ? 'ok' : 'no'}>
-            {chosen === q.a ? 'Correct' : `Wrong. The answer is ${LETTERS[q.a]}.`}
+            {chosen === q.a ? 'Correct.' : `Wrong. The answer is ${LETTERS[q.a]}.`}
           </span>
           <button className="link" onClick={again}>Try again</button>
         </div>
