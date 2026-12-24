@@ -164,7 +164,7 @@ function Runner({ t, leaving }) {
         <div className="run-grid">
           <div>
             {bank.bilingual && <LangSwitch />}
-            <Question q={q} label={`Q${t.at + 1}`} meta={meta} lang={lang} chosen={t.answers[t.at]} onChoose={(i) => choose(t.at, i)} />
+            <Question q={q} label={`Q${t.at + 1}`} meta={meta} level={false} lang={lang} chosen={t.answers[t.at]} onChoose={(i) => choose(t.at, i)} />
             <div className="run-nav">
               <button className="btn ghost" disabled={t.at === 0} onClick={() => go(t.at - 1)}>Previous</button>
               <button className={`btn ghost${t.marked[t.at] ? ' marked' : ''}`} aria-pressed={!!t.marked[t.at]} onClick={mark}>

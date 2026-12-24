@@ -3,7 +3,7 @@ import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { Crumb, Empty, LangSwitch, LoadError, Loading, NoPaper } from '../components/Bits.jsx'
 import Icon from '../components/Icon.jsx'
 import Question, { LETTERS } from '../components/Question.jsx'
-import { findBank, findSection, num, plural, useQuestions } from '../lib/content.js'
+import { findBank, findSection, LEVELS, levelCounts, num, plural, usePage } from '../lib/content.js'
 import { choiceOf, clearAnswer, getState, isRight, recordAnswers, setLast, toggleSaved, useStore } from '../lib/store.js'
 
 const PER_PAGE = 20
@@ -28,6 +28,8 @@ function Inner({ bank }) {
   const topic = section && params.get('t') !== null && section.topics[+params.get('t')] ? +params.get('t') : null
   const mode = MODES[params.get('mode')] ? params.get('mode') : 'all'
   const type = params.get('type') || ''
+  const mixed = levelCounts(bank)
+  const level = mixed && LEVELS[+params.get('level') - 1] ? +params.get('level') : 0
   const from = +params.get('from') || 0
   const to = +params.get('to') || 0
   const query = params.get('q') || ''
@@ -37,45 +39,46 @@ function Inner({ bank }) {
   const lang = useStore((s) => s.prefs.lang)
   const isNew = useStore((s) => !Object.keys(s.days).length)
 
-  // Mistakes and saved only need the sections that hold some.
-  const ids = useMemo(() => {
-    if (section) return [section.id]
-    const s = getState()
-    const source = mode === 'wrong' ? s.answers[bank.id] || {} : mode === 'saved' ? s.saved[bank.id] || {} : null
-    return bank.sections.map((x) => x.id).filter((id) => !source || (source[id] && Object.keys(source[id]).length))
-  }, [bank, section, mode])
-  const { questions, error, retry } = useQuestions(bank.id, ids)
-
   // The list is fixed until the filters change, so questions do not jump away once answered.
-  const list = useMemo(() => {
-    void round // pressing "Refresh list" rebuilds it
-    if (!questions) return null
+  const now = useMemo(() => {
+    void [section, topic, type, from, to, mode, level, term, round] // pressing "Refresh list" changes round
     const s = getState()
-    const ans = s.answers[bank.id] || {}
-    const sav = s.saved[bank.id] || {}
-    return questions.filter((q) => {
-      if (topic !== null && q.t !== topic) return false
-      if (type && q.k !== type) return false
-      if (bank.hasPages && (from || to)) {
-        const [a, b = a] = q.p.split('-').map(Number)
-        if ((from && b < from) || (to && a > to)) return false
-      }
-      const v = ans[q.s]?.[q.i]
-      if (mode === 'new' && v !== undefined) return false
-      if (mode === 'wrong' && (v === undefined || isRight(v))) return false
-      if (mode === 'saved' && !sav[q.s]?.[q.i]) return false
-      if (term) {
-        const hay = [q.q, q.qt, ...q.o, ...(q.ot || [])].join(' ').toLowerCase()
-        if (!hay.includes(term)) return false
-      }
-      return true
-    })
-  }, [questions, bank, topic, type, from, to, mode, term, round])
+    return { answers: s.answers[bank.id] || {}, saved: s.saved[bank.id] || {} }
+  }, [bank, section, topic, type, from, to, mode, level, term, round])
 
-  const pages = Math.max(1, Math.ceil((list?.length || 0) / PER_PAGE))
-  const page = Math.min(pages, Math.max(1, +params.get('page') || 1))
-  const start = (page - 1) * PER_PAGE
-  const shown = list?.slice(start, start + PER_PAGE)
+  const wanted = +params.get('page') || 1
+  const options = useMemo(() => {
+    const some = (list) => list && Object.keys(list).length > 0
+    const source = mode === 'wrong' ? now.answers : mode === 'saved' ? now.saved : null
+    return {
+      // Mistakes and saved only need the sections that hold some.
+      ids: section ? [section.id] : bank.sections.map((x) => x.id).filter((id) => !source || some(source[id])),
+      sizeOf: (id) => {
+        if (topic !== null || type || from || to || term || source) return undefined
+        if (mode === 'new' && some(now.answers[id])) return undefined
+        const s = findSection(bank, id)
+        return level ? s.levels[level - 1] : s.count
+      },
+      keep: (q) => {
+        if (topic !== null && q.t !== topic) return false
+        if (type && q.k !== type) return false
+        if (level && q.d !== level) return false
+        if (bank.hasPages && (from || to)) {
+          const [a, b = a] = q.p.split('-').map(Number)
+          if ((from && b < from) || (to && a > to)) return false
+        }
+        const v = now.answers[q.s]?.[q.i]
+        if (mode === 'new' && v !== undefined) return false
+        if (mode === 'wrong' && (v === undefined || isRight(v))) return false
+        if (mode === 'saved' && !now.saved[q.s]?.[q.i]) return false
+        return !term || [q.q, q.qt, ...q.o, ...(q.ot || [])].join(' ').toLowerCase().includes(term)
+      },
+      page: wanted,
+      perPage: PER_PAGE,
+    }
+  }, [bank, section, topic, type, from, to, mode, level, term, now, wanted])
+  const { list, busy, error, retry } = usePage(bank.id, options)
+  const page = list?.page || wanted
 
   const change = (patch) => {
     const next = new URLSearchParams(params)
@@ -98,11 +101,12 @@ function Inner({ bank }) {
     section && [section.name, { s: '', t: '' }],
     topic !== null && [section.topics[topic].name, { t: '' }],
     mode !== 'all' && [MODES[mode], { mode: '' }],
+    level > 0 && [LEVELS[level - 1], { level: '' }],
     type && [bank.mock ? `${partLabel} ${type}` : type, { type: '' }],
     bank.hasPages && (from || to) && [pageRange(from, to), { from: '', to: '' }],
     query && [`“${query}”`, { q: '' }],
   ].filter(Boolean)
-  const clearAll = () => change({ s: '', t: '', mode: '', type: '', from: '', to: '', q: '' })
+  const clearAll = () => change({ s: '', t: '', mode: '', level: '', type: '', from: '', to: '', q: '' })
 
   const place = topic !== null ? section.topics[topic].name : section ? section.name : MODES[mode]
   useEffect(() => {
@@ -145,6 +149,7 @@ function Inner({ bank }) {
             options={section.topics.map((t, i) => [i, `${t.name} (${t.count})`])} />
         )}
         <Select label="Show" value={mode} onPick={(m) => change({ mode: m })} options={Object.entries(MODES)} all={false} />
+        {mixed && <Select label="Level" value={level || ''} onPick={(v) => change({ level: v })} options={LEVELS.map((name, i) => [i + 1, name])} />}
         {parts && <Select label={partLabel} value={type} onPick={(t) => change({ type: t })} options={parts} />}
         {bank.hasPages && (
           <fieldset>
@@ -164,34 +169,40 @@ function Inner({ bank }) {
         </div>
       </div>
 
-      {error ? <LoadError retry={retry} /> : !list ? <Loading /> : !list.length ? (
+      {error ? <LoadError retry={retry} /> : !list ? <Loading /> : !list.total && !busy ? (
         <Empty title={NONE[mode]} action={<button className="btn" onClick={clearAll}>Clear filters</button>}>
           {from > to && to > 0 ? 'The “from” page is after the “to” page.' : 'Change the filters to see more.'}
         </Empty>
       ) : (
-        <>
+        <div className={`list${busy ? ' busy' : ''}`} aria-busy={busy}>
           <p className="muted count" aria-live="polite">
-            {pages > 1 ? `${num(start + 1)}–${num(start + shown.length)} of ${num(list.length)} questions` : plural(list.length, 'question')}
+            {list.pages > 1
+              ? `${num(list.start + 1)}–${num(list.start + list.shown.length)} of ${num(list.total)} questions`
+              : plural(list.total, 'question')}
             {isNew && '. Tap an option to check it.'}
           </p>
-          {shown.map((q, n) => (
-            <PracticeCard key={`${q.s}/${q.i}/${mode}/${round}`} bank={bank} q={q} lang={lang} no={start + n + 1}
+          {list.shown.map((q, n) => (
+            <PracticeCard key={`${q.s}/${q.i}/${mode}/${round}`} bank={bank} q={q} lang={lang} no={list.start + n + 1}
               redo={mode === 'wrong'} showSection={!section} showTopic={topic === null} />
           ))}
           <div className="pager">
-            <button className="btn ghost" disabled={page === 1} onClick={() => turn(page - 1)}>Previous</button>
-            <label>Page
-              <select value={page} onChange={(e) => turn(+e.target.value)}>
-                {Array.from({ length: pages }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
-              </select> of {num(pages)}
-            </label>
-            {page < pages
+            {list.pages > 1 && (
+              <>
+                <button className="btn ghost" disabled={page === 1} onClick={() => turn(page - 1)}>Previous</button>
+                <label>Page
+                  <select value={page} onChange={(e) => turn(+e.target.value)}>
+                    {Array.from({ length: list.pages }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
+                  </select> of {num(list.pages)}
+                </label>
+              </>
+            )}
+            {page < list.pages
               ? <button className="btn" onClick={() => turn(page + 1)}>Next</button>
               : mode === 'new' || mode === 'wrong'
                 ? <button className="btn" onClick={() => { setRound(round + 1); turn(1) }}><Icon name="redo" /> Refresh list</button>
                 : <Link className="btn" to={`/paper/${bank.id}`}>Finish</Link>}
           </div>
-        </>
+        </div>
       )}
     </>
   )

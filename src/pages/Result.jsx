@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Crumb, Empty, LangSwitch, LoadError, Loading, Switch } from '../components/Bits.jsx'
 import Question from '../components/Question.jsx'
-import { findBank, findSection, partName, useQuestions } from '../lib/content.js'
+import { findBank, findSection, LEVELS, levelCounts, partName, useQuestions } from '../lib/content.js'
 import { clock, points } from '../lib/tests.js'
 import { percent, toggleSaved, useStore } from '../lib/store.js'
 
@@ -19,6 +19,31 @@ export default function Result() {
   return <Inner key={test.id} test={test} />
 }
 
+/** [[name, { right, total }]] for each value of nameOf. */
+function scores(rows, nameOf) {
+  const groups = new Map()
+  for (const r of rows) {
+    const g = groups.get(nameOf(r.q)) || { right: 0, total: 0 }
+    g.total++
+    if (r.state === 'right') g.right++
+    groups.set(nameOf(r.q), g)
+  }
+  return [...groups]
+}
+
+function Bars({ list }) {
+  return (
+    <ul className="bars">
+      {list.map(([name, g]) => (
+        <li key={name}>
+          <span>{name}</span><b>{g.right} / {g.total}</b>
+          <i><em style={{ width: `${(g.right / g.total) * 100}%` }} /></i>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function Inner({ test }) {
   const bank = findBank(test.bank)
   const { questions, error, retry } = useQuestions(test.bank, [...new Set(test.items.map((x) => x[0]))])
@@ -29,7 +54,6 @@ function Inner({ test }) {
   const total = test.items.length
 
   let rows = []
-  const groups = new Map()
   if (questions) {
     const byKey = new Map(questions.map((q) => [`${q.s}/${q.i}`, q]))
     rows = test.items.flatMap(([s, i], n) => {
@@ -38,14 +62,9 @@ function Inner({ test }) {
       if (!q) return [] // replaced since the test was taken
       return { n, q, chosen, state: chosen === undefined ? 'skipped' : chosen === q.a ? 'right' : 'wrong' }
     })
-    for (const r of rows) {
-      const name = partName(bank, r.q)
-      const g = groups.get(name) || { right: 0, total: 0 }
-      g.total++
-      if (r.state === 'right') g.right++
-      groups.set(name, g)
-    }
   }
+  const byPart = scores(rows, (q) => partName(bank, q))
+  const byLevel = levelCounts(bank) ? scores(rows, (q) => LEVELS[q.d - 1]).sort((a, b) => LEVELS.indexOf(a[0]) - LEVELS.indexOf(b[0])) : []
   const list = rows.filter((r) => show === 'all' || r.state === show)
   const tabs = [
     ['all', `All ${total}`], ['wrong', `Wrong ${test.wrong}`], ['skipped', `Skipped ${test.skipped}`], ['right', `Right ${test.right}`],
@@ -62,19 +81,13 @@ function Inner({ test }) {
             {test.right} right, {test.wrong} wrong, {test.skipped} skipped. {test.score > 0 && `${percent(test.score, total)}. `}Time {clock(test.used)}.
             {test.negative > 0 && ` Wrong answers cost ${points(test.wrong * test.negative)} marks.`}
           </p>
-          {groups.size > 1 && (
-            <ul className="bars">
-              {[...groups].map(([name, g]) => (
-                <li key={name}>
-                  <span>{name}</span><b>{g.right} / {g.total}</b>
-                  <i><em style={{ width: `${(g.right / g.total) * 100}%` }} /></i>
-                </li>
-              ))}
-            </ul>
-          )}
+          {byLevel.length > 0 && <Bars list={byLevel} />}
+          {byPart.length > 6
+            ? <details><summary>Score by {bank.mock ? 'part' : 'topic'}</summary><Bars list={byPart} /></details>
+            : byPart.length > 1 && <Bars list={byPart} />}
           <div className="actions">
             {test.wrong > 0 && <Link className="btn" to={`/paper/${bank.id}/practice?mode=wrong`}>Redo mistakes</Link>}
-            <Link className="btn ghost" to={bank.mock ? `/paper/${bank.id}` : `/paper/${bank.id}/new-test`}>New test</Link>
+            <Link className="btn ghost" to={bank.mock || test.exam ? `/paper/${bank.id}` : `/paper/${bank.id}/new-test`}>New test</Link>
           </div>
         </div>
       </section>
