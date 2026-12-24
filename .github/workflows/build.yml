@@ -1,0 +1,27 @@
+# Temporary: builds the site and puts the result on the site-build branch for testing.
+name: Build check
+on:
+  push:
+    branches: [build-check]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run lint
+        continue-on-error: true
+        id: lint
+      - run: npm run build
+      - run: |
+          cd dist
+          echo "${{ github.sha }} lint=${{ steps.lint.outcome }}" > build-info.txt
+          touch .nojekyll
+          git init -q -b site-build
+          git add -A
+          git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "Build of ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site-build
