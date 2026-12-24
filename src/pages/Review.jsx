@@ -1,16 +1,16 @@
 import { Link } from 'react-router-dom'
-import { Empty } from '../components/Bits.jsx'
+import { Empty, RowLink } from '../components/Bits.jsx'
 import { banks, num } from '../lib/content.js'
 import { tally, useStore } from '../lib/store.js'
 
 const copy = {
   wrong: {
-    title: 'Mistakes', lead: 'Answer these again. A question leaves the list once you get it right.',
-    empty: 'No mistakes yet', emptyText: 'Questions you get wrong will be collected here.', action: 'Redo',
+    title: 'Mistakes', lead: 'A question leaves this list once you get it right.',
+    empty: 'No mistakes yet', emptyText: 'Questions you get wrong will show here.', action: 'Redo all',
   },
   saved: {
-    title: 'Saved questions', lead: 'Questions you marked with the bookmark.',
-    empty: 'Nothing saved yet', emptyText: 'Tap the bookmark on any question to keep it here.', action: 'Open',
+    title: 'Saved', lead: 'Questions you marked with the bookmark.',
+    empty: 'Nothing saved yet', emptyText: 'Tap the bookmark on any question to keep it here.', action: 'Open all',
   },
 }
 
@@ -27,29 +27,25 @@ export default function Review({ kind }) {
     .filter((g) => g.n)
 
   if (!groups.length) {
-    return <Empty title={c.empty} action={<Link className="btn" to="/">Pick a paper</Link>}>{c.emptyText}</Empty>
+    return <Empty title={c.empty} action={<Link className="btn" to="/">Choose a paper</Link>}>{c.emptyText}</Empty>
   }
   return (
     <>
-      <h1>{c.title}</h1>
-      <p className="lead">{c.lead}</p>
+      <div>
+        <h1>{c.title}</h1>
+        <p className="lead">{c.lead}</p>
+      </div>
       {groups.map(({ b, sections, n }) => (
-        <section key={b.id} className="panel">
-          <div className="page-head">
-            <h2>{b.title}</h2>
-            <Link className="btn small" to={`/paper/${b.id}/practice?mode=${kind}`}>{c.action} ({num(n)})</Link>
+        <section key={b.id}>
+          <div className="sec-head">
+            <h2 className="h-sec">{b.title}</h2>
+            <Link className="link" to={`/paper/${b.id}/practice?mode=${kind}`} aria-label={`${c.action}, ${b.title}`}>{c.action} ({num(n)})</Link>
           </div>
-          {sections.length > 1 && (
-            <ul className="topics">
-              {sections.map((s) => (
-                <li key={s.id}>
-                  <Link to={`/paper/${b.id}/practice?s=${s.id}&mode=${kind}`}>
-                    <span><b>{s.name}</b></span><span className="n">{num(s.n)}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          )}
+          <ul className="rows">
+            {sections.map((s) => (
+              <li key={s.id}><RowLink to={`/paper/${b.id}/practice?s=${s.id}&mode=${kind}`} title={s.name} end={num(s.n)} /></li>
+            ))}
+          </ul>
         </section>
       ))}
     </>

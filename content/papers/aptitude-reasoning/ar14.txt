@@ -1,0 +1,43 @@
+##Letter Series, Analogy and Odd One Out
+#Letter Series
+Which letter comes next: A, C, E, G, I, ?|K|L|J|M|Positions are 1, 3, 5, 7, 9, 11. Letter number 11 is K.
+Which letter comes next: C, E, G, I, K, ?|M|N|L|O|Positions are 3, 5, 7, 9, 11, 13. Letter number 13 is M.
+Which letter comes next: G, J, M, P, S, ?|V|W|U|X|Positions are 7, 10, 13, 16, 19, 22. Letter number 22 is V.
+Which letter comes next: H, J, L, N, P, ?|R|S|Q|T|Positions are 8, 10, 12, 14, 16, 18. Letter number 18 is R.
+Which letter comes next: A, E, I, M, Q, ?|U|V|T|W|Positions are 1, 5, 9, 13, 17, 21. Letter number 21 is U.
+Which letter comes next: C, E, H, L, Q, ?|W|X|V|Y|Positions are 3, 5, 8, 12, 17, 23. Letter number 23 is W.
+Which group comes next: LUT, MVR, NWP, OXN, ?|PYL|PYK|QYL|PZL|First letters move +1, second letters +1 and third letters −2. The next group is PYL.
+Which group comes next: ODR, QGO, SJL, UMI, ?|WPF|WPE|XPF|WQF|First letters move +2, second letters +3 and third letters −3. The next group is WPF.
+Which group comes next: TLL, UNK, VPJ, WRI, ?|XTH|XTG|YTH|XUH|First letters move +1, second letters +2 and third letters −1. The next group is XTH.
+Which group comes next: CHP, EIN, GJL, IKJ, ?|KLH|KLG|LLH|KMH|First letters move +2, second letters +1 and third letters −2. The next group is KLH.
+Which group comes next: MFE, OID, QLC, SOB, ?|URA|URZ|VRA|USA|First letters move +2, second letters +3 and third letters −1. The next group is URA.
+Which group comes next: EEF, HGE, KID, NKC, ?|QMB|QMA|RMB|QNB|First letters move +3, second letters +2 and third letters −1. The next group is QMB.
+#Number Analogy
+Find the missing number using the rule n → 2n + 3: 7 : 17 :: 6 : ?|15|16|14|36|7 gives 17 by 2n + 3. For 6 it gives 15.
+Find the missing number using the rule n → n² + n: 4 : 20 :: 10 : ?|110|111|109|100|4 gives 20 by n² + n. For 10 it gives 110.
+Find the missing number using the rule n → n³: 3 : 27 :: 7 : ?|343|344|342|49|3 gives 27 by n³. For 7 it gives 343.
+Find the missing number using the rule n → n² − 1: 7 : 48 :: 6 : ?|35|36|34|41|7 gives 48 by n² − 1. For 6 it gives 35.
+Find the missing number using the rule n → n³ + 1: 4 : 65 :: 10 : ?|1001|1002|1000|100|4 gives 65 by n³ + 1. For 10 it gives 1001.
+Find the missing number using the rule n → n² − 1: 4 : 15 :: 9 : ?|80|81|79|89|4 gives 15 by n² − 1. For 9 it gives 80.
+#Word Analogy
+Doctor is to Hospital as Teacher is to ?|School|Book|Student|Lesson|A doctor works in a hospital and a teacher works in a school.
+Thermometer is to Temperature as Barometer is to ?|Pressure|Humidity|Rainfall|Wind speed|A thermometer measures temperature and a barometer measures atmospheric pressure.
+Pen is to Write as Knife is to ?|Cut|Sharp|Steel|Kitchen|A pen is used to write and a knife is used to cut.
+India is to Rupee as Japan is to ?|Yen|Yuan|Won|Dollar|The rupee is the currency of India and the yen is the currency of Japan.
+Cow is to Calf as Horse is to ?|Foal|Cub|Kid|Lamb|A calf is a young cow and a foal is a young horse.
+Author is to Book as Sculptor is to ?|Statue|Chisel|Stone|Museum|An author creates a book and a sculptor creates a statue.
+Triangle is to 3 as Hexagon is to ?|6|5|7|8|A triangle has 3 sides and a hexagon has 6.
+Fish is to Gills as Human is to ?|Lungs|Heart|Skin|Nose|Fish breathe with gills and humans with lungs.
+Kilogram is to Mass as Ampere is to ?|Electric current|Voltage|Resistance|Power|The kilogram is the SI unit of mass and the ampere of electric current.
+Ornithology is to Birds as Entomology is to ?|Insects|Fish|Reptiles|Plants|Ornithology is the study of birds and entomology the study of insects.
+#Odd One Out
+Which one does not belong with the others: Salmon, Shark, Tuna, Whale?|Whale|Shark|Salmon|Tuna|A whale is a mammal; the others are fish.
+Which one does not belong with the others: Brinjal, Cucumber, Potato, Tomato?|Potato|Tomato|Brinjal|Cucumber|A potato is an underground stem; the others are fruits of the plant.
+Which one does not belong with the others: Copper, Iron, Mercury, Silver?|Mercury|Iron|Copper|Silver|Mercury is liquid at room temperature; the others are solid metals.
+Which one does not belong with the others: Mars, Moon, Saturn, Venus?|Moon|Mars|Venus|Saturn|The Moon is a satellite; the others are planets.
+Which one does not belong with the others: 83, 89, 91, 97?|91|83|89|97|91 = 7 × 13, so it is not prime. The others are prime.
+Which one does not belong with the others: 49, 63, 64, 81?|63|64|49|81|63 is not a perfect square; the others are.
+Which one does not belong with the others: Cone, Cube, Rhombus, Sphere?|Rhombus|Cube|Sphere|Cone|A rhombus is a flat figure; the others are solids.
+Which one does not belong with the others: Bat, Crow, Parrot, Sparrow?|Bat|Crow|Parrot|Sparrow|A bat is a mammal; the others are birds.
+Which one does not belong with the others: Foot, Litre, Metre, Mile?|Litre|Metre|Mile|Foot|A litre measures volume; the others measure length.
+Which one does not belong with the others: 100, 125, 27, 64?|100|27|64|125|100 is not a perfect cube; the others are cubes of 3, 4 and 5.

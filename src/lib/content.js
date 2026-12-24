@@ -5,6 +5,10 @@ export { banks }
 export const totalQuestions = banks.reduce((n, b) => n + b.count, 0)
 export const findBank = (id) => banks.find((b) => b.id === id)
 export const findSection = (bank, id) => bank?.sections.find((s) => s.id === id)
+/** Name of a question's part in a mock test, or of its section in other papers. */
+export const partName = (bank, q) =>
+  bank.mock ? `${bank.mock.partLabel || 'Part'} ${q.k}: ${bank.mock.parts[q.k]}` : findSection(bank, q.s).name
+export const plural = (n, word) => `${num(n)} ${word}${n === 1 ? '' : 's'}`
 export const num = (n) => n.toLocaleString('en-IN')
 
 const cache = new Map()

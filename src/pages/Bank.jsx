@@ -1,106 +1,110 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { Bubbles, Confirm, Crumb, Empty, LangSwitch } from '../components/Bits.jsx'
+import { Crumb, NoPaper, RowLink, RowText, Search } from '../components/Bits.jsx'
 import Icon from '../components/Icon.jsx'
-import { findBank, num } from '../lib/content.js'
-import { startTest } from '../lib/tests.js'
-import { bankTally, countSaved, tally, useStore } from '../lib/store.js'
+import useStartTest from '../components/useStartTest.jsx'
+import { findBank, num, plural } from '../lib/content.js'
+import { bankTally, countSaved, percent, tally, useStore } from '../lib/store.js'
 
 export default function Bank() {
   const { bankId } = useParams()
   const bank = findBank(bankId)
-  const answers = useStore((s) => s.answers[bankId])
-  const saved = useStore((s) => s.saved[bankId])
-  if (!bank) return <Empty title="Paper not found" action={<Link className="btn" to="/">Go to papers</Link>} />
-  const t = bankTally(answers)
-  const savedCount = countSaved(saved)
-  const base = `/paper/${bank.id}/practice`
+  if (!bank) return <NoPaper />
+  return bank.mock ? <MockPaper key={bankId} bank={bank} /> : <TopicPaper key={bankId} bank={bank} />
+}
 
+function Head({ bank, children }) {
+  const t = bankTally(useStore((s) => s.answers[bank.id]))
+  const savedCount = countSaved(useStore((s) => s.saved[bank.id]))
+  const base = `/paper/${bank.id}/practice`
+  // Once some are answered, "Practise" goes on with the new ones.
+  const practise = t.done && t.done < bank.count ? `${base}?mode=new` : base
   return (
     <>
       <Crumb to="/">Papers</Crumb>
-      <div className="page-head">
-        <div>
-          <p className="card-tag">{bank.tag}</p>
-          <h1>{bank.title}</h1>
-          <p className="lead">{bank.blurb}</p>
-        </div>
-        {bank.bilingual && <LangSwitch />}
+      <div>
+        <h1>{bank.title}</h1>
+        <p className="lead">{bank.blurb}</p>
+        <p className="facts">
+          {bank.tag} · {plural(bank.count, 'question')}
+          {bank.bilingual && ' · English and Telugu'}
+          {t.done > 0 && <b> · {num(t.done)} done, {percent(t.right, t.done)} correct</b>}
+        </p>
       </div>
-      <div className="stats">
-        <div><b>{num(bank.count)}</b><span>questions</span></div>
-        <div><b>{num(t.done)}</b><span>answered</span></div>
-        <div><b>{t.done ? `${Math.round((t.right / t.done) * 100)}%` : '–'}</b><span>correct</span></div>
+      <div className="actions">
+        {children(practise)}
+        {t.wrong > 0 && <Link className="link" to={`${base}?mode=wrong`}>Redo {plural(t.wrong, 'mistake')}</Link>}
+        {savedCount > 0 && <Link className="link" to={`${base}?mode=saved`}>{num(savedCount)} saved</Link>}
       </div>
-      <div className="row">
-        {!bank.mock && <Link className="btn" to={`/paper/${bank.id}/new-test`}><Icon name="clock" /> Take a timed test</Link>}
-        <Link className={`btn${bank.mock ? '' : ' ghost'}`} to={`${base}?mode=new`}>Practise new questions</Link>
-        {t.wrong > 0 && <Link className="btn ghost" to={`${base}?mode=wrong`}>Redo mistakes ({num(t.wrong)})</Link>}
-        {savedCount > 0 && <Link className="btn ghost" to={`${base}?mode=saved`}>Saved ({num(savedCount)})</Link>}
-      </div>
-      {bank.mock ? <Mocks bank={bank} /> : <Sections key={bank.id} bank={bank} answers={answers} />}
     </>
   )
 }
 
-function Sections({ bank, answers }) {
+function TopicPaper({ bank }) {
+  const answers = useStore((s) => s.answers[bank.id])
   const [open, setOpen] = useState(bank.sections.length === 1 ? bank.sections[0].id : null)
+  const [text, setText] = useState('')
+  const term = text.trim().toLowerCase()
+  const has = (x) => `${x.name} ${x.nameTe || ''}`.toLowerCase().includes(term)
+  // A section is also found by the name of one of its topics.
+  const list = bank.sections.flatMap((s) => {
+    const byName = has(s)
+    const hits = term && !byName ? s.topics.filter(has).length : 0
+    return byName || hits ? [{ s, hits }] : []
+  })
   return (
-    <section>
-      <h2 className="h-sec">{bank.sectionLabel}</h2>
-      <ul className="sections">
-        {bank.sections.map((s) => {
-          const t = tally(answers?.[s.id])
-          const isOpen = open === s.id
-          return (
-            <li key={s.id} className={isOpen ? 'open' : ''}>
-              <button className="sec-btn" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : s.id)}>
-                <span className="sec-name">
-                  <b>{s.name}</b>
-                  {s.nameTe && <small lang="te">{s.nameTe}</small>}
-                  <small>{num(s.count)} questions · {s.topics.length} {s.topics.length === 1 ? 'topic' : 'topics'}</small>
-                </span>
-                <Bubbles value={t.done} total={s.count} />
-                <Icon name="next" />
-              </button>
-              {isOpen && <Topics bank={bank} section={s} />}
-            </li>
-          )
-        })}
-      </ul>
-    </section>
+    <>
+      <Head bank={bank}>
+        {(practise) => (
+          <>
+            <Link className="btn" to={practise}>Practise</Link>
+            <Link className="btn ghost" to={`/paper/${bank.id}/new-test`}>Timed test</Link>
+          </>
+        )}
+      </Head>
+      <section>
+        <h2 className="h-sec">{bank.sectionLabel}</h2>
+        {bank.sections.length > 8 && <Search label={`Find in ${bank.sections.length} ${bank.sectionLabel.toLowerCase()}`} value={text} onChange={setText} />}
+        {!list.length && <p className="muted note" role="status">Nothing found. Try a different word.</p>}
+        <ul className="rows">
+          {list.map(({ s, hits }) => {
+            const isOpen = open === s.id
+            return (
+              <li key={s.id} className={isOpen ? 'open' : ''}>
+                <button className="line" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : s.id)}>
+                  <RowText title={s.name} te={s.nameTe} sub={hits > 0 && `${plural(hits, 'topic')} found`}
+                    done={tally(answers?.[s.id]).done} total={s.count} />
+                  <span className="n">{num(s.count)}</span>
+                  <Icon name="next" />
+                </button>
+                {isOpen && <Topics key={hits ? term : ''} bank={bank} section={s} find={hits ? text : ''} />}
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+    </>
   )
 }
 
-function Topics({ bank, section }) {
-  const [text, setText] = useState('')
+function Topics({ bank, section, find }) {
+  const [text, setText] = useState(find)
   const [limit, setLimit] = useState(40)
   const term = text.trim().toLowerCase()
   const list = section.topics
     .map((t, i) => ({ ...t, i }))
-    .filter((t) => !term || `${t.name} ${t.nameTe || ''}`.toLowerCase().includes(term))
+    .filter((t) => `${t.name} ${t.nameTe || ''}`.toLowerCase().includes(term))
   const base = `/paper/${bank.id}/practice?s=${section.id}`
   return (
     <div className="topic-box">
-      <div className="row">
-        <Link className="btn small" to={base}>Practise all {num(section.count)}</Link>
-        <Link className="btn small ghost" to={`/paper/${bank.id}/new-test?s=${section.id}`}>Test this part</Link>
-        {section.topics.length > 12 && (
-          <label className="search small">
-            <Icon name="search" />
-            <span className="sr">Find a topic in {section.name}</span>
-            <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Find a topic" />
-          </label>
-        )}
+      <div className="actions">
+        <Link className="btn small" to={base}>Practise all</Link>
+        <Link className="btn small ghost" to={`/paper/${bank.id}/new-test?s=${section.id}`}>Timed test</Link>
       </div>
+      {section.topics.length > 12 && <Search label={`Find in ${section.topics.length} topics`} value={text} onChange={setText} />}
       <ul className="topics">
         {list.slice(0, limit).map((t) => (
-          <li key={t.i}>
-            <Link to={`${base}&t=${t.i}`}>
-              <span><b>{t.name}</b>{t.nameTe && <small lang="te">{t.nameTe}</small>}</span>
-              <span className="n">{t.count}</span>
-            </Link>
-          </li>
+          <li key={t.i}><RowLink to={`${base}&t=${t.i}`} title={t.name} te={t.nameTe} end={num(t.count)} /></li>
         ))}
       </ul>
       {!list.length && <p className="muted">No topic found. Try a different word.</p>}
@@ -111,60 +115,56 @@ function Topics({ bank, section }) {
   )
 }
 
-function Mocks({ bank }) {
+function MockPaper({ bank }) {
   const navigate = useNavigate()
   const active = useStore((s) => s.active)
   const tests = useStore((s) => s.tests)
-  const [pending, setPending] = useState(null)
-  const [failed, setFailed] = useState(false)
+  const { start, busy, notice } = useStartTest()
+  const { minutes, negative = 0 } = bank.mock
 
-  const begin = async (s) => {
-    setPending(null)
-    setFailed(false)
-    try {
-      await startTest({
-        bank, sectionIds: [s.id], minutes: bank.mock.minutes, negative: bank.mock.negative, title: `${bank.title}: ${s.name}`, mock: s.id,
-      })
-      navigate('/test')
-    } catch {
-      setFailed(true)
-    }
-  }
+  const rows = bank.sections.map((s) => ({
+    s,
+    best: tests.filter((x) => x.mock === s.id && x.bank === bank.id).reduce((m, x) => Math.max(m, x.right), -1),
+    isOpen: active?.bank === bank.id && active.mock === s.id,
+  }))
+  const run = ({ s, isOpen }) => (isOpen
+    ? navigate('/test')
+    : start({ bank, sectionIds: [s.id], minutes, negative, title: `${bank.title}: ${s.name}`, mock: s.id }))
+  const verb = (r) => (r.isOpen ? 'Resume' : r.best >= 0 ? 'Retake' : 'Start')
+  // The one main button: the open test, else the first one not taken, else the first.
+  const next = rows.find((r) => r.isOpen) || rows.find((r) => r.best < 0) || rows[0]
 
   return (
-    <section>
-      <h2 className="h-sec">{bank.sectionLabel}</h2>
-      {failed && <p className="no" role="alert">The test did not load. Check your internet connection and try again.</p>}
-      <ul className="cards">
-        {bank.sections.map((s) => {
-          const best = tests
-            .filter((x) => x.mock === s.id && x.bank === bank.id)
-            .reduce((m, x) => Math.max(m, x.right), -1)
-          const isActive = active?.bank === bank.id && active.mock === s.id
-          return (
-            <li key={s.id}>
-              <div className="card">
-                <span className="card-tag">{s.count} questions · {bank.mock.minutes} minutes</span>
-                <h3>{s.name}</h3>
-                <p>{s.subtitle}</p>
-                {best >= 0 && <p><b>Best score: {best} / {s.count}</b></p>}
-                <span className="row">
-                  <button className="btn small"
-                    onClick={() => (isActive ? navigate('/test') : active ? setPending(s) : begin(s))}>
-                    {isActive ? 'Resume test' : best >= 0 ? 'Take again' : 'Start test'}
-                  </button>
-                  <Link className="btn small ghost" to={`/paper/${bank.id}/practice?s=${s.id}`}>Practise</Link>
-                </span>
-              </div>
+    <>
+      <Head bank={bank}>
+        {(practise) => (
+          <>
+            <button className="btn" disabled={busy} onClick={() => run(next)}>{verb(next)} {next.s.name}</button>
+            <Link className="btn ghost" to={practise}>Practise</Link>
+          </>
+        )}
+      </Head>
+      {notice}
+      <section>
+        <div className="sec-head">
+          <h2 className="h-sec">{bank.sectionLabel}</h2>
+          <p className="facts">
+            {bank.sections[0].count} questions · {minutes} minutes{negative > 0 && ` · −${negative} per wrong answer`}
+          </p>
+        </div>
+        <ul className="rows">
+          {rows.map((r) => (
+            <li key={r.s.id} className="mock">
+              <RowText title={r.s.name} sub={r.s.subtitle} />
+              {r.best >= 0 && <span className="n">Best {r.best}/{r.s.count}</span>}
+              <span className="mock-go">
+                <Link className="link" to={`/paper/${bank.id}/practice?s=${r.s.id}`} aria-label={`Practise ${r.s.name}`}>Practise</Link>
+                <button className="btn small ghost" disabled={busy} aria-label={`${verb(r)} ${r.s.name}`} onClick={() => run(r)}>{verb(r)}</button>
+              </span>
             </li>
-          )
-        })}
-      </ul>
-      {pending && (
-        <Confirm title="Start a new test?" yes="Start new test" danger onNo={() => setPending(null)} onYes={() => begin(pending)}>
-          “{active?.title}” is still open. Starting a new test deletes its answers.
-        </Confirm>
-      )}
-    </section>
+          ))}
+        </ul>
+      </section>
+    </>
   )
 }

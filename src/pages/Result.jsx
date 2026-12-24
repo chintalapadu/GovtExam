@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { Crumb, Empty, LangSwitch, LoadError, Loading } from '../components/Bits.jsx'
+import { Crumb, Empty, LangSwitch, LoadError, Loading, Switch } from '../components/Bits.jsx'
 import Question from '../components/Question.jsx'
-import { findBank, findSection, useQuestions } from '../lib/content.js'
+import { findBank, findSection, partName, useQuestions } from '../lib/content.js'
 import { clock, points } from '../lib/tests.js'
-import { toggleSaved, useStore } from '../lib/store.js'
+import { percent, toggleSaved, useStore } from '../lib/store.js'
 
 export default function Result() {
   const { testId } = useParams()
@@ -27,7 +27,6 @@ function Inner({ test }) {
   const [show, setShow] = useState('all')
   const [limit, setLimit] = useState(25)
   const total = test.items.length
-  const percent = Math.round((test.score / total) * 100)
 
   let rows = []
   const groups = new Map()
@@ -40,7 +39,7 @@ function Inner({ test }) {
       return { n, q, chosen, state: chosen === undefined ? 'skipped' : chosen === q.a ? 'right' : 'wrong' }
     })
     for (const r of rows) {
-      const name = bank.mock ? `${bank.mock.partLabel || 'Part'} ${r.q.k}: ${bank.mock.parts[r.q.k]}` : findSection(bank, r.q.s).name
+      const name = partName(bank, r.q)
       const g = groups.get(name) || { right: 0, total: 0 }
       g.total++
       if (r.state === 'right') g.right++
@@ -49,7 +48,7 @@ function Inner({ test }) {
   }
   const list = rows.filter((r) => show === 'all' || r.state === show)
   const tabs = [
-    ['all', 'All', total], ['wrong', 'Wrong', test.wrong], ['skipped', 'Skipped', test.skipped], ['right', 'Right', test.right],
+    ['all', `All ${total}`], ['wrong', `Wrong ${test.wrong}`], ['skipped', `Skipped ${test.skipped}`], ['right', `Right ${test.right}`],
   ]
 
   return (
@@ -58,9 +57,9 @@ function Inner({ test }) {
       <section className="panel score">
         <div className="score-big"><b>{points(test.score)}</b><span>out of {total}</span></div>
         <div>
-          <h1>{test.title}</h1>
+          <h1 className="h-small">{test.title}</h1>
           <p className="lead">
-            {test.right} right, {test.wrong} wrong, {test.skipped} skipped. {percent}% in {clock(test.used)}.
+            {test.right} right, {test.wrong} wrong, {test.skipped} skipped. {test.score > 0 && `${percent(test.score, total)}. `}Time {clock(test.used)}.
             {test.negative > 0 && ` Wrong answers cost ${points(test.wrong * test.negative)} marks.`}
           </p>
           {groups.size > 1 && (
@@ -73,20 +72,16 @@ function Inner({ test }) {
               ))}
             </ul>
           )}
-          <div className="row">
+          <div className="actions">
             {test.wrong > 0 && <Link className="btn" to={`/paper/${bank.id}/practice?mode=wrong`}>Redo mistakes</Link>}
-            <Link className="btn ghost" to={bank.mock ? `/paper/${bank.id}` : `/paper/${bank.id}/new-test`}>Take another test</Link>
+            <Link className="btn ghost" to={bank.mock ? `/paper/${bank.id}` : `/paper/${bank.id}/new-test`}>New test</Link>
           </div>
         </div>
       </section>
-      <div className="page-head">
-        <h2 className="h-sec">Check your answers</h2>
+      <h2 className="h-sec">Check your answers</h2>
+      <div className="toolbar">
+        <Switch label="Show answers" options={tabs} value={show} onPick={(id) => { setShow(id); setLimit(25) }} />
         {bank.bilingual && <LangSwitch />}
-      </div>
-      <div className="seg" role="group" aria-label="Show answers">
-        {tabs.map(([id, label, n]) => (
-          <button key={id} aria-pressed={show === id} onClick={() => { setShow(id); setLimit(25) }}>{label} ({n})</button>
-        ))}
       </div>
       {error ? <LoadError retry={retry} /> : !questions ? <Loading /> : (
         <>

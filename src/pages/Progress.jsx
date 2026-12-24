@@ -1,62 +1,68 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Bubbles, Confirm } from '../components/Bits.jsx'
+import { Confirm, Empty, RowLink } from '../components/Bits.jsx'
 import { banks, num } from '../lib/content.js'
 import { points } from '../lib/tests.js'
-import { bankTally, dayKey, resetAll, streak, useStore } from '../lib/store.js'
+import { bankTally, countSaved, dayKey, percent, resetAll, streak, useStore } from '../lib/store.js'
+
+const date = (when) => new Date(when).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })
 
 export default function Progress() {
   const answers = useStore((s) => s.answers)
+  const saved = useStore((s) => s.saved)
   const days = useStore((s) => s.days)
   const tests = useStore((s) => s.tests)
   const [ask, setAsk] = useState(false)
-  const rows = banks.map((b) => ({ b, t: bankTally(answers[b.id]) }))
+  const rows = banks.map((b) => ({ b, t: bankTally(answers[b.id]) })).filter((r) => r.t.done)
   const done = rows.reduce((n, r) => n + r.t.done, 0)
   const right = rows.reduce((n, r) => n + r.t.right, 0)
+  const today = days[dayKey()]
+  const run = streak(days)
+  const stats = [
+    done > 0 && [num(done), 'answered'],
+    done > 0 && [percent(right, done), 'correct'],
+    today > 0 && [num(today), 'today'],
+    run > 0 && [run, 'day streak'],
+  ].filter(Boolean)
+
+  if (!done && !tests.length && !banks.some((b) => countSaved(saved[b.id]))) {
+    return (
+      <Empty title="No progress yet" action={<Link className="btn" to="/">Choose a paper</Link>}>
+        Your answers and test results will show here. They stay on this device.
+      </Empty>
+    )
+  }
   return (
     <>
-      <h1>Your progress</h1>
-      <div className="stats">
-        <div><b>{num(done)}</b><span>answered</span></div>
-        <div><b>{done ? `${Math.round((right / done) * 100)}%` : '–'}</b><span>correct</span></div>
-        <div><b>{num(days[dayKey()] || 0)}</b><span>today</span></div>
-        <div><b>{streak(days)}</b><span>days in a row</span></div>
-      </div>
-      <section>
-        <h2 className="h-sec">By paper</h2>
-        <ul className="sections">
-          {rows.map(({ b, t }) => (
-            <li key={b.id}>
-              <Link className="sec-btn" to={`/paper/${b.id}`}>
-                <span className="sec-name">
-                  <b>{b.title}</b>
-                  <small>{num(t.done)} of {num(b.count)} answered{t.done > 0 && `, ${Math.round((t.right / t.done) * 100)}% correct`}</small>
-                </span>
-                <Bubbles value={t.done} total={b.count} />
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-      <section>
-        <h2 className="h-sec">Tests</h2>
-        {tests.length ? (
-          <ul className="topics one">
-            {tests.map((t) => (
-              <li key={t.id}>
-                <Link to={`/result/${t.id}`}>
-                  <span>
-                    <b>{t.title}</b>
-                    <small>{new Date(t.when).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</small>
-                  </span>
-                  <span className="n">{points(t.score)} / {t.items.length}</span>
-                </Link>
+      <h1>Progress</h1>
+      {stats.length > 0 && (
+        <dl className="stats">{stats.map(([value, name]) => <div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl>
+      )}
+      {rows.length > 0 && (
+        <section>
+          <h2 className="h-sec">Papers</h2>
+          <ul className="rows">
+            {rows.map(({ b, t }) => (
+              <li key={b.id}>
+                <RowLink to={`/paper/${b.id}`} title={b.title} sub={`${percent(t.right, t.done)} correct`} done={t.done} total={b.count} />
               </li>
             ))}
           </ul>
-        ) : <p className="muted">Finished tests will be listed here.</p>}
+        </section>
+      )}
+      <section>
+        <h2 className="h-sec">Tests</h2>
+        {tests.length ? (
+          <ul className="rows">
+            {tests.map((t) => (
+              <li key={t.id}>
+                <RowLink to={`/result/${t.id}`} title={t.title} sub={date(t.when)} end={`${points(t.score)} / ${t.items.length}`} />
+              </li>
+            ))}
+          </ul>
+        ) : <p className="muted">Finished tests will show here.</p>}
       </section>
-      <p className="reset"><button className="link danger" onClick={() => setAsk(true)}>Delete all my progress</button></p>
+      <button className="link danger" onClick={() => setAsk(true)}>Delete all my progress</button>
       {ask && (
         <Confirm title="Delete all progress?" yes="Delete everything" danger onNo={() => setAsk(false)} onYes={() => { resetAll(); setAsk(false) }}>
           This removes your answers, saved questions and test results from this device. It cannot be undone.

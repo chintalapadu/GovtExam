@@ -1,7 +1,10 @@
-import { useEffect } from 'react'
+import { useEffect, useLayoutEffect, useState } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import Appearance from './components/Appearance.jsx'
+import { Empty } from './components/Bits.jsx'
 import Icon from './components/Icon.jsx'
-import { setPrefs, useStore } from './lib/store.js'
+import { applyLook } from './lib/look.js'
+import { useStore } from './lib/store.js'
 import Home from './pages/Home.jsx'
 import Bank from './pages/Bank.jsx'
 import Practice from './pages/Practice.jsx'
@@ -10,7 +13,6 @@ import TestRun from './pages/TestRun.jsx'
 import Result from './pages/Result.jsx'
 import Review from './pages/Review.jsx'
 import Progress from './pages/Progress.jsx'
-import { Empty } from './components/Bits.jsx'
 
 const nav = [
   ['/', 'Papers', 'papers'],
@@ -24,31 +26,24 @@ export default function App() {
   const prefs = useStore((s) => s.prefs)
   const active = useStore((s) => s.active)
   const inTest = pathname === '/test'
+  const [looking, setLooking] = useState(false)
 
   useEffect(() => {
     window.scrollTo(0, 0) // newer browsers return a promise here, so it must not be returned
   }, [pathname])
 
-  useEffect(() => {
-    const root = document.documentElement
-    if (prefs.theme === 'auto') delete root.dataset.theme
-    else root.dataset.theme = prefs.theme
-    root.classList.toggle('large', prefs.large)
-  }, [prefs.theme, prefs.large])
-
-  const dark =
-    prefs.theme === 'dark' || (prefs.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+  useLayoutEffect(() => applyLook(prefs), [prefs])
 
   return (
     <>
       <a className="skip" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main').focus() }}>
         Skip to content
       </a>
-      <header className="top">
+      <header className={`top${inTest ? ' in-test' : ''}`}>
         <div className="top-in">
           <Link to="/" className="brand">
             <span className="brand-mark" aria-hidden="true"><i /><i /><i /><i /></span>
-            Govt Exam Practice
+            <span>Govt Exam Practice</span>
           </Link>
           {!inTest && (
             <nav className="nav" aria-label="Main">
@@ -60,28 +55,16 @@ export default function App() {
               ))}
             </nav>
           )}
-          <div className="tools">
-            <button
-              className="icon-btn" aria-pressed={prefs.large} title="Larger text" aria-label="Larger text"
-              onClick={() => setPrefs({ large: !prefs.large })}
-            >
-              <b aria-hidden="true">A+</b>
-            </button>
-            <button
-              className="icon-btn" title={dark ? 'Light theme' : 'Dark theme'}
-              aria-label={dark ? 'Use light theme' : 'Use dark theme'}
-              onClick={() => setPrefs({ theme: dark ? 'light' : 'dark' })}
-            >
-              <Icon name={dark ? 'sun' : 'moon'} />
-            </button>
-          </div>
+          <button className="look-btn" aria-haspopup="dialog" aria-label="Appearance: theme and text size" onClick={() => setLooking(true)}>
+            <Icon name="look" /> <span>Theme</span>
+          </button>
         </div>
       </header>
       <main id="main" tabIndex={-1} className={inTest ? 'in-test' : ''}>
-        {active && !inTest && (
+        {active && !inTest && pathname !== '/' && (
           <Link to="/test" className="resume">
-            <span><b>{active.title}</b> is still open.</span>
-            <span className="resume-go">Resume test</span>
+            <span className="resume-t">Test open: <b>{active.title}</b></span>
+            <span className="resume-go">Resume</span>
           </Link>
         )}
         <Routes>
@@ -94,9 +77,10 @@ export default function App() {
           <Route path="/mistakes" element={<Review kind="wrong" />} />
           <Route path="/saved" element={<Review kind="saved" />} />
           <Route path="/progress" element={<Progress />} />
-          <Route path="*" element={<Empty title="This page does not exist" action={<Link className="btn" to="/">Go to papers</Link>} />} />
+          <Route path="*" element={<Empty title="This page does not exist" action={<Link className="btn" to="/">See all papers</Link>} />} />
         </Routes>
       </main>
+      {looking && <Appearance onClose={() => setLooking(false)} />}
     </>
   )
 }

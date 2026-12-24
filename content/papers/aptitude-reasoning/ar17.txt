@@ -1,0 +1,49 @@
+##Direction, Ranking and Seating
+#Direction and Distance
+Meena walks 9 km north, turns right and walks 8 km, turns left and walks 6 km. How far is Meena from the starting point?|17 km|23 km|18 km|19 km|The net shift is 8 km east and 15 km north. Distance = √(64 + 225) = 17 km.
+Arjun walks 2 km east, turns right and walks 4 km, turns left and walks 1 km. How far is Arjun from the starting point?|5 km|7 km|6 km|3 km|The net shift is 3 km east and 4 km south. Distance = √(9 + 16) = 5 km.
+Arjun walks 12 km south, turns right and walks 10 km, turns left and walks 12 km. How far is Arjun from the starting point?|26 km|34 km|27 km|28 km|The net shift is 10 km west and 24 km south. Distance = √(100 + 576) = 26 km.
+Priya walks 4 km north, turns left and walks 6 km, turns right and walks 4 km. How far is Priya from the starting point?|10 km|14 km|11 km|12 km|The net shift is 6 km west and 8 km north. Distance = √(36 + 64) = 10 km.
+Priya walks 11 km east, turns right and walks 3 km, turns right and walks 7 km. How far is Priya from the starting point?|5 km|7 km|21 km|6 km|The net shift is 4 km east and 3 km south. Distance = √(16 + 9) = 5 km.
+Kavya walks 7 km west, turns left and walks 4 km, turns left and walks 4 km. How far is Kavya from the starting point?|5 km|7 km|15 km|6 km|The net shift is 3 km west and 4 km south. Distance = √(9 + 16) = 5 km.
+Kavya walks 9 km west, turns right and walks 4 km, turns right and walks 12 km. How far is Kavya from the starting point?|5 km|7 km|25 km|6 km|The net shift is 3 km east and 4 km north. Distance = √(9 + 16) = 5 km.
+Imran walks 6 m west, turns right and walks 10 m, turns left and walks 12 m. In which direction is Imran now from the starting point?|North-west|North-east|South-east|South-west|The net shift is 18 m west and 10 m north, which is north-west.
+Imran walks 4 m west, turns left and walks 12 m, turns left and walks 11 m. In which direction is Imran now from the starting point?|South-east|North-east|North-west|South-west|The net shift is 7 m east and 12 m south, which is south-east.
+Lakshmi walks 12 m west, turns left and walks 2 m, turns left and walks 4 m. In which direction is Lakshmi now from the starting point?|South-west|North-east|South-east|North-west|The net shift is 8 m west and 2 m south, which is south-west.
+Anil walks 4 m east, turns left and walks 6 m, turns left and walks 7 m. In which direction is Anil now from the starting point?|North-west|North-east|South-east|South-west|The net shift is 3 m west and 6 m north, which is north-west.
+Imran walks 8 m west, turns left and walks 2 m, turns left and walks 6 m. In which direction is Imran now from the starting point?|South-west|North-east|South-east|North-west|The net shift is 2 m west and 2 m south, which is south-west.
+Vikram walks 12 m east, turns right and walks 9 m, turns left and walks 9 m. In which direction is Vikram now from the starting point?|South-east|North-east|North-west|South-west|The net shift is 21 m east and 9 m south, which is south-east.
+#Facing Direction
+A man faces north and turns about, then left, then left, then right. Which way does he face now? (An about turn is 180°.)|East|North|South|West|He faces in turn south, east, north, east.
+A man faces west and turns about, then left, then about, then about. Which way does he face now? (An about turn is 180°.)|North|East|South|West|He faces in turn east, north, south, north.
+A man faces east and turns right, then about, then left. Which way does he face now? (An about turn is 180°.)|West|North|East|South|He faces in turn south, north, west.
+A man faces south and turns about, then about, then about. Which way does he face now? (An about turn is 180°.)|North|East|South|West|He faces in turn north, south, north.
+#Ranking
+Naveen is 29th from the top and 12th from the bottom of a class. How many students are in the class?|40|41|42|39|Total = 29 + 12 − 1 = 40.
+Naveen is 5th from the top and 21st from the bottom of a class. How many students are in the class?|25|26|27|24|Total = 5 + 21 − 1 = 25.
+Seema is 20th from the top and 30th from the bottom of a class. How many students are in the class?|49|50|51|48|Total = 20 + 30 − 1 = 49.
+Pooja is 12th from the top and 21st from the bottom of a class. How many students are in the class?|32|33|34|31|Total = 12 + 21 − 1 = 32.
+Seema is 12th from the top and 26th from the bottom of a class. How many students are in the class?|37|38|39|36|Total = 12 + 26 − 1 = 37.
+In a row of 48 children, Amit is 16th from the left and Bala is 6th from the right. How many children stand between them?|26|27|25|28|Between = 48 − (16 + 6) = 26.
+In a row of 44 children, Amit is 11th from the left and Bala is 4th from the right. How many children stand between them?|29|30|28|31|Between = 44 − (11 + 4) = 29.
+In a row of 33 children, Amit is 16th from the left and Bala is 8th from the right. How many children stand between them?|9|10|8|11|Between = 33 − (16 + 8) = 9.
+In a row of 46 children, Amit is 6th from the left and Bala is 5th from the right. How many children stand between them?|35|36|34|37|Between = 46 − (6 + 5) = 35.
+In a row of 33 children, Amit is 7th from the left and Bala is 10th from the right. How many children stand between them?|16|17|15|18|Between = 33 − (7 + 10) = 16.
+#Row Seating
+Five friends A, B, C, D and E sit in a row facing north. B sits second to the right of E. B sits immediately to the left of C. A sits at the left end. Who sits at the right end?|C|B|E|A|From left to right the order is A, E, D, B, C, so C sits at the right end.
+Five friends A, B, C, D and E sit in a row facing north. D sits immediately to the left of A. D sits second to the right of C. E sits immediately to the left of C. Who sits in the middle?|B|E|C|A|From left to right the order is E, C, B, D, A, so B sits in the middle.
+Five friends A, B, C, D and E sit in a row facing north. A sits in the middle. C sits immediately to the left of E. A sits second to the right of B. Who sits at the left end?|B|A|C|E|From left to right the order is B, D, A, C, E, so B sits at the left end.
+Five friends A, B, C, D and E sit in a row facing north. D sits immediately to the left of A. C sits in the middle. E sits second to the right of A. Who sits at the right end?|B|D|C|A|From left to right the order is D, A, C, E, B, so B sits at the right end.
+Five friends A, B, C, D and E sit in a row facing north. A sits second to the right of B. E sits immediately to the left of D. A sits immediately to the left of E. Who sits at the right end?|D|B|A|E|From left to right the order is B, C, A, E, D, so D sits at the right end.
+Five friends A, B, C, D and E sit in a row facing north. A sits second to the right of B. E sits second to the right of D. D sits second to the right of C. Who sits in the middle?|D|B|E|A|From left to right the order is C, B, D, A, E, so D sits in the middle.
+Five friends A, B, C, D and E sit in a row facing north. A sits second to the right of E. D sits immediately to the left of E. C sits at the left end. Who sits in the middle?|E|C|D|A|From left to right the order is C, D, E, B, A, so E sits in the middle.
+Five friends A, B, C, D and E sit in a row facing north. B sits second to the right of D. E sits second to the right of B. D sits immediately to the left of A. Who sits at the left end?|D|C|A|B|From left to right the order is D, A, B, C, E, so D sits at the left end.
+#Circular Seating
+Six friends A, B, C, D, E and F sit around a round table facing the centre. A sits second to the left of B. A sits opposite F. A sits immediately to the left of D. E sits second to the left of A. Who sits opposite B?|C|E|F|A|Going clockwise, the order is A, C, E, F, B, D. So C is opposite B.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. C sits immediately to the left of D. A sits second to the left of D. E sits immediately to the left of F. D sits second to the left of F. Who sits opposite E?|A|D|F|C|Going clockwise, the order is A, B, F, E, D, C. So A is opposite E.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. C sits immediately to the left of D. F sits immediately to the left of A. E sits immediately to the left of C. C sits opposite F. Who sits opposite A?|D|B|F|E|Going clockwise, the order is A, F, B, D, C, E. So D is opposite A.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. F sits immediately to the left of D. F sits second to the left of C. D sits second to the left of B. A sits second to the left of D. Who sits opposite C?|A|D|F|E|Going clockwise, the order is A, E, B, C, D, F. So A is opposite C.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. F sits second to the left of C. E sits immediately to the left of F. E sits second to the left of A. D sits second to the left of F. Who sits opposite A?|D|B|C|F|Going clockwise, the order is A, F, E, D, B, C. So D is opposite A.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. C sits immediately to the left of E. C sits second to the left of D. A sits immediately to the left of B. B sits immediately to the left of C. Who sits opposite F?|C|B|E|A|Going clockwise, the order is A, F, D, E, C, B. So C is opposite F.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. A sits immediately to the left of F. A sits second to the left of E. C sits second to the left of A. B sits immediately to the left of C. Who sits opposite E?|D|F|A|B|Going clockwise, the order is A, D, C, B, E, F. So D is opposite E.
+Six friends A, B, C, D, E and F sit around a round table facing the centre. C sits immediately to the left of A. A sits immediately to the left of D. B sits second to the left of A. C sits opposite F. Who sits opposite D?|B|A|F|C|Going clockwise, the order is A, C, B, E, F, D. So B is opposite D.

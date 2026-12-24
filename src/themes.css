@@ -1,0 +1,77 @@
+/* Colour themes. An element with data-palette and data-mode gets that theme, so the
+   swatches in the Appearance panel use the same values as the page.
+
+   bg page · paper cards · ink text · soft quiet text · line dividers · edge control outlines
+   pen accent · pen-bg tint · on-pen text on accent · ok / no / mark right, wrong, marked for later */
+:root, [data-palette='ink'] {
+  color-scheme: light;
+  --bg: #f3f5fa; --paper: #fff; --ink: #171f45; --soft: #555d84; --line: #dfe3ef; --edge: #7d85a8;
+  --pen: #2a3db0; --pen-bg: #e8ecfb; --on-pen: #fff;
+  --ok: #12693b; --ok-bg: #e2f5ea; --no: #b0271e; --no-bg: #fdeae8; --mark: #935700;
+}
+[data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #0f1329; --paper: #181d3a; --ink: #e9ebfa; --soft: #a8afd1; --line: #2b325a; --edge: #7179a3;
+  --pen: #a3b0ff; --pen-bg: #262e5e; --on-pen: #10163a;
+  --ok: #6fdc9f; --ok-bg: #123527; --no: #ff9f96; --no-bg: #431f27; --mark: #f0b455;
+}
+[data-palette='paper'] {
+  color-scheme: light;
+  --bg: #f4ead7; --paper: #fcf6e9; --ink: #3a2a1a; --soft: #6d5840; --line: #e5d6bb; --edge: #957e60;
+  --pen: #87411a; --pen-bg: #f3e1c8; --on-pen: #fff8ec;
+  --ok: #3b6420; --ok-bg: #e7edcf; --no: #a62a1d; --no-bg: #f8dfd1; --mark: #85540a;
+}
+[data-palette='paper'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #1e1710; --paper: #2a2118; --ink: #f1e4cf; --soft: #c2ae91; --line: #43362a; --edge: #8f7b62;
+  --pen: #eeb07a; --pen-bg: #48331f; --on-pen: #2a1808;
+  --ok: #aed582; --ok-bg: #2e3a1c; --no: #ffa28e; --no-bg: #4c241b; --mark: #f0c060;
+}
+[data-palette='teal'] {
+  color-scheme: light;
+  --bg: #eef5f5; --paper: #fff; --ink: #10302f; --soft: #486563; --line: #d5e4e3; --edge: #6d8a88;
+  --pen: #0b6663; --pen-bg: #d9efed; --on-pen: #fff;
+  --ok: #2d6a1c; --ok-bg: #e6f4dd; --no: #b0271e; --no-bg: #fdeae8; --mark: #935700;
+}
+[data-palette='teal'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #0b1b1c; --paper: #12282a; --ink: #e0f2f0; --soft: #9dbdba; --line: #234042; --edge: #648886;
+  --pen: #6fd6cd; --pen-bg: #174446; --on-pen: #06302e;
+  --ok: #a3dc7a; --ok-bg: #23401e; --no: #ff9f96; --no-bg: #472326; --mark: #f0b455;
+}
+[data-palette='plum'] {
+  color-scheme: light;
+  --bg: #f8f3f8; --paper: #fff; --ink: #351a38; --soft: #6c5270; --line: #eadeeb; --edge: #947b98;
+  --pen: #7b2a82; --pen-bg: #f5e4f6; --on-pen: #fff;
+  --ok: #12693b; --ok-bg: #e2f5ea; --no: #b0271e; --no-bg: #fdeae8; --mark: #935700;
+}
+[data-palette='plum'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #1b111e; --paper: #281a2c; --ink: #f4e8f5; --soft: #c1abc5; --line: #432f48; --edge: #8d7492;
+  --pen: #e3a4ea; --pen-bg: #4a2b50; --on-pen: #33103a;
+  --ok: #6fdc9f; --ok-bg: #183828; --no: #ff9f96; --no-bg: #4d2229; --mark: #f0b455;
+}
+[data-palette='grey'] {
+  color-scheme: light;
+  --bg: #f4f4f3; --paper: #fff; --ink: #222; --soft: #5c5c5a; --line: #e3e3e0; --edge: #83837f;
+  --pen: #3b3f45; --pen-bg: #e9eaeb; --on-pen: #fff;
+  --ok: #12693b; --ok-bg: #e2f5ea; --no: #b0271e; --no-bg: #fdeae8; --mark: #935700;
+}
+[data-palette='grey'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #121212; --paper: #1d1d1e; --ink: #ececea; --soft: #b0b0ad; --line: #343435; --edge: #7e7e7c;
+  --pen: #d5d8dd; --pen-bg: #37393d; --on-pen: #1b1c1e;
+  --ok: #6fdc9f; --ok-bg: #143626; --no: #ff9f96; --no-bg: #451f20; --mark: #f0b455;
+}
+[data-palette='contrast'] {
+  color-scheme: light;
+  --bg: #fff; --paper: #fff; --ink: #000; --soft: #262626; --line: #6b6b6b; --edge: #000;
+  --pen: #0019a8; --pen-bg: #e4e8ff; --on-pen: #fff;
+  --ok: #004d1f; --ok-bg: #dcf7e5; --no: #8f0000; --no-bg: #ffe5e3; --mark: #6b3d00;
+}
+[data-palette='contrast'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #000; --paper: #000; --ink: #fff; --soft: #e2e2e2; --line: #949494; --edge: #fff;
+  --pen: #ffe03d; --pen-bg: #333000; --on-pen: #000;
+  --ok: #7dffab; --ok-bg: #003317; --no: #ffb3ab; --no-bg: #4a0000; --mark: #ffc266;
+}

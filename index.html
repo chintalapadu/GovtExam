@@ -4,11 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Free practice questions and timed tests for government exams, in English and Telugu." />
-    <meta name="theme-color" content="#23349c" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Govt Exam Practice</title>
   </head>
   <body>
+    <script>
+      // Sets the saved look before the first paint. It runs after the stylesheet has loaded.
+      // src/lib/look.js does the rest, with the same names. "theme" and "large" are from older versions.
+      (function () {
+        var p = {}, d = document.documentElement
+        try { p = JSON.parse(localStorage.getItem('govt-exam-practice-v1')).prefs || p } catch (e) { /* first visit */ }
+        var mode = p.mode || p.theme
+        if (mode !== 'light' && mode !== 'dark') mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        d.dataset.mode = mode
+        d.dataset.palette = p.palette || 'ink'
+        d.dataset.size = p.size || (p.large ? 'large' : 'normal')
+        var bar = getComputedStyle(d).getPropertyValue('--paper').trim()
+        if (bar) document.querySelector('meta[name="theme-color"]').content = bar
+      })()
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

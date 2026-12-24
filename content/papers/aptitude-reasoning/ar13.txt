@@ -1,0 +1,37 @@
+##Number Series
+#Differences
+What comes next in the series: 19, 24, 34, 49, 69, 94, ?|124|129|119|134|The differences are 5, 10, 15, 20, 25, 30, rising by 5. Next term = 94 + 30 = 124.
+What comes next in the series: 9, 13, 22, 36, 55, 79, ?|108|112|104|116|The differences are 4, 9, 14, 19, 24, 29, rising by 5. Next term = 79 + 29 = 108.
+What comes next in the series: 21, 23, 29, 39, 53, 71, ?|93|96|90|99|The differences are 2, 6, 10, 14, 18, 22, rising by 4. Next term = 71 + 22 = 93.
+What comes next in the series: 17, 19, 26, 38, 55, 77, ?|104|108|100|112|The differences are 2, 7, 12, 17, 22, 27, rising by 5. Next term = 77 + 27 = 104.
+What comes next in the series: 5, 10, 16, 23, 31, 40, ?|50|52|48|54|The differences are 5, 6, 7, 8, 9, 10, rising by 1. Next term = 40 + 10 = 50.
+What comes next in the series: 16, 23, 34, 49, 68, 91, ?|118|122|114|126|The differences are 7, 11, 15, 19, 23, 27, rising by 4. Next term = 91 + 27 = 118.
+#Multiply and Add
+What comes next in the series: 2, 7, 22, 67, 202, ?|607|606|608|674|Each term is the previous term × 3 + 1. 202 × 3 + 1 = 607.
+What comes next in the series: 5, 11, 29, 83, 245, ?|731|735|732|812|Each term is the previous term × 3 − 4. 245 × 3 − 4 = 731.
+What comes next in the series: 4, 8, 20, 56, 164, ?|488|492|489|542|Each term is the previous term × 3 − 4. 164 × 3 − 4 = 488.
+What comes next in the series: 6, 8, 12, 20, 36, ?|68|72|69|73|Each term is the previous term × 2 − 4. 36 × 2 − 4 = 68.
+What comes next in the series: 7, 22, 67, 202, 607, ?|1822|1821|1823|2024|Each term is the previous term × 3 + 1. 607 × 3 + 1 = 1822.
+What comes next in the series: 4, 6, 10, 18, 34, ?|66|68|67|71|Each term is the previous term × 2 − 2. 34 × 2 − 2 = 66.
+What comes next in the series: 1, 2, 6, 24, 120, ?|720|600|840|820|Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720.
+What comes next in the series: 2, 4, 12, 48, 240, ?|1440|1200|1680|1640|Multiply by 2, 3, 4, 5, then 6: 240 × 6 = 1440.
+What comes next in the series: 4, 8, 24, 96, 480, ?|2880|2400|3360|3280|Multiply by 2, 3, 4, 5, then 6: 480 × 6 = 2880.
+#Squares and Cubes
+What comes next in the series: 222, 349, 518, 735, 1006, ?|1337|1338|1392|1282|Each term is a cube plus 6: 11³ + 6 = 1337.
+What comes next in the series: 46, 61, 78, 97, 118, ?|141|142|144|138|Each term is a square minus 3: 12² − 3 = 141.
+What comes next in the series: 54, 69, 86, 105, 126, ?|149|150|152|146|Each term is a square plus 5: 12² + 5 = 149.
+What comes next in the series: 514, 731, 1002, 1333, 1730, ?|2199|2200|2277|2121|Each term is a cube plus 2: 13³ + 2 = 2199.
+What comes next in the series: 65, 82, 101, 122, 145, ?|170|171|174|166|Each term is a square plus 1: 13² + 1 = 170.
+What comes next in the series: 217, 344, 513, 730, 1001, ?|1332|1333|1387|1277|Each term is a cube plus 1: 11³ + 1 = 1332.
+#Mixed Series
+What comes next in the series: 17, 51, 20, 48, 23, 45, ?|26|42|29|25|Two series alternate. 17, 20, 23 rises by 3, so the next term is 26.
+What comes next in the series: 8, 44, 12, 41, 16, 38, ?|20|35|24|19|Two series alternate. 8, 12, 16 rises by 4, so the next term is 20.
+What comes next in the series: 15, 60, 22, 55, 29, 50, ?|36|45|43|35|Two series alternate. 15, 22, 29 rises by 7, so the next term is 36.
+What comes next in the series: 8, 30, 12, 26, 16, 22, ?|20|18|24|19|Two series alternate. 8, 12, 16 rises by 4, so the next term is 20.
+What comes next in the series: 14, 33, 20, 31, 26, 29, ?|32|27|38|31|Two series alternate. 14, 20, 26 rises by 6, so the next term is 32.
+#Wrong Term
+Which number is wrong in the series: 4, 9, 15, 25, 36, 49, 64?|15|64|25|4|The differences should be 5, 7, 9, 11, 13, 15. So 15 should be 16.
+Which number is wrong in the series: 14, 18, 25, 29, 36, 44, 53?|25|53|44|36|The differences should be 4, 5, 6, 7, 8, 9. So 25 should be 23.
+Which number is wrong in the series: 3, 9, 18, 30, 47, 63, 84?|47|18|9|3|The differences should be 6, 9, 12, 15, 18, 21. So 47 should be 45.
+Which number is wrong in the series: 17, 21, 27, 37, 45, 57, 71?|37|17|21|45|The differences should be 4, 6, 8, 10, 12, 14. So 37 should be 35.
+Which number is wrong in the series: 8, 13, 20, 29, 42, 53, 68?|42|68|29|20|The differences should be 5, 7, 9, 11, 13, 15. So 42 should be 40.

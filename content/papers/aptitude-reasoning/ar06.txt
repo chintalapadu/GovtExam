@@ -1,0 +1,38 @@
+##Time and Work
+#Working Together
+A can finish a job in 12 days and B in 60 days. In how many days can they finish it together?|10 days|36 days|11 days|48 days|Together they do 1/12 + 1/60 = 1/10 of the job per day, so they need 10 days.
+A can finish a job in 12 days and B in 36 days. In how many days can they finish it together?|9 days|24 days|10 days|11 days|Together they do 1/12 + 1/36 = 1/9 of the job per day, so they need 9 days.
+A can finish a job in 20 days and B in 60 days. In how many days can they finish it together?|15 days|40 days|16 days|17 days|Together they do 1/20 + 1/60 = 1/15 of the job per day, so they need 15 days.
+A can finish a job in 10 days and B in 15 days. In how many days can they finish it together?|6 days|12.5 days|7 days|5 days|Together they do 1/10 + 1/15 = 1/6 of the job per day, so they need 6 days.
+A can finish a job in 6 days and B in 12 days. In how many days can they finish it together?|4 days|9 days|5 days|6 days|Together they do 1/6 + 1/12 = 1/4 of the job per day, so they need 4 days.
+A can finish a job in 15 days and B in 30 days. In how many days can they finish it together?|10 days|22.5 days|11 days|15 days|Together they do 1/15 + 1/30 = 1/10 of the job per day, so they need 10 days.
+#Leaving and Joining
+A can do a piece of work in 12 days and B in 20 days. A works alone for 6 days and leaves. In how many days can B finish the rest?|10 days|14 days|12 days|9 days|A does 6/12 of the work. The rest is 0.5, and B needs 0.5 × 20 = 10 days.
+A can do a piece of work in 18 days and B in 30 days. A works alone for 6 days and leaves. In how many days can B finish the rest?|20 days|24 days|22 days|19 days|A does 6/18 of the work. The rest is 2/3, and B needs 2/3 × 30 = 20 days.
+A can do a piece of work in 20 days and B in 12 days. A works alone for 5 days and leaves. In how many days can B finish the rest?|9 days|7 days|11 days|8 days|A does 5/20 of the work. The rest is 0.75, and B needs 0.75 × 12 = 9 days.
+A can do a piece of work in 20 days and B in 30 days. A works alone for 4 days and leaves. In how many days can B finish the rest?|24 days|26 days|23 days|30 days|A does 4/20 of the work. The rest is 0.8, and B needs 0.8 × 30 = 24 days.
+A can do a piece of work in 15 days and B in 24 days. A works alone for 5 days and leaves. In how many days can B finish the rest?|16 days|19 days|18 days|15 days|A does 5/15 of the work. The rest is 2/3, and B needs 2/3 × 24 = 16 days.
+A can do a piece of work in 10 days and B in 20 days. A works alone for 3 days and leaves. In how many days can B finish the rest?|14 days|17 days|16 days|13 days|A does 3/10 of the work. The rest is 0.7, and B needs 0.7 × 20 = 14 days.
+A and B can do a job in 12 and 60 days. They work together for 4 days, then A leaves. How many more days will B take?|36 days|40 days|37 days|35 days|In 4 days they do 0.4 of the job. B finishes the remaining 0.6 in 0.6 × 60 = 36 days.
+A and B can do a job in 10 and 60 days. They work together for 4 days, then A leaves. How many more days will B take?|32 days|36 days|33 days|31 days|In 4 days they do 7/15 of the job. B finishes the remaining 8/15 in 8/15 × 60 = 32 days.
+A and B can do a job in 10 and 30 days. They work together for 4 days, then A leaves. How many more days will B take?|14 days|18 days|15 days|13 days|In 4 days they do 8/15 of the job. B finishes the remaining 7/15 in 7/15 × 30 = 14 days.
+A and B can do a job in 40 and 30 days. They work together for 4 days, then A leaves. How many more days will B take?|23 days|27 days|24 days|22 days|In 4 days they do 7/30 of the job. B finishes the remaining 23/30 in 23/30 × 30 = 23 days.
+A and B can do a job in 20 and 10 days. They work together for 4 days, then A leaves. How many more days will B take?|4 days|8 days|5 days|3 days|In 4 days they do 0.6 of the job. B finishes the remaining 0.4 in 0.4 × 10 = 4 days.
+#Men and Days
+27 workers can complete a road in 24 days. How many days will 36 workers take at the same rate?|18 days|32 days|20 days|24 days|Work = 27 × 24 = 648 worker-days, so 36 workers need 648/36 = 18 days.
+7 workers can complete a road in 26 days. How many days will 26 workers take at the same rate?|7 days|11 days|9 days|26 days|Work = 7 × 26 = 182 worker-days, so 26 workers need 182/26 = 7 days.
+30 workers can complete a road in 8 days. How many days will 6 workers take at the same rate?|40 days|44 days|42 days|8 days|Work = 30 × 8 = 240 worker-days, so 6 workers need 240/6 = 40 days.
+21 workers can complete a road in 10 days. How many days will 35 workers take at the same rate?|6 days|10 days|8 days|5 days|Work = 21 × 10 = 210 worker-days, so 35 workers need 210/35 = 6 days.
+18 workers can complete a road in 9 days. How many days will 27 workers take at the same rate?|6 days|10 days|8 days|9 days|Work = 18 × 9 = 162 worker-days, so 27 workers need 162/27 = 6 days.
+#Pipes and Cisterns
+Two pipes fill a tank in 12 and 15 minutes, and a third empties it in 10 minutes. If all three are open, how long does the empty tank take to fill?|20 minutes|22 minutes|4 minutes|25 minutes|Net rate = 1/12 + 1/15 − 1/10 = 1/20, so the tank fills in 20 minutes.
+Two pipes fill a tank in 20 and 15 minutes, and a third empties it in 12 minutes. If all three are open, how long does the empty tank take to fill?|30 minutes|32 minutes|5 minutes|35 minutes|Net rate = 1/20 + 1/15 − 1/12 = 1/30, so the tank fills in 30 minutes.
+Two pipes fill a tank in 40 and 60 minutes, and a third empties it in 30 minutes. If all three are open, how long does the empty tank take to fill?|120 minutes|122 minutes|13 1/3 minutes|125 minutes|Net rate = 1/40 + 1/60 − 1/30 = 1/120, so the tank fills in 120 minutes.
+Two pipes fill a tank in 15 and 40 minutes, and a third empties it in 12 minutes. If all three are open, how long does the empty tank take to fill?|120 minutes|122 minutes|5 5/7 minutes|125 minutes|Net rate = 1/15 + 1/40 − 1/12 = 1/120, so the tank fills in 120 minutes.
+Two pipes fill a tank in 40 and 15 minutes, and a third empties it in 20 minutes. If all three are open, how long does the empty tank take to fill?|24 minutes|26 minutes|7 1/17 minutes|29 minutes|Net rate = 1/40 + 1/15 − 1/20 = 1/24, so the tank fills in 24 minutes.
+Two pipes fill a tank in 40 and 24 minutes, and a third empties it in 20 minutes. If all three are open, how long does the empty tank take to fill?|60 minutes|62 minutes|8 4/7 minutes|65 minutes|Net rate = 1/40 + 1/24 − 1/20 = 1/60, so the tank fills in 60 minutes.
+A pipe fills a tank in 7 hours, but because of a leak it takes 8 hours. In how many hours can the leak alone empty the full tank?|56 hours|8 hours|3 11/15 hours|60 hours|Leak rate = 1/7 − 1/8 = 1/56, so it empties the tank in 56 hours.
+A pipe fills a tank in 10 hours, but because of a leak it takes 14 hours. In how many hours can the leak alone empty the full tank?|35 hours|14 hours|5 5/6 hours|39 hours|Leak rate = 1/10 − 1/14 = 1/35, so it empties the tank in 35 hours.
+A pipe fills a tank in 12 hours, but because of a leak it takes 16 hours. In how many hours can the leak alone empty the full tank?|48 hours|16 hours|6 6/7 hours|52 hours|Leak rate = 1/12 − 1/16 = 1/48, so it empties the tank in 48 hours.
+A pipe fills a tank in 12 hours, but because of a leak it takes 13 hours. In how many hours can the leak alone empty the full tank?|156 hours|13 hours|6.24 hours|160 hours|Leak rate = 1/12 − 1/13 = 1/156, so it empties the tank in 156 hours.
+A pipe fills a tank in 6 hours, but because of a leak it takes 7 hours. In how many hours can the leak alone empty the full tank?|42 hours|7 hours|3 3/13 hours|46 hours|Leak rate = 1/6 − 1/7 = 1/42, so it empties the tank in 42 hours.

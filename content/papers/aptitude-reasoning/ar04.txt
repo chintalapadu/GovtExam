@@ -1,0 +1,31 @@
+##Ratio, Proportion and Partnership
+#Sharing
+₹5460 is divided among A, B and C in the ratio 7:4:3. What is the share of A?|₹2730|₹1560|₹1170|₹3120|Total parts = 14, one part = ₹390. The share of A = 7 × 390 = ₹2730.
+₹2500 is divided among A, B and C in the ratio 5:3:2. What is the share of B?|₹750|₹1250|₹500|₹1000|Total parts = 10, one part = ₹250. The share of B = 3 × 250 = ₹750.
+₹1620 is divided among A, B and C in the ratio 3:8:7. What is the share of B?|₹720|₹270|₹630|₹810|Total parts = 18, one part = ₹90. The share of B = 8 × 90 = ₹720.
+₹8740 is divided among A, B and C in the ratio 6:9:4. What is the share of A?|₹2760|₹4140|₹1840|₹3220|Total parts = 19, one part = ₹460. The share of A = 6 × 460 = ₹2760.
+₹2400 is divided among A, B and C in the ratio 7:5:8. What is the share of C?|₹960|₹840|₹600|₹1080|Total parts = 20, one part = ₹120. The share of C = 8 × 120 = ₹960.
+A bag has ₹1, 50 paise and 25 paise coins in the ratio 2:7:5. If the total value is ₹108, how many 50 paise coins are there?|112|32|80|119|For k parts the value is 2k + 7k/2 + 5k/4 = ₹108, so k = 16. The 50 paise coins number 7 × 16 = 112.
+A bag has ₹1, 50 paise and 25 paise coins in the ratio 7:6:4. If the total value is ₹209, how many 50 paise coins are there?|114|133|76|120|For k parts the value is 7k + 6k/2 + 4k/4 = ₹209, so k = 19. The 50 paise coins number 6 × 19 = 114.
+A bag has ₹1, 50 paise and 25 paise coins in the ratio 5:3:4. If the total value is ₹60, how many 50 paise coins are there?|24|40|32|27|For k parts the value is 5k + 3k/2 + 4k/4 = ₹60, so k = 8. The 50 paise coins number 3 × 8 = 24.
+A bag has ₹1, 50 paise and 25 paise coins in the ratio 4:7:6. If the total value is ₹27, how many 50 paise coins are there?|21|12|18|28|For k parts the value is 4k + 7k/2 + 6k/4 = ₹27, so k = 3. The 50 paise coins number 7 × 3 = 21.
+#Combining Ratios
+If A:B = 5:7 and B:C = 9:7, what is A:B:C?|45:63:49|5:7:7|49:63:45|5:16:7|Make B equal in both: A:B:C = 5×9 : 7×9 : 7×7 = 45:63:49.
+If A:B = 9:8 and B:C = 7:4, what is A:B:C?|63:56:32|9:8:4|32:56:63|9:15:4|Make B equal in both: A:B:C = 9×7 : 8×7 : 8×4 = 63:56:32.
+If A:B = 5:9 and B:C = 5:7, what is A:B:C?|25:45:63|5:9:7|63:45:25|5:14:7|Make B equal in both: A:B:C = 5×5 : 9×5 : 9×7 = 25:45:63.
+If A:B = 6:7 and B:C = 3:7, what is A:B:C?|18:21:49|6:7:7|49:21:18|6:10:7|Make B equal in both: A:B:C = 6×3 : 7×3 : 7×7 = 18:21:49.
+If A:B = 6:5 and B:C = 7:4, what is A:B:C?|42:35:20|6:5:4|20:35:42|6:12:4|Make B equal in both: A:B:C = 6×7 : 5×7 : 5×4 = 42:35:20.
+If A:B = 6:7 and B:C = 2:5, what is A:B:C?|12:14:35|6:7:5|35:14:12|6:9:5|Make B equal in both: A:B:C = 6×2 : 7×2 : 7×5 = 12:14:35.
+Two numbers are in the ratio 4:7. If 5 is added to each, the ratio becomes 3:5. What is the larger number?|70|40|75|77|Let the numbers be 4k and 7k. Solving (4k + 5)/(7k + 5) = 3/5 gives k = 10, so the larger is 70.
+Two numbers are in the ratio 2:3. If 10 is added to each, the ratio becomes 3:4. What is the larger number?|30|20|40|33|Let the numbers be 2k and 3k. Solving (2k + 10)/(3k + 10) = 3/4 gives k = 10, so the larger is 30.
+Two numbers are in the ratio 3:8. If 12 is added to each, the ratio becomes 4:9. What is the larger number?|96|36|108|104|Let the numbers be 3k and 8k. Solving (3k + 12)/(8k + 12) = 4/9 gives k = 12, so the larger is 96.
+Two numbers are in the ratio 2:7. If 11 is added to each, the ratio becomes 3:8. What is the larger number?|77|22|88|84|Let the numbers be 2k and 7k. Solving (2k + 11)/(7k + 11) = 3/8 gives k = 11, so the larger is 77.
+Two numbers are in the ratio 3:4. If 9 is added to each, the ratio becomes 4:5. What is the larger number?|36|27|45|40|Let the numbers be 3k and 4k. Solving (3k + 9)/(4k + 9) = 4/5 gives k = 9, so the larger is 36.
+Two numbers are in the ratio 2:9. If 6 is added to each, the ratio becomes 1:3. What is the larger number?|36|8|42|45|Let the numbers be 2k and 9k. Solving (2k + 6)/(9k + 6) = 1/3 gives k = 4, so the larger is 36.
+#Partnership
+A invests ₹2000 for 9 months and B invests ₹10000 for 6 months in a business. Out of a profit of ₹24700, what is the share of A?|₹5700|₹19000|₹12350|₹5800|Profit is shared as capital × time = 18:60 = 3:10. A gets 3/13 of ₹24700 = ₹5700.
+A invests ₹10000 for 11 months and B invests ₹3000 for 5 months in a business. Out of a profit of ₹17500, what is the share of A?|₹15400|₹2100|₹8750|₹15500|Profit is shared as capital × time = 110:15 = 22:3. A gets 22/25 of ₹17500 = ₹15400.
+A invests ₹5000 for 12 months and B invests ₹4000 for 6 months in a business. Out of a profit of ₹12600, what is the share of A?|₹9000|₹3600|₹6300|₹9100|Profit is shared as capital × time = 60:24 = 5:2. A gets 5/7 of ₹12600 = ₹9000.
+A invests ₹7000 for 8 months and B invests ₹8000 for 5 months in a business. Out of a profit of ₹19200, what is the share of A?|₹11200|₹8000|₹9600|₹11300|Profit is shared as capital × time = 56:40 = 7:5. A gets 7/12 of ₹19200 = ₹11200.
+A invests ₹4000 for 12 months and B invests ₹11000 for 6 months in a business. Out of a profit of ₹32300, what is the share of A?|₹13600|₹18700|₹16150|₹13700|Profit is shared as capital × time = 48:66 = 8:11. A gets 8/19 of ₹32300 = ₹13600.
+A invests ₹10000 for 6 months and B invests ₹3000 for 3 months in a business. Out of a profit of ₹32200, what is the share of A?|₹28000|₹4200|₹16100|₹28100|Profit is shared as capital × time = 60:9 = 20:3. A gets 20/23 of ₹32200 = ₹28000.

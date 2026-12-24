@@ -26,6 +26,12 @@ const assigned = (file, name) => {
 }
 
 const TELUGU = /[\u0C00-\u0C7F]/
+/** A number made from the question text (32-bit FNV-1a). */
+const textId = (s) => {
+  let h = 0x811c9dc5
+  for (const ch of s) h = Math.imul(h ^ ch.codePointAt(0), 0x01000193) >>> 0
+  return h
+}
 const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
 // ---------- Bilingual "English / తెలుగు" strings (Group 2 file) ----------
@@ -157,6 +163,8 @@ function addBank(meta, rows, extra = {}) {
     return {
       id: s.id, name: s.name, nameTe: s.nameTe, subtitle: s.subtitle,
       count: s.questions.length, topics: [...s.topics.values()],
+      // questions per level, only where a paper mixes levels
+      ...(meta.exam && { levels: [1, 2, 3].map((d) => s.questions.filter((q) => q.d === d).length) }),
     }
   })
   if (new Set(list.map((s) => s.id)).size !== list.length) throw new Error(`Duplicate section in ${meta.id}`)
@@ -327,13 +335,72 @@ simple('Science_Technology.html', {
       id: 'ss-methods', title: 'Social Studies Teaching Methods', tag: 'B.Ed. and TET', bilingual: true, sectionLabel: 'Chapters',
       blurb: 'Aims, methods, planning and evaluation in teaching social studies, from a Telugu B.Ed. textbook.',
     },
+    // Aptitude papers. level: 1 easy, 2 medium, 3 hard. A question may set its own level in a seventh field.
+    // stableIds: the id comes from the question text, so saved progress survives edits to the files.
+    {
+      id: 'aptitude-basics', title: 'Aptitude & Reasoning: Easy', tag: 'Group 2 level and below', sectionLabel: 'Topics', level: 1, stableIds: true,
+      blurb: 'Short aptitude and reasoning questions for Group 2, Group 3, Group 4, Secretariat, MTS and constable exams.',
+    },
+    {
+      id: 'aptitude-reasoning', title: 'Aptitude & Reasoning: Medium', tag: 'SSC · Banking · CSAT · APPSC', sectionLabel: 'Topics', level: 2, stableIds: true,
+      blurb: 'Quantitative aptitude and logical reasoning practice, topic by topic, with a worked explanation for every answer.',
+    },
+    // exam.tests are ready-made timed tests. mix: share of easy, medium and hard questions.
+    {
+      id: 'ap-constable', title: 'AP Police Constable', tag: 'SLPRB prelims', sectionLabel: 'Topics', stableIds: true,
+      blurb: 'Arithmetic and reasoning in the style of the constable preliminary test.',
+      exam: {
+        order: 1, overall: 'Easy to moderate',
+        pattern: 'Prelims: 200 questions in 180 minutes. About 45 are arithmetic and reasoning, going by past papers.',
+        tests: [{ name: 'Exam-style test', count: 45, minutes: 40, negative: 0, mix: [0.5, 0.4, 0.1] }],
+      },
+    },
+    {
+      id: 'ap-si', title: 'AP Police SI', tag: 'SLPRB prelims, Paper 1', sectionLabel: 'Topics', stableIds: true,
+      blurb: 'Arithmetic and mental ability in the style of the Sub-Inspector preliminary test.',
+      exam: {
+        order: 3, overall: 'Moderate',
+        pattern: 'Paper 1: 100 arithmetic and reasoning questions in 180 minutes, SSC standard.',
+        tests: [{ name: 'Exam-style test', count: 100, minutes: 180, negative: 0, mix: [0.25, 0.5, 0.25] }],
+      },
+    },
+    {
+      id: 'appsc-group-2-aptitude', title: 'APPSC Group 2', tag: 'Screening test, Mental Ability', sectionLabel: 'Topics', stableIds: true,
+      blurb: 'Mental ability, logical reasoning and basic numeracy for the Group 2 screening test.',
+      exam: {
+        order: 2, overall: 'Moderate',
+        pattern: 'Screening test: 30 of the 150 questions, about one minute each. A wrong answer costs one third of a mark.',
+        tests: [{ name: 'Exam-style test', count: 30, minutes: 30, negative: 0.33, mix: [0.3, 0.5, 0.2] }],
+      },
+    },
+    {
+      id: 'appsc-group-1-aptitude', title: 'APPSC Group 1', tag: 'Prelims, Paper II', sectionLabel: 'Topics', stableIds: true,
+      blurb: 'General mental ability and administrative decisions for the Group 1 preliminary test.',
+      exam: {
+        order: 5, overall: 'Moderate to hard',
+        pattern: 'Paper II: 60 of the 120 questions, about one minute each. A wrong answer costs one third of a mark.',
+        tests: [{ name: 'Exam-style test', count: 60, minutes: 60, negative: 0.33, mix: [0.15, 0.5, 0.35] }],
+      },
+    },
+    {
+      id: 'bank-exams', title: 'Bank Exams', tag: 'IBPS RRB and PO prelims', sectionLabel: 'Topics', stableIds: true,
+      blurb: 'Quantitative aptitude and reasoning for bank clerk and officer prelims.',
+      exam: {
+        order: 4, overall: 'Clerk: easy. PO: moderate',
+        pattern: 'RRB clerk prelims: 80 questions in 45 minutes. PO prelims: 70 aptitude and reasoning questions. A wrong answer costs a quarter of a mark.',
+        tests: [
+          { name: 'Clerk-style test', count: 80, minutes: 45, negative: 0.25, mix: [0.8, 0.2, 0] },
+          { name: 'PO-style test', count: 70, minutes: 40, negative: 0.25, mix: [0.15, 0.6, 0.25] },
+        ],
+      },
+    },
   ]
   for (const meta of papers) {
     const dir = path.join(root, 'content', 'papers', meta.id)
     if (!fs.existsSync(dir)) continue
     const fields = meta.bilingual ? 12 : 6
     const rows = []
-    let id = 0
+    let count = 0
     for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.txt')).sort()) {
       let section = ''
       let sectionTe
@@ -345,18 +412,22 @@ simple('Science_Technology.html', {
         if (l.startsWith('##')) { [section, sectionTe] = l.slice(2).split('~').map((x) => x.trim()); continue }
         if (l.startsWith('#')) { [topic, topicTe] = l.slice(1).split('~').map((x) => x.trim()); continue }
         const p = l.split('|').map((x) => x.trim())
-        if (p.length !== fields || p.some((x) => !x)) throw new Error(`Bad line in ${meta.id}/${file}: ${l.slice(0, 60)}`)
-        id++
+        const level = p.length === fields + 1 ? +p.pop() : meta.level
+        if (p.length !== fields || p.some((x) => !x) || ![undefined, 1, 2, 3].includes(level)) throw new Error(`Bad line in ${meta.id}/${file}: ${l.slice(0, 60)}`)
+        count++
+        const id = meta.stableIds ? textId(p[0]) : count
         const a = (id * 7 + Math.floor(id / 4)) % 4
         const place = (list) => [...list.slice(1, a + 1), list[0], ...list.slice(a + 1)]
         const question = meta.bilingual
           ? { q: p[0], qt: p[1], o: place([p[2], p[4], p[6], p[8]]), ot: place([p[3], p[5], p[7], p[9]]), a, e: p[10], et: p[11] }
           : { q: p[0], o: place([p[1], p[2], p[3], p[4]]), a, e: p[5] }
+        if (level) question.d = level
         rows.push({ id, section, sectionTe, topic, topicTe, question })
       }
     }
-    const { id: bankId, ...rest } = meta
-    addBank({ id: bankId, ...rest }, rows)
+    const { stableIds, ...rest } = meta
+    if (stableIds && new Set(rows.map((r) => r.id)).size !== rows.length) throw new Error(`Repeated question in ${meta.id}`)
+    addBank(rest, rows)
   }
 }
 

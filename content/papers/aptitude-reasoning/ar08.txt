@@ -1,0 +1,33 @@
+##Simple and Compound Interest
+#Simple Interest
+What is the simple interest on ₹14000 at 10% a year for 4 years?|₹5600|₹7000|₹4200|₹5650|SI = 14000 × 10 × 4/100 = ₹5600.
+What is the simple interest on ₹6000 at 8% a year for 5 years?|₹2400|₹2880|₹1920|₹2450|SI = 6000 × 8 × 5/100 = ₹2400.
+What is the simple interest on ₹18250 at 12% a year for 2 years?|₹4380|₹6570|₹2190|₹4430|SI = 18250 × 12 × 2/100 = ₹4380.
+What is the simple interest on ₹10750 at 12% a year for 3 years?|₹3870|₹5160|₹2580|₹3920|SI = 10750 × 12 × 3/100 = ₹3870.
+At what rate of simple interest per year is it true that a sum becomes three times itself in 8 years?|25%|37.5%|14.5%|26%|Interest is 2 times the principal, so rate = 2 × 100/8 = 25%.
+At what rate of simple interest per year is it true that a sum becomes four times itself in 12 years?|25%|33 1/3%|10 1/3%|26%|Interest is 3 times the principal, so rate = 3 × 100/12 = 25%.
+At what rate of simple interest per year is it true that a sum doubles in 25 years?|4%|8%|6%|5%|Interest is 1 times the principal, so rate = 1 × 100/25 = 4%.
+At what rate of simple interest per year is it true that a sum becomes four times itself in 25 years?|12%|16%|6%|13%|Interest is 3 times the principal, so rate = 3 × 100/25 = 12%.
+At what rate of simple interest per year is it true that a sum becomes five times itself in 25 years?|16%|20%|6%|17%|Interest is 4 times the principal, so rate = 4 × 100/25 = 16%.
+A sum at simple interest amounts to ₹3472 in 2 years and ₹4216 in 6 years. What is the sum?|₹3100|₹3200|₹3000|₹3300|Interest for 4 years = ₹744, so ₹186 a year. Sum = 3472 − 2 × 186 = ₹3100.
+A sum at simple interest amounts to ₹4510 in 2 years and ₹5330 in 6 years. What is the sum?|₹4100|₹4200|₹4000|₹4300|Interest for 4 years = ₹820, so ₹205 a year. Sum = 4510 − 2 × 205 = ₹4100.
+A sum at simple interest amounts to ₹5800 in 2 years and ₹7000 in 5 years. What is the sum?|₹5000|₹5100|₹4900|₹5200|Interest for 3 years = ₹1200, so ₹400 a year. Sum = 5800 − 2 × 400 = ₹5000.
+A sum at simple interest amounts to ₹1320 in 2 years and ₹1760 in 6 years. What is the sum?|₹1100|₹1200|₹1000|₹1300|Interest for 4 years = ₹440, so ₹110 a year. Sum = 1320 − 2 × 110 = ₹1100.
+#Compound Interest
+What is the compound interest on ₹11600 at 5% a year for 2 years, compounded yearly?|₹1189|₹1160|₹12789|₹1769|Amount = 11600 × (105/100)^2 = ₹12789. Interest = ₹1189.
+What is the compound interest on ₹7200 at 5% a year for 2 years, compounded yearly?|₹738|₹720|₹7938|₹1098|Amount = 7200 × (105/100)^2 = ₹7938. Interest = ₹738.
+What is the compound interest on ₹8800 at 20% a year for 2 years, compounded yearly?|₹3872|₹3520|₹12672|₹5632|Amount = 8800 × (120/100)^2 = ₹12672. Interest = ₹3872.
+What is the compound interest on ₹3200 at 15% a year for 2 years, compounded yearly?|₹1032|₹960|₹4232|₹1512|Amount = 3200 × (115/100)^2 = ₹4232. Interest = ₹1032.
+What is the compound interest on ₹15600 at 15% a year for 2 years, compounded yearly?|₹5031|₹4680|₹20631|₹7371|Amount = 15600 × (115/100)^2 = ₹20631. Interest = ₹5031.
+What is the compound interest on ₹2000 at 20% a year for 2 years, compounded yearly?|₹880|₹800|₹2880|₹1280|Amount = 2000 × (120/100)^2 = ₹2880. Interest = ₹880.
+The difference between compound and simple interest on a sum for 2 years at 20% a year is ₹416. What is the sum?|₹10400|₹20800|₹10900|₹10000|For 2 years the difference = P(r/100)². So P = 416 × (100/20)² = ₹10400.
+The difference between compound and simple interest on a sum for 2 years at 5% a year is ₹36. What is the sum?|₹14400|₹28800|₹14900|₹14000|For 2 years the difference = P(r/100)². So P = 36 × (100/5)² = ₹14400.
+The difference between compound and simple interest on a sum for 2 years at 10% a year is ₹110. What is the sum?|₹11000|₹22000|₹11500|₹10600|For 2 years the difference = P(r/100)². So P = 110 × (100/10)² = ₹11000.
+The difference between compound and simple interest on a sum for 2 years at 10% a year is ₹54. What is the sum?|₹5400|₹10800|₹5900|₹5000|For 2 years the difference = P(r/100)². So P = 54 × (100/10)² = ₹5400.
+The difference between compound and simple interest on a sum for 2 years at 20% a year is ₹504. What is the sum?|₹12600|₹25200|₹13100|₹12200|For 2 years the difference = P(r/100)². So P = 504 × (100/20)² = ₹12600.
+The difference between compound and simple interest on a sum for 2 years at 15% a year is ₹297. What is the sum?|₹13200|₹26400|₹13700|₹12800|For 2 years the difference = P(r/100)². So P = 297 × (100/15)² = ₹13200.
+A sum at compound interest becomes 3 times itself in 7 years. In how many years will it become 27 times itself?|21 years|189 years|28 years|10 years|27 = 3^3, so it takes 3 × 7 = 21 years.
+A sum at compound interest becomes 3 times itself in 8 years. In how many years will it become 9 times itself?|16 years|72 years|24 years|10 years|9 = 3^2, so it takes 2 × 8 = 16 years.
+A sum at compound interest becomes 3 times itself in 5 years. In how many years will it become 27 times itself?|15 years|135 years|20 years|8 years|27 = 3^3, so it takes 3 × 5 = 15 years.
+A sum at compound interest becomes 3 times itself in 6 years. In how many years will it become 27 times itself?|18 years|162 years|24 years|9 years|27 = 3^3, so it takes 3 × 6 = 18 years.
+A sum at compound interest becomes 2 times itself in 8 years. In how many years will it become 8 times itself?|24 years|64 years|32 years|11 years|8 = 2^3, so it takes 3 × 8 = 24 years.

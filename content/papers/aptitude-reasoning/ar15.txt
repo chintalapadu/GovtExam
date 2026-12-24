@@ -1,0 +1,34 @@
+##Coding and Decoding
+#Letter Shift
+In a code, SUGAR is written as QSEYP. How is TABLE written in that code?|RYZJC|SZAKD|VCDNG|RYZCJ|Each letter moves 2 places back, so TABLE becomes RYZJC.
+In a code, FLAME is written as EKZLD. How is GRAPE written in that code?|FQZOD|GRAPE|HSBQF|FQZDO|Each letter moves 1 place back, so GRAPE becomes FQZOD.
+In a code, QUEEN is written as NRBBK. How is PLANT written in that code?|MIXKQ|NJYLR|SODQW|MIXQK|Each letter moves 3 places back, so PLANT becomes MIXKQ.
+In a code, TIGER is written as UJHFS. How is HOUSE written in that code?|IPVTF|JQWUG|GNTRD|IPVFT|Each letter moves 1 place forward, so HOUSE becomes IPVTF.
+In a code, MANGO is written as KYLEM. How is STONE written in that code?|QRMLC|RSNMD|UVQPG|QRMCL|Each letter moves 2 places back, so STONE becomes QRMLC.
+In a code, PLANT is written as RNCPV. How is TRAIN written in that code?|VTCKP|WUDLQ|RPYGL|VTCPK|Each letter moves 2 places forward, so TRAIN becomes VTCKP.
+In a code, GRAPE is written as JUDSH. How is HOUSE written in that code?|KRXVH|LSYWI|ELRPB|KRXHV|Each letter moves 3 places forward, so HOUSE becomes KRXVH.
+#Reversal
+In a code, PAPER is written as SFQBQ. How is QUEEN written in that code?|OFFVR|RVFFO|PGGWS|OFFRV|The word is reversed and each letter moves 1 place forward, so QUEEN becomes OFFVR.
+In a code, CHAIR is written as RIAHC. How is TABLE written in that code?|ELBAT|FMCBU|ELBTA|DKAZS|The word is reversed, so TABLE becomes ELBAT.
+In a code, TRAIN is written as NIART. How is CHAIR written in that code?|RIAHC|SJBID|RIACH|QHZGB|The word is reversed, so CHAIR becomes RIAHC.
+In a code, HOUSE is written as DRTNG. How is PAPER written in that code?|QDOZO|OZODQ|REPAP|QDOOZ|The word is reversed and each letter moves 1 place back, so PAPER becomes QDOZO.
+In a code, MONEY is written as ZFOPN. How is CHAIR written in that code?|SJBID|DIBJS|TKCJE|SJBDI|The word is reversed and each letter moves 1 place forward, so CHAIR becomes SJBID.
+#Opposite Letters
+In a code, LIGHT is written as ORTSG. How is QUEEN written in that code?|JFVVM|KGWWN|MVVFJ|JFVMV|Each letter is replaced by its opposite in the alphabet (A↔Z, B↔Y), so QUEEN becomes JFVVM.
+In a code, SUGAR is written as HFTZI. How is PAPER written in that code?|KZKVI|LALWJ|IVKZK|KZKIV|Each letter is replaced by its opposite in the alphabet (A↔Z, B↔Y), so PAPER becomes KZKVI.
+In a code, SUGAR is written as HFTZI. How is CLOUD written in that code?|XOLFW|YPMGX|WFLOX|XOLWF|Each letter is replaced by its opposite in the alphabet (A↔Z, B↔Y), so CLOUD becomes XOLFW.
+In a code, TRAIN is written as GIZRM. How is CLOUD written in that code?|XOLFW|YPMGX|WFLOX|XOLWF|Each letter is replaced by its opposite in the alphabet (A↔Z, B↔Y), so CLOUD becomes XOLFW.
+#Number Codes
+If MANGO is coded as 50, what is the code for QUEEN?|62|63|60|67|Add the alphabet positions: 17 + 21 + 5 + 5 + 14 = 62.
+If PLANT is coded as 63, what is the code for TRAIN?|62|63|60|67|Add the alphabet positions: 20 + 18 + 1 + 9 + 14 = 62.
+If RIVER is coded as 72, what is the code for TABLE?|40|41|38|45|Add the alphabet positions: 20 + 1 + 2 + 12 + 5 = 40.
+If RIVER is coded as 72, what is the code for TRAIN?|62|63|60|67|Add the alphabet positions: 20 + 18 + 1 + 9 + 14 = 62.
+If FLAME is coded as 37, what is the code for SUN?|54|55|52|57|Add the alphabet positions: 19 + 21 + 14 = 54.
+If TABLE is coded as 40, what is the code for TRAIN?|62|63|60|67|Add the alphabet positions: 20 + 18 + 1 + 9 + 14 = 62.
+#Sentence Codes
+In a code, 'bird water clean' is 'na ti ro' and 'bird flies high' is 'na ku sa'. Which word stands for 'bird'?|na|ti|ro|ku|'bird' is the only word in both sentences and 'na' is the only code in both.
+In a code, 'very big is' is 'de na fo' and 'very bird good' is 'ti de sa'. Which word stands for 'very'?|de|na|fo|ti|'very' is the only word in both sentences and 'de' is the only code in both.
+In a code, 'is blue big' is 'sa fo de' and 'is house sky' is 'na sa pa'. Which word stands for 'is'?|sa|fo|de|na|'is' is the only word in both sentences and 'sa' is the only code in both.
+In a code, 'high blue water' is 'na mi pa' and 'high sky flies' is 'pa ro ti'. Which word stands for 'high'?|pa|na|mi|ro|'high' is the only word in both sentences and 'pa' is the only code in both.
+In a code, 'big blue clean' is 'fo na de' and 'big is very' is 'de lo ti'. Which word stands for 'big'?|de|fo|na|lo|'big' is the only word in both sentences and 'de' is the only code in both.
+In a code, 'water house high' is 'ti na ku' and 'water good very' is 'lo ro ti'. Which word stands for 'water'?|ti|na|ku|lo|'water' is the only word in both sentences and 'ti' is the only code in both.

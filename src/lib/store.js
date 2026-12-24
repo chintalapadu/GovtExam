@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { readPrefs } from './look.js'
 
 const KEY = 'govt-exam-practice-v1'
 
@@ -11,13 +12,13 @@ const initial = {
   tests: [], // finished tests, newest first
   active: null, // test in progress
   last: null, // { path, bank, label } of the last practice page
-  prefs: { theme: 'auto', lang: 'both', large: false },
+  prefs: readPrefs(), // { mode, palette, size, lang }
 }
 
 function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY))
-    if (raw && typeof raw === 'object') return { ...initial, ...raw, prefs: { ...initial.prefs, ...raw.prefs } }
+    if (raw && typeof raw === 'object') return { ...initial, ...raw, prefs: readPrefs(raw.prefs) }
   } catch {
     // Private mode or damaged data: start fresh.
   }
@@ -103,6 +104,8 @@ export const setLast = (last) => set({ last })
 export const setActive = (active) => set({ active })
 export const finishTest = (test) => set({ active: null, tests: [test, ...state.tests].slice(0, 30) })
 export const resetAll = () => set({ ...initial, prefs: state.prefs })
+
+export const percent = (part, whole) => `${Math.round((part / whole) * 100)}%`
 
 /** Right, wrong and total answered for one section. */
 export function tally(sectionAnswers) {
