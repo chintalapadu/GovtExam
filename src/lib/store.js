@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { readPrefs } from './look.js'
+import { remark } from './remark.js'
 
 const KEY = 'govt-exam-practice-v1'
 
@@ -12,13 +13,17 @@ const initial = {
   tests: [], // finished tests, newest first
   active: null, // test in progress
   last: null, // { path, bank, label } of the last practice page
+  remarked: 1, // saved answers were checked against the corrected questions
   prefs: readPrefs(), // { mode, palette, size, lang }
 }
 
 function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY))
-    if (raw && typeof raw === 'object') return { ...initial, ...raw, prefs: readPrefs(raw.prefs) }
+    if (raw && typeof raw === 'object') {
+      const answers = raw.remarked ? raw.answers : remark(raw.answers || {})
+      return { ...initial, ...raw, answers: answers || {}, remarked: 1, prefs: readPrefs(raw.prefs) }
+    }
   } catch {
     // Private mode or damaged data: start fresh.
   }

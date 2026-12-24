@@ -70,7 +70,7 @@ What CRAR level did Narasimham Committee-II recommend?|10 per cent|8 per cent|12
 What was the interest rate under the Differential Rate of Interest scheme launched in 1972?|4 per cent per annum|8 per cent per annum|2 per cent per annum|10 per cent per annum|Under DRI banks must lend 1 per cent of previous year lending to the poorest at 4 per cent.
 What is the overall priority sector lending target for Indian domestic banks?|40 per cent of total lending|32 per cent|75 per cent|18 per cent|Indian banks must lend 40 per cent to the priority sector with sub-targets for agriculture and weaker sections.
 What share of total lending must Indian banks give to agriculture as a PSL sub-target?|18 per cent|10 per cent|25 per cent|40 per cent|18 per cent of total lending must go to agriculture.
-What is the PSL target for Regional Rural Banks and Small Finance Banks?|75 per cent|40 per cent|32 per cent|60 per cent|RRBs and small finance banks must lend 75 per cent to the priority sector.
+What is the priority sector lending target for Regional Rural Banks?|75 per cent|40 per cent|32 per cent|60 per cent|Regional Rural Banks must lend 75 per cent to the priority sector. Small finance banks had the same target until the RBI cut it to 60 per cent from 2025–26.
 #NPAs, IBC and Resolution of Bad Loans
 After how many days of non-servicing is a loan treated as an NPA?|90 days|30 days|180 days|365 days|The 90-day overdue norm was adopted in 2004.
 An NPA remaining so for more than 12 months is classified as what?|Doubtful asset|Sub-standard asset|Loss asset|Standard asset|Sub-standard is up to 12 months, doubtful more than 12 months.
