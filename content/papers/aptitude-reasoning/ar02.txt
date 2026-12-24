@@ -1,0 +1,38 @@
+##Percentage
+#Comparison
+Ravi's salary is 60% more than Suresh's. By what percent is Suresh's salary less than Ravi's?|37.5%|60%|30%|150%|Take Suresh's salary as 100, so Ravi's is 160. The difference 60 as a percent of 160 is 37.5%.
+Ravi's salary is 20% less than Suresh's. By what percent is Suresh's salary more than Ravi's?|25%|20%|10%|16 2/3%|Take Suresh's salary as 100, so Ravi's is 80. The difference 20 as a percent of 80 is 25%.
+Latha's salary is 60% less than Divya's. By what percent is Divya's salary more than Latha's?|150%|60%|30%|37.5%|Take Divya's salary as 100, so Latha's is 40. The difference 60 as a percent of 40 is 150%.
+Ravi's salary is 20% more than Suresh's. By what percent is Suresh's salary less than Ravi's?|16 2/3%|20%|10%|25%|Take Suresh's salary as 100, so Ravi's is 120. The difference 20 as a percent of 120 is 16 2/3%.
+Anita's salary is 20% less than Meena's. By what percent is Meena's salary more than Anita's?|25%|20%|10%|16 2/3%|Take Meena's salary as 100, so Anita's is 80. The difference 20 as a percent of 80 is 25%.
+Latha's salary is 20% less than Divya's. By what percent is Divya's salary more than Latha's?|25%|20%|10%|16 2/3%|Take Divya's salary as 100, so Latha's is 80. The difference 20 as a percent of 80 is 25%.
+Latha's salary is 25% more than Divya's. By what percent is Divya's salary less than Latha's?|20%|25%|12.5%|33 1/3%|Take Divya's salary as 100, so Latha's is 125. The difference 25 as a percent of 125 is 20%.
+#Successive Change
+A price rises by 20% and then rises by 25%. What is the overall percentage increase?|50%|45%|40%|53%|Net change = 20 + 25 + (20 × 25)/100 = 50%.
+A price rises by 40% and then falls by 25%. What is the overall percentage increase?|5%|15%|65%|25%|Net change = 40 − 25 − (40 × 25)/100 = 5%.
+A price rises by 40% and then falls by 10%. What is the overall percentage increase?|26%|30%|50%|34%|Net change = 40 − 10 − (40 × 10)/100 = 26%.
+A price rises by 10% and then rises by 20%. What is the overall percentage increase?|32%|30%|28%|35%|Net change = 10 + 20 + (10 × 20)/100 = 32%.
+A price rises by 30% and then rises by 30%. What is the overall percentage increase?|69%|60%|51%|72%|Net change = 30 + 30 + (30 × 30)/100 = 69%.
+A price rises by 10% and then rises by 25%. What is the overall percentage increase?|37.5%|35%|32.5%|40.5%|Net change = 10 + 25 + (10 × 25)/100 = 37.5%.
+The price of tea rises by 25%. By what percent must a family cut its use so that spending stays the same?|20%|25%|12.5%|33 1/3%|Reduction = 25/(100 + 25) × 100 = 20%.
+The price of tea rises by 100%. By what percent must a family cut its use so that spending stays the same?|50%|100%|75%|105%|Reduction = 100/(100 + 100) × 100 = 50%.
+The price of rice rises by 60%. By what percent must a family cut its use so that spending stays the same?|37.5%|60%|30%|150%|Reduction = 60/(100 + 60) × 100 = 37.5%.
+The price of tea rises by 10%. By what percent must a family cut its use so that spending stays the same?|9 1/11%|10%|5%|11 1/9%|Reduction = 10/(100 + 10) × 100 = 9 1/11%.
+The price of cooking oil rises by 100%. By what percent must a family cut its use so that spending stays the same?|50%|100%|75%|105%|Reduction = 100/(100 + 100) × 100 = 50%.
+The price of tea rises by 60%. By what percent must a family cut its use so that spending stays the same?|37.5%|60%|30%|150%|Reduction = 60/(100 + 60) × 100 = 37.5%.
+A person spends 25% of his income on rent and 20% of the remainder on food. If ₹1980 is left, what is his income?|₹3300|₹3500|₹3100|₹6600|What is left is 75% × 80% = 60% of income, so income = ₹3300.
+A person spends 30% of his income on rent and 10% of the remainder on food. If ₹1701 is left, what is his income?|₹2700|₹2900|₹2500|₹5400|What is left is 70% × 90% = 63% of income, so income = ₹2700.
+A person spends 40% of his income on rent and 25% of the remainder on food. If ₹1260 is left, what is his income?|₹2800|₹3000|₹2600|₹5600|What is left is 60% × 75% = 45% of income, so income = ₹2800.
+A person spends 30% of his income on rent and 10% of the remainder on food. If ₹1386 is left, what is his income?|₹2200|₹2400|₹2000|₹4400|What is left is 70% × 90% = 63% of income, so income = ₹2200.
+A person spends 25% of his income on rent and 50% of the remainder on food. If ₹900 is left, what is his income?|₹2400|₹2600|₹2200|₹4800|What is left is 75% × 50% = 37.5% of income, so income = ₹2400.
+#Marks and Elections
+A student needs 30% to pass an exam. He scores 125 marks and fails by 25 marks. What are the maximum marks?|500|550|450|600|Pass mark = 125 + 25 = 150, which is 30% of the maximum. Maximum = 150 × 100/30 = 500.
+A student needs 30% to pass an exam. He scores 65 marks and fails by 40 marks. What are the maximum marks?|350|400|300|450|Pass mark = 65 + 40 = 105, which is 30% of the maximum. Maximum = 105 × 100/30 = 350.
+A student needs 30% to pass an exam. He scores 60 marks and fails by 45 marks. What are the maximum marks?|350|400|300|450|Pass mark = 60 + 45 = 105, which is 30% of the maximum. Maximum = 105 × 100/30 = 350.
+A student needs 35% to pass an exam. He scores 125 marks and fails by 15 marks. What are the maximum marks?|400|450|350|500|Pass mark = 125 + 15 = 140, which is 35% of the maximum. Maximum = 140 × 100/35 = 400.
+A student needs 30% to pass an exam. He scores 75 marks and fails by 30 marks. What are the maximum marks?|350|400|300|450|Pass mark = 75 + 30 = 105, which is 30% of the maximum. Maximum = 105 × 100/30 = 350.
+In an election between two candidates, the winner got 52% of the valid votes and won by 196 votes. How many valid votes were polled?|4900|5400|4500|376|The margin is 52 − 48 = 4% of the votes. Total = 196 × 100/4 = 4900.
+In an election between two candidates, the winner got 54% of the valid votes and won by 176 votes. How many valid votes were polled?|2200|2700|1800|325|The margin is 54 − 46 = 8% of the votes. Total = 176 × 100/8 = 2200.
+In an election between two candidates, the winner got 60% of the valid votes and won by 1000 votes. How many valid votes were polled?|5000|5500|4600|1666|The margin is 60 − 40 = 20% of the votes. Total = 1000 × 100/20 = 5000.
+In an election between two candidates, the winner got 65% of the valid votes and won by 2610 votes. How many valid votes were polled?|8700|9200|8300|4015|The margin is 65 − 35 = 30% of the votes. Total = 2610 × 100/30 = 8700.
+In an election between two candidates, the winner got 52% of the valid votes and won by 244 votes. How many valid votes were polled?|6100|6600|5700|469|The margin is 52 − 48 = 4% of the votes. Total = 244 × 100/4 = 6100.

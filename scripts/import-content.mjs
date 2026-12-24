@@ -327,6 +327,10 @@ simple('Science_Technology.html', {
       id: 'ss-methods', title: 'Social Studies Teaching Methods', tag: 'B.Ed. and TET', bilingual: true, sectionLabel: 'Chapters',
       blurb: 'Aims, methods, planning and evaluation in teaching social studies, from a Telugu B.Ed. textbook.',
     },
+    {
+      id: 'aptitude-reasoning', title: 'Aptitude & Reasoning', tag: 'SSC · Banking · CSAT · APPSC', sectionLabel: 'Topics',
+      blurb: 'Quantitative aptitude and logical reasoning practice, topic by topic, with a worked explanation for every answer.',
+    },
   ]
   for (const meta of papers) {
     const dir = path.join(root, 'content', 'papers', meta.id)

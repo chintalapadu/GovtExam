@@ -1,0 +1,39 @@
+##Averages, Ages and Mixtures
+#Averages
+The average age of 24 students is 13 years. When the teacher is included, the average rises by 2 years. What is the age of the teacher?|63 years|61 years|15 years|64 years|Teacher = old average + (n + 1) × rise = 13 + 25 × 2 = 63 years.
+The average age of 15 students is 18 years. When the teacher is included, the average rises by 1 year. What is the age of the teacher?|34 years|33 years|19 years|35 years|Teacher = old average + (n + 1) × rise = 18 + 16 × 1 = 34 years.
+The average age of 39 students is 15 years. When the teacher is included, the average rises by 0.5 year. What is the age of the teacher?|35 years|34.5 years|15.5 years|36 years|Teacher = old average + (n + 1) × rise = 15 + 40 × 0.5 = 35 years.
+The average age of 27 students is 14 years. When the teacher is included, the average rises by 0.5 year. What is the age of the teacher?|28 years|27.5 years|14.5 years|29 years|Teacher = old average + (n + 1) × rise = 14 + 28 × 0.5 = 28 years.
+The average age of 9 students is 18 years. When the teacher is included, the average rises by 1 year. What is the age of the teacher?|28 years|27 years|19 years|29 years|Teacher = old average + (n + 1) × rise = 18 + 10 × 1 = 28 years.
+The average weight of 9 persons rises by 3 kg when a new person replaces one weighing 61 kg. What is the weight of the new person?|88 kg|64 kg|70 kg|34 kg|The total rises by 9 × 3 = 27 kg, so the new person weighs 61 + 27 = 88 kg.
+The average weight of 12 persons rises by 2 kg when a new person replaces one weighing 40 kg. What is the weight of the new person?|64 kg|42 kg|52 kg|16 kg|The total rises by 12 × 2 = 24 kg, so the new person weighs 40 + 24 = 64 kg.
+The average weight of 14 persons rises by 1 kg when a new person replaces one weighing 53 kg. What is the weight of the new person?|67 kg|54 kg|39 kg|68 kg|The total rises by 14 × 1 = 14 kg, so the new person weighs 53 + 14 = 67 kg.
+The average weight of 14 persons rises by 1 kg when a new person replaces one weighing 36 kg. What is the weight of the new person?|50 kg|37 kg|22 kg|51 kg|The total rises by 14 × 1 = 14 kg, so the new person weighs 36 + 14 = 50 kg.
+The average weight of 9 persons rises by 2 kg when a new person replaces one weighing 37 kg. What is the weight of the new person?|55 kg|39 kg|46 kg|19 kg|The total rises by 9 × 2 = 18 kg, so the new person weighs 37 + 18 = 55 kg.
+A batsman has an average of 39 runs in 19 innings. How many runs must he score in the next innings to raise the average by 2?|79|77|41|81|Needed = 20 × 41 − 19 × 39 = 79 runs.
+A batsman has an average of 35 runs in 16 innings. How many runs must he score in the next innings to raise the average by 4?|103|99|39|107|Needed = 17 × 39 − 16 × 35 = 103 runs.
+A batsman has an average of 28 runs in 14 innings. How many runs must he score in the next innings to raise the average by 2?|58|56|30|60|Needed = 15 × 30 − 14 × 28 = 58 runs.
+A batsman has an average of 38 runs in 11 innings. How many runs must he score in the next innings to raise the average by 3?|74|71|41|77|Needed = 12 × 41 − 11 × 38 = 74 runs.
+#Ages
+A father is 3 times as old as his son. After 15 years he will be 2 times as old as his son. What is the present age of the son?|15 years|30 years|17 years|13 years|Let the son be x. Then 3x + 15 = 2(x + 15), so x = 15 years.
+A father is 3 times as old as his son. After 17 years he will be 2 times as old as his son. What is the present age of the son?|17 years|34 years|19 years|15 years|Let the son be x. Then 3x + 17 = 2(x + 17), so x = 17 years.
+A father is 6 times as old as his son. After 6 years he will be 4 times as old as his son. What is the present age of the son?|9 years|15 years|11 years|7 years|Let the son be x. Then 6x + 6 = 4(x + 6), so x = 9 years.
+A father is 8 times as old as his son. After 20 years he will be 3 times as old as his son. What is the present age of the son?|8 years|28 years|10 years|6 years|Let the son be x. Then 8x + 20 = 3(x + 20), so x = 8 years.
+A father is 5 times as old as his son. After 6 years he will be 3 times as old as his son. What is the present age of the son?|6 years|12 years|8 years|4 years|Let the son be x. Then 5x + 6 = 3(x + 6), so x = 6 years.
+The ages of Ram and Shyam are in the ratio 6:5 and add up to 88 years. What will be the age of Ram after 5 years?|53 years|48 years|45 years|58 years|One part = 88/11 = 8. Ram is 48 now and will be 53 after 5 years.
+The ages of Asha and Bina are in the ratio 3:8 and add up to 77 years. What will be the age of Asha after 4 years?|25 years|21 years|60 years|29 years|One part = 77/11 = 7. Asha is 21 now and will be 25 after 4 years.
+The ages of Gopal and Hari are in the ratio 5:6 and add up to 77 years. What will be the age of Gopal after 5 years?|40 years|35 years|47 years|45 years|One part = 77/11 = 7. Gopal is 35 now and will be 40 after 5 years.
+The ages of Sita and Radha are in the ratio 3:7 and add up to 50 years. What will be the age of Sita after 6 years?|21 years|15 years|41 years|27 years|One part = 50/10 = 5. Sita is 15 now and will be 21 after 6 years.
+The ages of Sita and Radha are in the ratio 3:4 and add up to 63 years. What will be the age of Sita after 6 years?|33 years|27 years|42 years|39 years|One part = 63/7 = 9. Sita is 27 now and will be 33 after 6 years.
+#Mixtures
+In what ratio must tea at ₹40 per kg be mixed with tea at ₹56 per kg to get a mixture worth ₹50 per kg?|3:5|5:3|4:5|3:6|By alligation, cheaper : dearer = (56 − 50) : (50 − 40) = 3:5.
+In what ratio must tea at ₹20 per kg be mixed with tea at ₹42 per kg to get a mixture worth ₹32 per kg?|5:6|6:5|6:6|5:7|By alligation, cheaper : dearer = (42 − 32) : (32 − 20) = 5:6.
+In what ratio must tea at ₹42 per kg be mixed with tea at ₹66 per kg to get a mixture worth ₹51 per kg?|5:3|3:5|6:3|5:4|By alligation, cheaper : dearer = (66 − 51) : (51 − 42) = 5:3.
+In what ratio must tea at ₹20 per kg be mixed with tea at ₹42 per kg to get a mixture worth ₹34 per kg?|4:7|7:4|5:7|4:8|By alligation, cheaper : dearer = (42 − 34) : (34 − 20) = 4:7.
+In what ratio must sugar at ₹36 per kg be mixed with sugar at ₹46 per kg to get a mixture worth ₹43 per kg?|3:7|7:3|4:7|3:8|By alligation, cheaper : dearer = (46 − 43) : (43 − 36) = 3:7.
+In what ratio must sugar at ₹74 per kg be mixed with sugar at ₹78 per kg to get a mixture worth ₹77 per kg?|1:3|3:1|2:3|1:4|By alligation, cheaper : dearer = (78 − 77) : (77 − 74) = 1:3.
+40 litres of a milk and water mixture contains 10% water. How much water must be added to make it 40% water?|20 litres|12 litres|25 litres|40 litres|Milk stays at 36 litres and must be 60% of the new total 60 litres. Water added = 20 litres.
+130 litres of a milk and water mixture contains 40% water. How much water must be added to make it 60% water?|65 litres|26 litres|70 litres|130 litres|Milk stays at 78 litres and must be 40% of the new total 195 litres. Water added = 65 litres.
+50 litres of a milk and water mixture contains 40% water. How much water must be added to make it 50% water?|10 litres|5 litres|15 litres|20 litres|Milk stays at 30 litres and must be 50% of the new total 60 litres. Water added = 10 litres.
+80 litres of a milk and water mixture contains 20% water. How much water must be added to make it 50% water?|48 litres|24 litres|53 litres|96 litres|Milk stays at 64 litres and must be 50% of the new total 128 litres. Water added = 48 litres.
+100 litres of a milk and water mixture contains 20% water. How much water must be added to make it 50% water?|60 litres|30 litres|65 litres|120 litres|Milk stays at 80 litres and must be 50% of the new total 160 litres. Water added = 60 litres.

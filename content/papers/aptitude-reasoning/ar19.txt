@@ -1,0 +1,33 @@
+##Calendar, Clock and Operations
+#Calendar
+What day of the week was 15 August 1947, when India became independent?|Friday|Monday|Wednesday|Thursday|Counting odd days to 15 August 1947 gives Friday.
+What day of the week was 26 January 1950, when the Constitution of India came into force?|Thursday|Sunday|Tuesday|Monday|Counting odd days to 26 January 1950 gives Thursday.
+What day of the week was 2 October 1869, when Mahatma Gandhi was born?|Saturday|Sunday|Thursday|Wednesday|Counting odd days to 2 October 1869 gives Saturday.
+If today is Wednesday, what day will it be after 140 days?|Wednesday|Thursday|Saturday|Friday|140 leaves remainder 0 on division by 7, so count 0 days on from Wednesday: Wednesday.
+If today is Sunday, what day will it be after 109 days?|Thursday|Friday|Wednesday|Saturday|109 leaves remainder 4 on division by 7, so count 4 days on from Sunday: Thursday.
+If today is Tuesday, what day will it be after 158 days?|Saturday|Monday|Sunday|Friday|158 leaves remainder 4 on division by 7, so count 4 days on from Tuesday: Saturday.
+If today is Sunday, what day will it be after 365 days?|Monday|Wednesday|Tuesday|Friday|365 leaves remainder 1 on division by 7, so count 1 days on from Sunday: Monday.
+If today is Sunday, what day will it be after 81 days?|Thursday|Friday|Tuesday|Sunday|81 leaves remainder 4 on division by 7, so count 4 days on from Sunday: Thursday.
+If today is Tuesday, what day will it be after 372 days?|Wednesday|Monday|Tuesday|Thursday|372 leaves remainder 1 on division by 7, so count 1 days on from Tuesday: Wednesday.
+If 15 August 2026 is a Saturday, what day of the week is 15 August 2027?|Sunday|Tuesday|Friday|Thursday|There are 365 days between the dates, which is 52 weeks and 1 day. So it is a Sunday.
+If 26 August 2030 is a Monday, what day of the week is 26 August 2031?|Tuesday|Thursday|Friday|Wednesday|There are 365 days between the dates, which is 52 weeks and 1 day. So it is a Tuesday.
+If 1 March 2026 is a Sunday, what day of the week is 1 March 2027?|Monday|Friday|Wednesday|Thursday|There are 365 days between the dates, which is 52 weeks and 1 day. So it is a Monday.
+If 1 August 2009 is a Saturday, what day of the week is 1 August 2010?|Sunday|Tuesday|Wednesday|Monday|There are 365 days between the dates, which is 52 weeks and 1 day. So it is a Sunday.
+If 15 August 2030 is a Thursday, what day of the week is 15 August 2031?|Friday|Monday|Saturday|Thursday|There are 365 days between the dates, which is 52 weeks and 1 day. So it is a Friday.
+#Clock
+What is the smaller angle between the hands of a clock at 12:10?|55°|62.5°|60°|65°|Hour hand at 5° and minute hand at 60°. The smaller angle is 55°.
+What is the smaller angle between the hands of a clock at 7:30?|45°|52.5°|30°|55°|Hour hand at 225° and minute hand at 180°. The smaller angle is 45°.
+What is the smaller angle between the hands of a clock at 11:50?|55°|62.5°|30°|65°|Hour hand at 355° and minute hand at 300°. The smaller angle is 55°.
+What is the smaller angle between the hands of a clock at 1:10?|25°|32.5°|30°|35°|Hour hand at 35° and minute hand at 60°. The smaller angle is 25°.
+What is the smaller angle between the hands of a clock at 4:50?|155°|162.5°|180°|165°|Hour hand at 145° and minute hand at 300°. The smaller angle is 155°.
+What is the smaller angle between the hands of a clock at 2:40?|160°|167.5°|180°|170°|Hour hand at 80° and minute hand at 240°. The smaller angle is 160°.
+What is the smaller angle between the hands of a clock at 8:10?|175°|182.5°|180°|185°|Hour hand at 245° and minute hand at 60°. The smaller angle is 175°.
+#Mathematical Operations
+If '+' means '÷', '−' means '×', '×' means '−' and '÷' means '+', what is 32 × 6 − 4 + 4?|26|28|25|32|It becomes 32 − 6 × 4 ÷ 4 = 26, doing × and ÷ first.
+If '+' means '−', '−' means '÷', '×' means '+' and '÷' means '×', what is 37 ÷ 2 + 4 × 6?|76|78|75|80|It becomes 37 × 2 − 4 + 6 = 76, doing × and ÷ first.
+If '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−', what is 38 × 6 + 6 − 9?|47|49|46|53|It becomes 38 ÷ 6 × 6 + 9 = 47, doing × and ÷ first.
+If '+' means '÷', '−' means '+', '×' means '−' and '÷' means '×', what is 23 × 4 − 6 ÷ 7?|61|63|60|65|It becomes 23 − 4 + 6 × 7 = 61, doing × and ÷ first.
+If '+' means '−', '−' means '×', '×' means '÷' and '÷' means '+', what is 38 ÷ 4 − 7 + 9?|57|59|56|61|It becomes 38 + 4 × 7 − 9 = 57, doing × and ÷ first.
+If '+' means '÷', '−' means '×', '×' means '+' and '÷' means '−', what is 15 − 6 + 3 × 9?|39|41|38|45|It becomes 15 × 6 ÷ 3 + 9 = 39, doing × and ÷ first.
+If '+' means '−', '−' means '×', '×' means '÷' and '÷' means '+', what is 11 + 2 − 3 ÷ 6?|11|13|10|14|It becomes 11 − 2 × 3 + 6 = 11, doing × and ÷ first.
+If '+' means '×', '−' means '÷', '×' means '−' and '÷' means '+', what is 21 + 8 × 6 ÷ 3?|165|167|164|173|It becomes 21 × 8 − 6 + 3 = 165, doing × and ÷ first.

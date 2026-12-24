@@ -1,0 +1,31 @@
+##Algebra
+#Identities
+If x + 1/x = 7, what is x² + 1/x²?|47|49|51|45|Square both sides: x² + 1/x² = 7² − 2 = 47.
+If x + 1/x = 6, what is x³ + 1/x³?|198|216|234|213|x³ + 1/x³ = 6³ − 3 × 6 = 198.
+If x + 1/x = 12, what is x² + 1/x²?|142|144|146|140|Square both sides: x² + 1/x² = 12² − 2 = 142.
+If x + 1/x = 11, what is x² + 1/x²?|119|121|123|117|Square both sides: x² + 1/x² = 11² − 2 = 119.
+If x + 1/x = 7, what is x³ + 1/x³?|322|343|364|340|x³ + 1/x³ = 7³ − 3 × 7 = 322.
+If x + 1/x = 10, what is x³ + 1/x³?|970|1000|1030|997|x³ + 1/x³ = 10³ − 3 × 10 = 970.
+If x + 1/x = 8, what is x³ + 1/x³?|488|512|536|509|x³ + 1/x³ = 8³ − 3 × 8 = 488.
+If x + 1/x = 9, what is x² + 1/x²?|79|81|83|77|Square both sides: x² + 1/x² = 9² − 2 = 79.
+If a + b = 22 and ab = 57, what is a² + b²?|370|484|256|427|a² + b² = (a + b)² − 2ab = 484 − 114 = 370.
+If a + b = 15 and ab = 56, what is a² + b²?|113|225|1|169|a² + b² = (a + b)² − 2ab = 225 − 112 = 113.
+If a + b = 10 and ab = 16, what is a² + b²?|68|100|36|84|a² + b² = (a + b)² − 2ab = 100 − 32 = 68.
+If a + b = 25 and ab = 156, what is a² + b²?|313|625|1|469|a² + b² = (a + b)² − 2ab = 625 − 312 = 313.
+If a + b = 18 and ab = 45, what is a² + b²?|234|324|144|279|a² + b² = (a + b)² − 2ab = 324 − 90 = 234.
+#Linear Equations
+5 chairs and 3 stools cost ₹221, while 5 chairs and 6 stools cost ₹392. What is the cost of one of the chairs?|₹10|₹57|₹12|₹15|Solving 5x + 3y = 221 and 5x + 6y = 392 gives x = ₹10 and y = ₹57.
+2 apples and 2 oranges cost ₹182, while 4 apples and 3 oranges cost ₹308. What is the cost of one of the apples?|₹35|₹56|₹37|₹40|Solving 2x + 2y = 182 and 4x + 3y = 308 gives x = ₹35 and y = ₹56.
+5 chairs and 4 stools cost ₹506, while 6 chairs and 4 stools cost ₹564. What is the cost of one of the chairs?|₹58|₹54|₹60|₹63|Solving 5x + 4y = 506 and 6x + 4y = 564 gives x = ₹58 and y = ₹54.
+2 chairs and 5 stools cost ₹46, while 2 chairs and 4 stools cost ₹40. What is the cost of one of the chairs?|₹8|₹6|₹10|₹13|Solving 2x + 5y = 46 and 2x + 4y = 40 gives x = ₹8 and y = ₹6.
+4 apples and 4 oranges cost ₹340, while 5 apples and 3 oranges cost ₹305. What is the cost of one of the apples?|₹25|₹60|₹27|₹30|Solving 4x + 4y = 340 and 5x + 3y = 305 gives x = ₹25 and y = ₹60.
+A farm has hens and goats with 37 heads and 112 legs. How many goats are there?|19|18|21|17|If all were hens there would be 74 legs. The extra 38 legs come from goats, 2 each, so there are 19 goats.
+A farm has hens and goats with 64 heads and 206 legs. How many goats are there?|39|25|41|37|If all were hens there would be 128 legs. The extra 78 legs come from goats, 2 each, so there are 39 goats.
+A farm has hens and goats with 31 heads and 80 legs. How many goats are there?|9|22|11|7|If all were hens there would be 62 legs. The extra 18 legs come from goats, 2 each, so there are 9 goats.
+A farm has hens and goats with 33 heads and 96 legs. How many goats are there?|15|18|17|13|If all were hens there would be 66 legs. The extra 30 legs come from goats, 2 each, so there are 15 goats.
+#Quadratic Equations
+What are the roots of x² − 14x + 48 = 0?|6 and 8|−6 and −8|6 and −8|−6 and 8|The roots add to 14 and multiply to 48, so they are 6 and 8.
+What are the roots of x² − 20x + 99 = 0?|9 and 11|−9 and −11|9 and −11|−9 and 11|The roots add to 20 and multiply to 99, so they are 9 and 11.
+What are the roots of x² − 10x + 24 = 0?|4 and 6|−4 and −6|4 and −6|−4 and 6|The roots add to 10 and multiply to 24, so they are 4 and 6.
+What are the roots of x² − 12x + 11 = 0?|1 and 11|−1 and −11|1 and −11|−1 and 11|The roots add to 12 and multiply to 11, so they are 1 and 11.
+What are the roots of x² − 10x + 16 = 0?|2 and 8|−2 and −8|2 and −8|−2 and 8|The roots add to 10 and multiply to 16, so they are 2 and 8.

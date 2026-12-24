@@ -1,0 +1,24 @@
+##Blood Relations
+#Direct Relations
+Pointing to a man, Rita says, 'He is the son of my paternal grandfather's only son.' How is the man related to Rita?|Brother|Father|Uncle|Cousin|Her paternal grandfather's only son is her father. The man is her father's son, so he is her brother.
+A is the father of B, but B is not the son of A. How is B related to A?|Daughter|Niece|Sister|Mother|B is a child of A and not a son, so B is a daughter.
+P is the brother of Q. Q is the sister of R. R is the father of S. How is P related to S?|Uncle|Father|Brother|Grandfather|P and R are siblings and R is the father of S, so P is the uncle of S.
+Introducing a woman, Arun says, 'She is the wife of my mother's only son.' How is the woman related to Arun?|Wife|Sister|Sister-in-law|Mother|The only son of Arun's mother is Arun himself, so the woman is his wife.
+M is the mother of N. N is the wife of O. How is M related to O?|Mother-in-law|Mother|Aunt|Sister-in-law|M is the mother of O's wife, so M is his mother-in-law.
+X's father is Y's son. How is Y's husband related to X, if Y is a woman?|Grandfather|Father|Uncle|Great-grandfather|Y is the mother of X's father, so her husband is X's grandfather.
+Pointing to a photo, Vijay says, 'She is the daughter of the only child of my grandmother.' How is she related to Vijay?|Sister|Cousin|Aunt|Mother|The only child of his grandmother is his parent, so her daughter is his sister.
+If D is the daughter of E, and E is the sister of F, a man, how is F related to D?|Maternal uncle|Paternal uncle|Father|Brother|E is D's mother and F is her brother, so F is D's maternal uncle.
+K has two children, L and M. L is the brother of M, and M is not a son of K. How is M related to L?|Sister|Brother|Daughter|Mother|M is a child of K and not a son, so M is a daughter and is the sister of L.
+A's mother is the sister of B's father. How is A related to B?|Cousin|Nephew or niece|Uncle or aunt|Brother or sister|Their parents are brother and sister, so A and B are cousins.
+Pointing to a boy, Suma says, 'His mother is the only daughter of my mother.' How is Suma related to the boy?|Mother|Aunt|Sister|Grandmother|The only daughter of Suma's mother is Suma, so she is the boy's mother.
+Ramesh is the only son of his parents. His sister's son is Mohan. How is Ramesh related to Mohan?|Maternal uncle|Father|Cousin|Paternal uncle|Ramesh is the brother of Mohan's mother.
+Pointing to a lady, a man says, 'Her mother's only daughter is my mother.' How is the lady related to the man?|Mother|Sister|Aunt|Grandmother|The only daughter of the lady's mother is the lady herself, so she is his mother.
+S is the son of T. T is the daughter of U, a man. How is U related to S?|Maternal grandfather|Paternal grandfather|Father|Uncle|U is the father of S's mother.
+P is Q's brother. R is Q's mother. S is R's father. How is P related to S?|Grandson|Son|Nephew|Brother|P is a son of R, and R is a child of S, so P is S's grandson.
+My father's sister's husband is Gopal. How am I related to Gopal, if I am a boy?|Nephew|Son|Brother|Cousin|Gopal is my uncle by marriage, so I am his nephew.
+#Coded Relations
+If 'P + Q' means P is the father of Q and 'P − Q' means P is the wife of Q, what does 'A − B + C' mean about A and C, where C is born to A and B?|A is the mother of C|A is the sister of C|A is the aunt of C|A is the daughter of C|A is the wife of B, and B is the father of C, so A is the mother of C.
+If 'P × Q' means P is the brother of Q and 'P ÷ Q' means P is the mother of Q, what does 'A × B ÷ C' show?|A is the maternal uncle of C|A is the father of C|A is the brother of C|A is the paternal uncle of C|A is the brother of B, and B is the mother of C. So A is C's maternal uncle.
+#Family Puzzles
+In a family of six, A and B are a couple, A being the husband. C and D are their sons. E is the wife of C, and F is the daughter of C and E. How is D related to F?|Uncle|Father|Brother|Grandfather|D is the brother of F's father C, so D is F's uncle.
+In a family, A and B are a couple, A being the husband. C is their only son, E is the wife of C, and F is the daughter of C and E. How is B related to F?|Grandmother|Mother|Aunt|Mother-in-law|B is the mother of F's father, so she is F's grandmother.
