@@ -71,6 +71,11 @@ npm run import-content -- "path/to/the/html/folder"
 
 This rebuilds `public/data` and `src/manifest.json`.
 
+Two folders change questions that come from the HTML files, by question id:
+
+- `content/explanations/<paper>.json`: explanations for papers whose source has none.
+- `content/corrections/corrections.json`: fixed wording, options or answers. These win over everything else.
+
 ## Replacement questions for Group 2
 
 Files in `content/group-2/<section>/p<from>-<to>.txt` replace the mechanically made

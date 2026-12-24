@@ -22,7 +22,7 @@ function Text({ en, te, lang, math }) {
 }
 
 // A long set of clues or data, then the question itself in the last sentence.
-const LONG = /^([\s\S]{90,}[.:;\n])\s+([A-Z\u0C00-\u0C7F][^.\n]{10,}\?)$/
+const LONG = /^([\s\S]{90,}[.:;\n])\s+((?:[A-Z]|\p{Script=Telugu})[^.\n]{10,}\?)$/u
 
 // Numbered clues, such as ". (2) ", start on a new line.
 const inLines = (clues) => clues.replace(/([.:;])\s+(?=\((\d|[a-e])\)\s)/g, '$1\n')

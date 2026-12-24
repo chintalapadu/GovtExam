@@ -1,0 +1,2048 @@
+{
+ "history-gk": {
+  "31": {
+   "q": "How many of the world's 10 most populous countries (2025) are located in Asia?",
+   "a": 1,
+   "e": "India, China, Indonesia, Pakistan and Bangladesh are the five Asian countries in the top ten. Japan was the sixth but has dropped out of the list."
+  },
+  "70": {
+   "q": "Which country is the 4th most populous in the world (2025)?",
+   "a": 0,
+   "e": "In 2025 the order is India, China, the United States and then Indonesia with about 285 million people. Pakistan comes fifth."
+  },
+  "123": {
+   "q": "Which country is the 3rd most populous in the world (2025)?",
+   "o": [
+    "Bangladesh",
+    "Indonesia",
+    "Pakistan",
+    "United States"
+   ],
+   "a": 3,
+   "e": "With about 340 million people, the United States comes after India and China. Indonesia is fourth and Pakistan fifth."
+  },
+  "169": {
+   "q": "Nearly what percentage of India's trade by value is moved by sea?",
+   "a": 1,
+   "e": "Ships carry about 70% of India's trade by value. By volume the share is much higher, about 95%, because bulky goods such as crude oil and coal go by sea."
+  },
+  "173": {
+   "q": "Which was India's first six-lane access-controlled expressway, fully opened in 2002?",
+   "o": [
+    "Yamuna Expressway",
+    "Purvanchal Expressway",
+    "Eastern Peripheral Expressway",
+    "Mumbai–Pune Expressway"
+   ],
+   "a": 3,
+   "e": "The Mumbai–Pune Expressway, fully opened in 2002, was the country's first access-controlled six-lane highway. The Yamuna and Purvanchal expressways in Uttar Pradesh came much later."
+  },
+  "178": {
+   "q": "The National Highways Authority of India (NHAI) became operational in:",
+   "e": "Parliament passed the NHAI Act in 1988, but the authority began working only in February 1995. It develops and maintains national highways."
+  },
+  "186": {
+   "q": "“NH 16 (erstwhile NH 5)” is correctly associated with which of the following?",
+   "o": [
+    "Sher Shah Suri Marg",
+    "Chennai–Kolkata (GQ)",
+    "Delhi–Kolkata (GQ)",
+    "Mumbai–Chennai (GQ)"
+   ],
+   "e": "NH 16, earlier NH 5, runs along the east coast and forms the Chennai–Kolkata side of the Golden Quadrilateral, passing through Vijayawada and Visakhapatnam."
+  },
+  "229": {
+   "o": [
+    "Mumbai–Chennai (GQ) — NH 19 (erstwhile NH 2)",
+    "Delhi–Kolkata (GQ) — NH 44",
+    "Sher Shah Suri Marg — NH 48 (erstwhile NH 4)",
+    "Chennai–Kolkata (GQ) — NH 16 (erstwhile NH 5)"
+   ],
+   "e": "The Chennai–Kolkata side follows the east coast on NH 16, formerly NH 5. Mumbai–Chennai is on NH 48 and Delhi–Kolkata on NH 19."
+  },
+  "233": {
+   "q": "Under the old numbering, the Delhi–Amritsar stretch of the Sher Shah Suri Marg was:",
+   "o": [
+    "National Highway 8",
+    "National Highway 7",
+    "National Highway 1",
+    "National Highway 44"
+   ],
+   "e": "The old NH 1 ran from Delhi to Amritsar and the Attari border along Sher Shah's road. The Delhi–Kolkata part of the same road was the old NH 2."
+  },
+  "271": {
+   "q": "Which became the first Indian airport to run entirely on hydro and solar power (June 2022)?",
+   "e": "Since 1 June 2022 Delhi airport has met all its power needs from hydro and on-site solar plants. Cochin airport was the first fully solar-powered airport, in 2015."
+  },
+  "281": {
+   "o": [
+    "Delhi–Kolkata (GQ) — NH 19 (erstwhile NH 2)",
+    "Sher Shah Suri Marg — National Highway 1",
+    "Chennai–Kolkata (GQ) — NH 16 (erstwhile NH 5)",
+    "Shortest National Highway — NH 48 (erstwhile NH 4)"
+   ],
+   "e": "NH 48 is a long highway from Delhi to Chennai through Mumbai. The shortest highways are NH 548 and NH 118, about 5 km each."
+  },
+  "291": {
+   "o": [
+    "Delhi–Kolkata (GQ) — NH 19 (erstwhile NH 2)",
+    "Sher Shah Suri Marg — National Highway 1",
+    "Mumbai–Chennai (GQ) — NH 48 (erstwhile NH 4)",
+    "Chennai–Kolkata (GQ) — NH 548 & NH 118"
+   ],
+   "e": "NH 548 and NH 118 are only about 5 km each, so they cannot join two metros. The Chennai–Kolkata side is on NH 16."
+  },
+  "330": {
+   "q": "The Chennai–Kolkata section of the Golden Quadrilateral is:",
+   "o": [
+    "NH 16 (erstwhile NH 5)",
+    "NH 48 (erstwhile NH 8)",
+    "NH 19 (erstwhile NH 2)",
+    "NH 44 (erstwhile NH 7)"
+   ],
+   "e": "This side runs along the east coast through Andhra Pradesh and Odisha on NH 16, which was numbered NH 5 before 2010."
+  },
+  "337": {
+   "q": "Utnur, an early Neolithic site in Telangana (earlier Andhra Pradesh), along with Budihal and Nagarjunakonda, lies around which rivers?",
+   "e": "The southern Neolithic ash-mound sites lie in the Krishna basin, drained by the Krishna and its tributaries the Bhima and Tungabhadra. Budihal is in Karnataka."
+  },
+  "639": {
+   "o": [
+    "Dholavira — Dayaram Sahni",
+    "Harappa — Dayaram Sahni",
+    "Lothal — S. R. Rao",
+    "Mohenjo-daro — Rakhal Das Banerjee"
+   ],
+   "e": "Dayaram Sahni excavated Harappa in 1921. Dholavira in Kutch was found by J. P. Joshi and excavated on a large scale by R. S. Bisht."
+  },
+  "640": {
+   "q": "Which of these animals are not shown on Harappan seals?",
+   "e": "Seals show the humped bull, buffalo, elephant, tiger and rhinoceros, but never the cow or the horse. Cattle bones are nevertheless common at Harappan sites."
+  },
+  "664": {
+   "q": "Which river is praised in the Rigveda as 'Naditama', the best of rivers?",
+   "e": "A Rigvedic hymn calls the Saraswati the best of mothers, best of rivers and best of goddesses. The Sindhu is the river mentioned most often."
+  },
+  "673": {
+   "q": "In Vedic texts, Mount Mujavat (Munjavat) is known as the home of which plant?",
+   "o": [
+    "Soma",
+    "Tulsi",
+    "Neem",
+    "Ashvattha (peepal)"
+   ],
+   "e": "The Rigveda calls Soma 'Maujavata', that is, coming from Mount Mujavat in the north-west. Its juice was offered to the gods in sacrifices."
+  },
+  "1382": {
+   "q": "Ashvaghosha's Buddhacharita is written in:",
+   "e": "Ashvaghosha, a court poet of Kanishka, wrote this life of the Buddha as a Sanskrit epic poem. The Jataka tales, in contrast, are in Pali."
+  },
+  "1548": {
+   "o": [
+    "Kandahar edict — Afghanistan",
+    "Sannati — Karnataka",
+    "Dhauli — Gujarat",
+    "Sopara — Maharashtra"
+   ],
+   "e": "Dhauli is near Bhubaneswar in Odisha and has Ashoka's separate Kalinga edicts. The Ashokan rock edict site in Gujarat is Girnar."
+  },
+  "1655": {
+   "q": "The Mauryan wooden palisade at Bulandi Bagh (Patna) was first excavated in the 1890s by:",
+   "e": "Waddell's digs in the 1890s exposed the timber palisade of Pataliputra that Megasthenes described. The pillared hall at Kumhrar was excavated later by D. B. Spooner."
+  },
+  "1680": {
+   "q": "Ashoka's two separate Kalinga edicts are found at Dhauli and:",
+   "o": [
+    "Girnar",
+    "Jaugada",
+    "Kalsi",
+    "Sopara"
+   ],
+   "e": "Dhauli and Jaugada in Odisha carry two separate edicts addressed to the officers of newly conquered Kalinga. They tell them to treat the people as Ashoka's children."
+  },
+  "1819": {
+   "q": "The second capital of the Shungas, where Agnimitra served as viceroy, was:",
+   "e": "Pushyamitra's main capital was Pataliputra. Kalidasa's Malavikagnimitram shows his son Agnimitra as viceroy at Vidisha, which later became the main Shunga seat."
+  },
+  "1825": {
+   "q": "The Satavahanas are known for issuing large numbers of coins made of:",
+   "o": [
+    "Iron",
+    "Gold",
+    "Leather",
+    "Lead"
+   ],
+   "e": "The Satavahanas issued lead and potin coins in large numbers for local trade in the Deccan. Roman gold and silver coins came in through overseas trade."
+  },
+  "1845": {
+   "q": "Which Indo-Greek king is usually credited with issuing the first bilingual coins?",
+   "e": "Demetrius is credited with the first coins bearing Greek on one side and Kharoshthi on the other. Menander and later kings continued the practice."
+  },
+  "1847": {
+   "o": [
+    "Aihole inscription",
+    "Nasik inscription",
+    "Junagadh inscription",
+    "Naneghat inscription (of Nayanika)"
+   ],
+   "a": 3,
+   "e": "Queen Nayanika's Naneghat record praises her husband Satakarni I as lord of Dakshinapatha. The Nasik inscription was issued by Gautami Balashri for Gautamiputra Satakarni."
+  },
+  "1864": {
+   "o": [
+    "Kshetra — Cultivable land",
+    "Vasti — Forest land",
+    "Aprahata — Pasture land",
+    "Gapata Sarah — Waste land"
+   ],
+   "e": "Kshetra was land fit for cultivation. Vasti was habitable land, Aprahata was forest land and Gapata Sarah was pasture land."
+  },
+  "1873": {
+   "q": "In the Gupta land classification, land suitable for building houses was entered as:",
+   "o": [
+    "Kshetra",
+    "Vasti",
+    "Aprahata",
+    "Gapata Sarah"
+   ],
+   "e": "Vasti was habitable land, used for dwellings. Kshetra was land for crops, Aprahata was forest land and Gapata Sarah was pasture land."
+  },
+  "1874": {
+   "q": "Which Gupta ruler defeated the Pushyamitras, as recorded in the Bhitari pillar inscription?",
+   "e": "The Bhitari pillar inscription says Skandagupta defeated the Pushyamitras and restored the fallen fortunes of his family. He also resisted the Huns."
+  },
+  "1878": {
+   "q": "In the time of the Chandelas, the Bundelkhand region was known as:",
+   "e": "The name Jejabhukti comes from Jeja (Jayashakti), an early Chandela ruler of the 9th century. The Chandelas built the Khajuraho temples there."
+  },
+  "1880": {
+   "o": [
+    "Prathama Kulika — Chief artisan",
+    "Dutaka — Messenger",
+    "Pustapala — Record keeper",
+    "Sarthavaha — Provincial officer"
+   ],
+   "e": "Sarthavaha was the leader of merchant caravans and sat on the district council. The main provincial officer was the Kumaramatya."
+  },
+  "1884": {
+   "o": [
+    "Vasti — Habitable land",
+    "Gapata Sarah — Waste land",
+    "Kshetra — Cultivable land",
+    "Aprahata — Forest land"
+   ],
+   "e": "Gapata Sarah was pasture land, where cattle grazed. The Gupta term for waste land was Khila."
+  },
+  "1885": {
+   "q": "Which Gupta official is NOT correctly matched with his field of work?",
+   "o": [
+    "Mahadandanayaka — Justice and punishment",
+    "Prathama Kulika — War and peace",
+    "Pustapala — Record keeping",
+    "Sarthavaha — Trade caravans"
+   ],
+   "e": "Prathama Kulika was the chief artisan of the town. War and peace were handled by the Sandhivigrahika."
+  },
+  "1886": {
+   "o": [
+    "Nagara Shresthi — Chief banker",
+    "Dutaka — Messenger",
+    "Mahadandanayaka — Record keeper",
+    "Prathama Kayastha — Chief scribe"
+   ],
+   "e": "Mahadandanayaka was in charge of justice and punishment. Records were kept by the Pustapala."
+  },
+  "1890": {
+   "q": "The leader of merchant caravans, who sat on the Gupta district council, was called the:",
+   "e": "The Sarthavaha led merchant caravans and spoke for traders on the district council. The Prathama Kulika spoke for artisans."
+  },
+  "1897": {
+   "o": [
+    "Shore Temple — Krishna I",
+    "Dashavatara Temple — Narasimhavarman II (Rajasimha)",
+    "Bhitargaon temple — Uttar Pradesh",
+    "Kailasanathar Temple, Kanchi — Krishna I"
+   ],
+   "e": "The brick temple of Bhitargaon is near Kanpur in Uttar Pradesh. The Dashavatara temple is a Gupta monument, and the other two temples were built by the Pallavas."
+  },
+  "1898": {
+   "q": "In which pair is the Gupta official wrongly described?",
+   "o": [
+    "Kumaramatya — Provincial officer",
+    "Prathama Kulika — Chief artisan",
+    "Pustapala — Record keeper",
+    "Dutaka — Officer of war and peace"
+   ],
+   "e": "Dutaka was a messenger who conveyed royal orders and grants. War and peace were the work of the Sandhivigrahika."
+  },
+  "1901": {
+   "o": [
+    "Mahadandanayaka — Justice officer",
+    "Pustapala — Chief artisan",
+    "Nagara Shresthi — Chief banker",
+    "Kumaramatya — Provincial officer"
+   ],
+   "e": "Pustapala was the record keeper, who checked land records before a sale. The chief artisan was the Prathama Kulika."
+  },
+  "1902": {
+   "q": "Which statement about Gupta officials is NOT correct?",
+   "o": [
+    "Nagara Shresthi punished offenders",
+    "Sarthavaha led merchant caravans",
+    "Prathama Kulika headed the artisans",
+    "Dutaka carried messages"
+   ],
+   "e": "Nagara Shresthi was the chief banker or merchant of the city. Punishing offenders was the duty of the Mahadandanayaka."
+  },
+  "1916": {
+   "o": [
+    "Nagara Shresthi — Officer of war and peace",
+    "Pustapala — Record keeper",
+    "Mahadandanayaka — Caravan leader",
+    "Kumaramatya — Justice officer"
+   ],
+   "e": "Pustapala kept official records, especially of land. Nagara Shresthi was the chief banker, Mahadandanayaka the justice officer and Kumaramatya a provincial officer."
+  },
+  "1919": {
+   "q": "In the Gupta land classification, the term 'Khila' meant:",
+   "o": [
+    "Pasture land",
+    "Cultivable land",
+    "Habitable land",
+    "Waste land"
+   ],
+   "e": "Khila was waste or uncultivated land. Land grants often gave such plots so that they could be brought under the plough."
+  },
+  "1930": {
+   "o": [
+    "Vasti — Waste land",
+    "Gapata Sarah — Pasture land",
+    "Aprahata — Forest land",
+    "Kshetra — Cultivable land"
+   ],
+   "e": "Vasti was habitable land, used for houses. Waste land was called Khila in Gupta records."
+  },
+  "1936": {
+   "q": "In the Gupta administration, a 'Vithi' was:",
+   "o": [
+    "A group of provinces",
+    "A division of a district",
+    "The royal council",
+    "A guild of merchants"
+   ],
+   "e": "Provinces (Bhuktis) were divided into districts (Vishayas), and these into Vithis, which were groups of villages. The village was the lowest unit."
+  },
+  "1938": {
+   "q": "Which of these Gupta land terms is wrongly explained?",
+   "o": [
+    "Kshetra — land for growing crops",
+    "Khila — land lying waste",
+    "Aprahata — land for houses",
+    "Gapata Sarah — land for grazing"
+   ],
+   "e": "Aprahata was jungle or forest land. Land meant for houses was called Vasti."
+  },
+  "1949": {
+   "o": [
+    "Kshetra — Waste land",
+    "Gapata Sarah — Habitable land",
+    "Khila — Pasture land",
+    "Aprahata — Forest land"
+   ],
+   "e": "Aprahata was unploughed forest land. Kshetra was cultivable, Gapata Sarah was pasture and Khila was waste land."
+  },
+  "1968": {
+   "q": "Land called 'Gapata Sarah' in the Gupta period was mainly used for:",
+   "o": [
+    "Growing crops",
+    "Grazing cattle",
+    "Keeping forest",
+    "Building houses"
+   ],
+   "e": "Gapata Sarah was the Gupta term for pasture land, kept for cattle. Crops were grown on Kshetra and houses stood on Vasti land."
+  },
+  "1973": {
+   "q": "In the Gupta land classification, 'Kshetra' meant:",
+   "o": [
+    "Cultivable land",
+    "Pasture land",
+    "Forest land",
+    "Habitable land"
+   ],
+   "e": "Kshetra was land fit for cultivation and so the main source of land revenue. Pasture land was called Gapata Sarah and forest land Aprahata."
+  },
+  "1979": {
+   "q": "In the Gupta administration, the Sandhivigrahika dealt with:",
+   "o": [
+    "War and peace",
+    "City banking",
+    "Justice and punishment",
+    "Work of artisans"
+   ],
+   "e": "Sandhi means peace or treaty and vigraha means war, so this minister handled foreign affairs. Harishena held this post under Samudragupta."
+  },
+  "1981": {
+   "q": "In the Gupta administration, the Prathama Kayastha was the:",
+   "o": [
+    "Justice officer",
+    "Caravan leader",
+    "Chief scribe",
+    "Messenger"
+   ],
+   "e": "Kayasthas were scribes and prathama means first, so he was the chief scribe. He sat on the district council with the banker, caravan leader and chief artisan."
+  },
+  "1983": {
+   "o": [
+    "Dutaka — Chief scribe",
+    "Sarthavaha — Justice officer",
+    "Sandhivigrahika — Record keeper",
+    "Kumaramatya — Provincial officer"
+   ],
+   "e": "Kumaramatyas were high officers who served at the centre and in the provinces. Dutaka was a messenger, Sarthavaha a caravan leader and Sandhivigrahika the war and peace minister."
+  },
+  "1985": {
+   "q": "The Gupta term 'Vasti' was used for which kind of land?",
+   "o": [
+    "Cultivable land",
+    "Forest land",
+    "Habitable land",
+    "Pasture land"
+   ],
+   "e": "Vasti means a dwelling place, so the term was used for habitable land. Cultivable land was called Kshetra."
+  },
+  "1995": {
+   "o": [
+    "Dutaka — Chief artisan",
+    "Nagara Shresthi — Caravan leader",
+    "Mahadandanayaka — Justice officer",
+    "Prathama Kayastha — Chief banker"
+   ],
+   "e": "Danda means punishment, and the Mahadandanayaka was responsible for justice. The chief artisan was the Prathama Kulika and the chief banker the Nagara Shresthi."
+  },
+  "1997": {
+   "q": "In a Gupta district office, the Pustapala was responsible for:",
+   "o": [
+    "City banking",
+    "Leading the army",
+    "Keeping records",
+    "Giving justice"
+   ],
+   "e": "The Pustapala was the record keeper. The Damodarpur copper plates show such officers checking land records before a sale was allowed."
+  },
+  "2009": {
+   "q": "The 'Dutaka' named in Gupta records was a:",
+   "o": [
+    "Messenger",
+    "Chief artisan",
+    "Provincial officer",
+    "Record keeper"
+   ],
+   "e": "Duta means messenger. The Dutaka carried the king's orders and is often named in land-grant charters."
+  },
+  "2012": {
+   "q": "In the Gupta administration, a Kumaramatya was a:",
+   "o": [
+    "Caravan leader",
+    "Messenger",
+    "High provincial officer",
+    "Head of the artisans"
+   ],
+   "e": "Kumaramatyas formed the most important group of Gupta officers and often governed provinces and districts. Harishena also held this rank."
+  },
+  "2013": {
+   "q": "On the Gupta district council, the artisans were represented by the:",
+   "o": [
+    "Mahadandanayaka",
+    "Sarthavaha",
+    "Pustapala",
+    "Prathama Kulika"
+   ],
+   "e": "Kulika means artisan and prathama means first, so he was the chief artisan. The Sarthavaha represented the caravan traders."
+  },
+  "2016": {
+   "o": [
+    "Dutaka — Messenger",
+    "Prathama Kayastha — Provincial officer",
+    "Mahadandanayaka — Justice officer",
+    "Pustapala — Record keeper"
+   ],
+   "e": "Prathama Kayastha was the chief scribe. The leading provincial officer was the Kumaramatya."
+  },
+  "2019": {
+   "o": [
+    "Kshetra — Cultivable land",
+    "Vasti — Habitable land",
+    "Khila — Forest land",
+    "Gapata Sarah — Pasture land"
+   ],
+   "e": "Khila was waste land. The Gupta term for forest land was Aprahata."
+  },
+  "2020": {
+   "q": "Which description of a Gupta land type is NOT correct?",
+   "o": [
+    "Vasti — land for dwellings",
+    "Aprahata — forest land",
+    "Kshetra — land lying waste",
+    "Gapata Sarah — grazing land"
+   ],
+   "e": "Kshetra was land under cultivation or fit for it. Land lying waste was called Khila."
+  },
+  "2022": {
+   "q": "The Eran inscription of 510 AD, known for its early reference to sati, mentions which Gupta ruler?",
+   "e": "The Eran inscription of 510 AD records the death of Goparaja, who fought beside Bhanugupta, and his wife's sati. An earlier Eran record names Budhagupta."
+  },
+  "2029": {
+   "o": [
+    "Prathama Kulika — Record keeper",
+    "Dutaka — Chief scribe",
+    "Pustapala — Provincial officer",
+    "Sarthavaha — Caravan leader"
+   ],
+   "e": "Sartha means a caravan, and the Sarthavaha led travelling merchants. Prathama Kulika was the chief artisan, Dutaka a messenger and Pustapala the record keeper."
+  },
+  "2031": {
+   "q": "Which member of the Gupta district council was the city's chief banker?",
+   "o": [
+    "Prathama Kulika",
+    "Nagara Shresthi",
+    "Sarthavaha",
+    "Dutaka"
+   ],
+   "e": "Nagara means city and Shresthi means a rich merchant or banker. He was the leading banker and sat on the district council."
+  },
+  "2033": {
+   "o": [
+    "Kshetra — Waste land",
+    "Gapata Sarah — Pasture land",
+    "Vasti — Forest land",
+    "Aprahata — Habitable land"
+   ],
+   "e": "Gapata Sarah was pasture land for cattle. Kshetra was cultivable, Vasti was habitable and Aprahata was forest land."
+  },
+  "2042": {
+   "o": [
+    "Sarthavaha — Caravan leader",
+    "Dutaka — Messenger",
+    "Kumaramatya — Chief scribe",
+    "Sandhivigrahika — Officer of war and peace"
+   ],
+   "e": "Kumaramatya was a high provincial officer. The chief scribe was the Prathama Kayastha."
+  },
+  "2047": {
+   "q": "On the Gupta district council, the scribes were represented by the:",
+   "o": [
+    "Mahadandanayaka",
+    "Dutaka",
+    "Sarthavaha",
+    "Prathama Kayastha"
+   ],
+   "e": "The Prathama Kayastha was the chief scribe on the council. Mahadandanayaka dealt with justice, Dutaka carried messages and Sarthavaha led caravans."
+  },
+  "2052": {
+   "o": [
+    "Sandhivigrahika — Officer of war and peace",
+    "Mahadandanayaka — Chief banker",
+    "Prathama Kulika — Record keeper",
+    "Nagara Shresthi — Provincial officer"
+   ],
+   "e": "The Sandhivigrahika was the minister for war and peace. Mahadandanayaka dealt with justice, Prathama Kulika with artisans and Nagara Shresthi with banking."
+  },
+  "2056": {
+   "q": "Land described as 'Aprahata' in the Gupta period was:",
+   "o": [
+    "Forest land",
+    "Waste land",
+    "Cultivable land",
+    "Pasture land"
+   ],
+   "e": "Aprahata was the term for jungle or forest land that had not been ploughed. Waste land was called Khila."
+  },
+  "2061": {
+   "o": [
+    "Kshetra — Pasture land",
+    "Gapata Sarah — Cultivable land",
+    "Vasti — Forest land",
+    "Khila — Waste land"
+   ],
+   "e": "Khila was waste or uncultivated land. Kshetra was cultivable, Gapata Sarah was pasture and Vasti was habitable land."
+  },
+  "2065": {
+   "o": [
+    "Pustapala — Chief scribe",
+    "Prathama Kulika — Provincial officer",
+    "Kumaramatya — Chief banker",
+    "Dutaka — Messenger"
+   ],
+   "e": "The Dutaka was a messenger who conveyed royal orders. Pustapala was the record keeper, Prathama Kulika the chief artisan and Kumaramatya a provincial officer."
+  },
+  "2088": {
+   "a": 2,
+   "e": "Early Pallava chiefs served the Satavahanas and became independent when that power declined in the 3rd century AD. Simhavishnu later defeated the Kalabhras."
+  },
+  "2112": {
+   "o": [
+    "Airavatesvara Temple, Darasuram",
+    "Kailasa Temple, Ellora",
+    "Kailasanathar Temple, Kanchi",
+    "Pancha Rathas"
+   ],
+   "e": "Narasimhavarman II, called Rajasimha, built the Kailasanathar temple at Kanchi. Kailasa at Ellora is by Krishna I and the Pancha Rathas are by Narasimhavarman I."
+  },
+  "2133": {
+   "o": [
+    "Airavatesvara Temple, Darasuram",
+    "Pancha Rathas",
+    "Kailasa Temple, Ellora",
+    "Shore Temple"
+   ],
+   "e": "Rajasimha built the Shore Temple at Mahabalipuram, an early structural temple in the south. The Pancha Rathas are by Narasimhavarman I and Kailasa at Ellora by Krishna I."
+  },
+  "2216": {
+   "q": "Which Chalukya site, a UNESCO World Heritage Site, has temples in both the Nagara and Dravida styles?",
+   "e": "Pattadakal in Karnataka has a group of 8th-century temples in both styles. It became a World Heritage Site in 1987. Aihole and Badami are nearby Chalukya sites."
+  },
+  "2217": {
+   "o": [
+    "Kailasanathar Temple, Kanchi — Narasimhavarman I",
+    "Kailasa Temple, Ellora — Krishna I",
+    "Pancha Rathas — Narasimhavarman II (Rajasimha)",
+    "Shore Temple — Krishna I"
+   ],
+   "e": "The Rashtrakuta king Krishna I had the Kailasa temple cut out of rock at Ellora in the 8th century. The Shore and Kailasanathar temples belong to Narasimhavarman II."
+  },
+  "2245": {
+   "q": "According to the Uttaramerur inscription, members of Chola village committees served for:",
+   "a": 1,
+   "e": "The Uttaramerur inscription fixes the term of committee members at 360 days. A former member could stand again only after a gap of three years."
+  },
+  "2272": {
+   "q": "The Luna Vasahi temple at Dilwara, Mount Abu, was built by the brothers:",
+   "o": [
+    "Vimal Shah and Dhanapala",
+    "Harihara and Bukka",
+    "Vastupala and Tejapala",
+    "Jaya and Vijaya"
+   ],
+   "a": 2,
+   "e": "The brothers Vastupala and Tejapala, ministers of the Vaghela rulers of Gujarat, built Luna Vasahi. The older Vimal Vasahi at Dilwara was built by Vimal Shah."
+  },
+  "2275": {
+   "q": "Which Chola king took the title Maduraikonda?",
+   "o": [
+    "Aditya I",
+    "Vijayalaya",
+    "Rajendra I",
+    "Parantaka I"
+   ],
+   "e": "Maduraikonda means conqueror of Madurai. Parantaka I earned it by defeating the Pandyas early in the 10th century. Vijayalaya's title was Narakesari."
+  },
+  "2304": {
+   "q": "Dharmapala was defeated in the Ganga–Yamuna doab by:",
+   "e": "The Rashtrakuta king Dhruva defeated Vatsaraja and then Dharmapala in the Ganga–Yamuna doab. The later defeat near Munger was at the hands of Nagabhata II."
+  },
+  "2337": {
+   "q": "Which Sri Lankan capital was sacked by the Cholas in the reign of Rajaraja I?",
+   "e": "Rajaraja I's army sacked Anuradhapura about 993 AD, and the Cholas then ruled from Polonnaruwa. Rajendra I completed the conquest of the island about 1017."
+  },
+  "2349": {
+   "o": [
+    "Gangaikondachola",
+    "Kadaram Konda",
+    "Maduraiyum Elamum Konda",
+    "Mummudi Chola"
+   ],
+   "e": "The title means one who took Madurai and Ilam (Sri Lanka). Parantaka I used it after defeating the Pandya king and his Sri Lankan ally."
+  },
+  "2350": {
+   "o": [
+    "Tiruchirappalli district, Tamil Nadu",
+    "Madurai district, Tamil Nadu",
+    "Kanchipuram district, Tamil Nadu",
+    "Thanjavur district, Tamil Nadu"
+   ],
+   "e": "Uttaramerur is a town in Kanchipuram district. Inscriptions of Parantaka I on its temple walls describe the kudavolai method of choosing village committees."
+  },
+  "2434": {
+   "q": "The unit of gold weight often mentioned in Chola inscriptions was the:",
+   "e": "The kalanju was a Tamil measure of gold by weight, about 4 to 5 grams, used in Chola records for fines and gifts. Kasu was the name of a coin."
+  },
+  "2449": {
+   "o": [
+    "Khwaja/Mushrif — Accountant",
+    "Amil — Accountant",
+    "Barid — Prime minister (finance)",
+    "Wazir — Collected revenue"
+   ],
+   "e": "The Mushrif was the accountant who recorded income and expenditure. The Amil collected revenue, the Barid sent secret reports and the Wazir headed finance."
+  },
+  "2477": {
+   "o": [
+    "Adhai Din ka Jhonpra",
+    "Alai Darwaza",
+    "Begumpuri Mosque",
+    "Hauz Shamsi"
+   ],
+   "e": "Begumpuri Mosque stands in Jahanpanah, the city of Muhammad bin Tughlaq. Alai Darwaza is by Alauddin Khalji and Hauz Shamsi by Iltutmish."
+  },
+  "2484": {
+   "o": [
+    "Barid — Collected revenue",
+    "Amil — Spies",
+    "Khwaja/Mushrif — Accountant",
+    "Wazir — Military department"
+   ],
+   "e": "The Mushrif kept the accounts of the Sultanate. The Barid was an intelligence officer and the Wazir was the prime minister in charge of finance."
+  },
+  "2495": {
+   "q": "The department created by Alauddin Khalji to recover arrears of revenue was the:",
+   "o": [
+    "Diwan-i-Mustakhraj",
+    "Diwan-i-Riyasat",
+    "Diwan-i-Arz",
+    "Diwan-i-Kohi"
+   ],
+   "e": "Alauddin set up this office to find and recover unpaid land revenue from collectors. Diwan-i-Riyasat controlled markets and Diwan-i-Arz the army."
+  },
+  "2521": {
+   "q": "“Khwaja/Mushrif” in the Delhi Sultanate is correctly associated with which of the following?",
+   "o": [
+    "Prime minister (finance)",
+    "Accountant",
+    "Collected revenue",
+    "Spies"
+   ],
+   "e": "The Khwaja or Mushrif kept accounts of income and expenditure. Spying was the work of the Barid and collection of revenue that of the Amil."
+  },
+  "2523": {
+   "q": "The disastrous Qarachil expedition to the Himalayan region was sent by:",
+   "o": [
+    "Iltutmish",
+    "Alauddin Khalji",
+    "Muhammad bin Tughlaq",
+    "Firoz Shah Tughlaq"
+   ],
+   "e": "Muhammad bin Tughlaq sent an army into the Kumaon–Himalaya region in the 1330s. Cold, disease and hill warfare destroyed most of it."
+  },
+  "2538": {
+   "o": [
+    "Barid — Spies",
+    "Wazir — Accountant",
+    "Diwan-i-Arz — Military department",
+    "Amil — Collected revenue"
+   ],
+   "e": "The Wazir was the prime minister and head of finance. Accounts were kept by the Mushrif."
+  },
+  "2569": {
+   "o": [
+    "Khwaja/Mushrif — Spies",
+    "Wazir — Prime minister (finance)",
+    "Amil — Accountant",
+    "Barid — Collected revenue"
+   ],
+   "e": "The Wazir headed the Diwan-i-Wizarat, the finance department, and was the chief minister. The Mushrif was the accountant and the Amil the revenue collector."
+  },
+  "2628": {
+   "q": "Mahmud of Ghazni plundered Mathura and Kannauj in:",
+   "o": [
+    "1001 AD",
+    "1008 AD",
+    "1025 AD",
+    "1018 AD"
+   ],
+   "e": "In 1018 Mahmud sacked Mathura and went on to Kannauj, whose Pratihara ruler Rajyapala fled. The raid on Somnath came in 1025."
+  },
+  "2650": {
+   "q": "Prithviraj Chauhan (Prithviraj III) came to the throne about:",
+   "a": 0,
+   "e": "Prithviraj III succeeded his father Someshvara about 1177–78 while still a boy. He won at Tarain in 1191 and lost there in 1192."
+  },
+  "2652": {
+   "o": [
+    "Amil",
+    "Khwaja/Mushrif",
+    "Barid",
+    "Wazir"
+   ],
+   "e": "The Mushrif was the accountant-general, who recorded income and expenditure. Revenue was collected by the Amil and secret news sent by the Barid."
+  },
+  "2653": {
+   "q": "The Palace of Thousand Pillars (Hazar Sutun) at Siri was built by:",
+   "e": "Alauddin built this thousand-pillared palace in Siri, his new city in Delhi. Muhammad bin Tughlaq later had a palace of the same name in Jahanpanah."
+  },
+  "2731": {
+   "o": [
+    "Khwaja/Mushrif",
+    "Sadr-us-Sudur",
+    "Barid",
+    "Amil"
+   ],
+   "e": "The Amil was the officer who collected land revenue. The Mushrif kept accounts, the Barid sent reports and the Sadr-us-Sudur looked after religious affairs."
+  },
+  "2755": {
+   "o": [
+    "Khwaja/Mushrif — Accountant",
+    "Wazir — Prime minister (finance)",
+    "Barid — Collected revenue",
+    "Amil — Collected revenue"
+   ],
+   "e": "The Barid was an intelligence officer who sent secret reports to the Sultan. Revenue was collected by the Amil."
+  },
+  "2769": {
+   "o": [
+    "Amil — Prime minister (finance)",
+    "Khwaja/Mushrif — Accountant",
+    "Barid — Spies",
+    "Diwan-i-Arz — Military department"
+   ],
+   "e": "The Amil was a revenue collector. The Wazir was the prime minister who controlled finance."
+  },
+  "2771": {
+   "o": [
+    "Khwaja/Mushrif — Military department",
+    "Wazir — Prime minister (finance)",
+    "Amil — Collected revenue",
+    "Barid — Spies"
+   ],
+   "e": "The Mushrif was the accountant. The army department, Diwan-i-Arz, was under the Ariz-i-Mumalik."
+  },
+  "2777": {
+   "o": [
+    "Barid — Spies",
+    "Khwaja/Mushrif — Collected revenue",
+    "Wazir — Prime minister (finance)",
+    "Amil — Collected revenue"
+   ],
+   "e": "The Mushrif was the accountant. Collecting revenue was the job of the Amil."
+  },
+  "2798": {
+   "q": "The Kamalapuram tank of Vijayanagara was built in the:",
+   "o": [
+    "Early 15th century",
+    "Early 13th century",
+    "Early 17th century",
+    "Late 18th century"
+   ],
+   "e": "This large reservoir was built in the early 15th century. It irrigated nearby fields and sent water by a channel to the royal centre of Vijayanagara."
+  },
+  "2920": {
+   "q": "Ibrahim Adil Shah I of Bijapur introduced which court language in place of Persian?",
+   "o": [
+    "Arabic",
+    "Dakhni",
+    "Turkish",
+    "Kannada"
+   ],
+   "e": "Ibrahim Adil Shah I replaced Persian with Dakhni at the Bijapur court and gave posts to Deccanis. Muhammad Adil Shah is known for the Gol Gumbaz."
+  },
+  "2958": {
+   "q": "In the Bahmani kingdom, Muslims who had newly come from Iran, Iraq and other countries were called:",
+   "e": "Afaqis or Pardesis were newcomers from Iran, Iraq and Central Asia, many of them Shias. Their rivalry with the local Deccanis weakened the kingdom."
+  },
+  "2977": {
+   "q": "Under Akbar's land classification, 'Parauti' land was:",
+   "o": [
+    "Uncultivated for 5 years or more",
+    "Left fallow for 3–4 years",
+    "Left fallow for 1–2 years",
+    "Cultivated every year"
+   ],
+   "e": "Parauti land was rested for a year or two to regain its strength. Polaj was cropped every year, Chachar was rested for 3–4 years and Banjar for 5 or more."
+  },
+  "2984": {
+   "q": "The kingdom of Ahmednagar was finally annexed under Shah Jahan in:",
+   "a": 3,
+   "e": "Bijapur made peace and Shahji gave up the struggle in 1636, so the last Nizam Shahi lands were divided between the Mughals and Bijapur."
+  },
+  "2986": {
+   "o": [
+    "Banjar — Cultivated every year",
+    "Parauti — Uncultivated for 5 years or more",
+    "Polaj — Left fallow for 1–2 years",
+    "Chachar — Left fallow for 3–4 years"
+   ],
+   "e": "Chachar was rested for three or four years. Banjar was unused for five years or more, Parauti rested for a year or two, and Polaj was cropped every year."
+  },
+  "2995": {
+   "q": "Under Akbar's land classification, 'Banjar' land was:",
+   "o": [
+    "Cultivated every year",
+    "Uncultivated for 5 years or more",
+    "Left fallow for 3–4 years",
+    "Left fallow for 1–2 years"
+   ],
+   "e": "Banjar was the poorest class, land not cultivated for five years or more. Lower rates were charged at first to bring it under the plough."
+  },
+  "3014": {
+   "o": [
+    "Banjar — Cultivated every year",
+    "Parauti — Left fallow for 1–2 years",
+    "Chachar — Left fallow for 3–4 years",
+    "Polaj — Cultivated every year"
+   ],
+   "e": "Banjar land had not been cultivated for five years or more. Land cultivated every year was called Polaj."
+  },
+  "3037": {
+   "o": [
+    "Purana Qila",
+    "Din Panah",
+    "Moti Masjid (Red Fort)",
+    "Kabuli Bagh"
+   ],
+   "e": "Aurangzeb added the small marble Moti Masjid to the Red Fort in Delhi for private prayer. Purana Qila is by Sher Shah, Din Panah by Humayun and Kabuli Bagh by Babur."
+  },
+  "3079": {
+   "o": [
+    "Chachar — Cultivated every year",
+    "Polaj — Uncultivated for 5 years or more",
+    "Parauti — Left fallow for 1–2 years",
+    "Banjar — Left fallow for 3–4 years"
+   ],
+   "e": "Parauti was left fallow for a year or two to recover. Polaj was cropped every year, Chachar rested for 3–4 years and Banjar for five or more."
+  },
+  "3091": {
+   "q": "The Baburnama was translated into English directly from the original Turki by:",
+   "o": [
+    "William Jones",
+    "H. M. Elliot",
+    "Annette Beveridge",
+    "Charles Wilkins"
+   ],
+   "e": "Annette Beveridge translated Babur's Turki text directly, publishing it in the early 1920s. The earlier version of Leyden and Erskine (1826) relied largely on the Persian text."
+  },
+  "3145": {
+   "o": [
+    "Parauti — Left fallow for 3–4 years",
+    "Polaj — Left fallow for 1–2 years",
+    "Banjar — Uncultivated for 5 years or more",
+    "Chachar — Cultivated every year"
+   ],
+   "e": "Banjar was land out of cultivation for five years or more. Parauti rested for 1–2 years, Chachar for 3–4 years, and Polaj was cropped every year."
+  },
+  "3157": {
+   "q": "Which of Akbar's land classes is wrongly described?",
+   "o": [
+    "Parauti — Left fallow for 1–2 years",
+    "Banjar — Uncultivated for 5 years or more",
+    "Chachar — Cultivated every year",
+    "Polaj — Never left fallow"
+   ],
+   "e": "Chachar was left fallow for three or four years. Only Polaj was cropped every year without a break."
+  },
+  "3188": {
+   "q": "Shah Jahan decided to shift the capital from Agra to Delhi, and ordered a new city there, in:",
+   "e": "The foundation of Shahjahanabad and the Red Fort was laid in 1638–39. The court moved into the finished city in 1648."
+  },
+  "3191": {
+   "o": [
+    "Chachar — Left fallow for 3–4 years",
+    "Zabti — Assessment by measurement",
+    "Polaj — Left fallow for 1–2 years",
+    "Banjar — Uncultivated for 5 years or more"
+   ],
+   "e": "Polaj was the best land, cropped every year without rest. Land rested for one or two years was Parauti."
+  },
+  "3208": {
+   "o": [
+    "Chachar — Uncultivated for 5 years or more",
+    "Parauti — Left fallow for 3–4 years",
+    "Polaj — Cultivated every year",
+    "Banjar — Left fallow for 1–2 years"
+   ],
+   "e": "Polaj was cropped every year and paid the full rate. Parauti rested for 1–2 years, Chachar for 3–4 years, and Banjar for five or more."
+  },
+  "3210": {
+   "o": [
+    "Bahadur Shah I",
+    "Azam Shah",
+    "Shah Jahan",
+    "Dara Shikoh"
+   ],
+   "e": "Prince Azam Shah built this tomb at Aurangabad for his mother Dilras Banu Begum in Aurangzeb's reign. Its design copies the Taj Mahal."
+  },
+  "3217": {
+   "q": "Under Akbar's land classification, 'Polaj' land was:",
+   "o": [
+    "Uncultivated for 5 years or more",
+    "Left fallow for 1–2 years",
+    "Cultivated every year",
+    "Left fallow for 3–4 years"
+   ],
+   "e": "Polaj was the most fertile class and never lay fallow, so it paid full revenue. Parauti, Chachar and Banjar were rested for longer and longer periods."
+  },
+  "3265": {
+   "o": [
+    "Kabuli Bagh — Babur",
+    "Sarai of Nurmahal — Nur Jahan",
+    "Red Fort — Ustad Ahmad Lahauri",
+    "Bibi ka Maqbara — Nur Jahan"
+   ],
+   "e": "This tomb at Aurangabad is for Aurangzeb's wife Dilras Banu Begum and was built under their son Azam Shah. Nur Jahan had died in 1645, before it was built."
+  },
+  "3353": {
+   "q": "Shahu was released from Mughal captivity in 1707 by:",
+   "o": [
+    "Farrukhsiyar",
+    "Muhammad Shah",
+    "Azam Shah",
+    "Aurangzeb"
+   ],
+   "e": "After Aurangzeb died in 1707, Prince Azam Shah freed Shahu, hoping to divide the Marathas. A civil war between Shahu and Tarabai followed."
+  },
+  "3405": {
+   "q": "The Maithili Padavali (love songs of Radha and Krishna) was composed by:",
+   "o": [
+    "Jayadeva",
+    "Vidyapati",
+    "Surdas",
+    "Kabir"
+   ],
+   "e": "Vidyapati of Mithila wrote love songs of Radha and Krishna in Maithili. Jayadeva wrote the Gita Govinda in Sanskrit and Surdas wrote in Brajbhasha."
+  },
+  "3501": {
+   "o": [
+    "1440–1510",
+    "1486–1533",
+    "1479–1531",
+    "1469–1539"
+   ],
+   "e": "Guru Nanak was born at Talwandi (Nankana Sahib) in 1469 and died at Kartarpur in 1539."
+  },
+  "3540": {
+   "q": "The Varkari sect's annual pilgrimage (wari) goes to the Vitthal temple at:",
+   "o": [
+    "Nashik",
+    "Shirdi",
+    "Pandharpur",
+    "Kolhapur"
+   ],
+   "e": "Varkaris walk to Pandharpur on the Bhima river to worship Vitthal. Alandi and Dehu are linked with the saints Jnaneshwar and Tukaram."
+  },
+  "3614": {
+   "q": "William Hawkins arrived at Surat in 1608 on the English ship:",
+   "e": "William Hawkins reached Surat in August 1608 as captain of the Hector and then went to Jahangir's court. Sir Thomas Roe came later, in 1615."
+  },
+  "3724": {
+   "q": "The 'Shatapatre', a hundred letters on social reform printed in the weekly Prabhakar, were written by:",
+   "e": "Gopal Hari Deshmukh, called Lokhitwadi, wrote these letters on social reform from 1848. The paper Prabhakar itself was run by Bhau Mahajan (Govind Kunte)."
+  },
+  "3754": {
+   "o": [
+    "Bharat Stree Mahamandal — Dorothy Jinarajadasa",
+    "National Council of Women — Pandita Ramabai",
+    "Ladies Social Conference — Ramabai Ranade",
+    "Women's Indian Association — Lady Meherbai Tata"
+   ],
+   "e": "Ramabai Ranade founded the Ladies Social Conference in Bombay in 1904. Bharat Stree Mahamandal was by Sarla Devi Chaudhurani and the National Council of Women by Meherbai Tata."
+  },
+  "3766": {
+   "o": [
+    "Satyaprakash — Karsondas Mulji",
+    "Prabhakar — Bhau Mahajan (Govind Kunte)",
+    "Sudharak — Gopal Hari Deshmukh (Lokhitwadi)",
+    "Darpan — Bal Shastri Jambhekar"
+   ],
+   "e": "Sudharak was started by Gopal Ganesh Agarkar in 1888. Lokhitwadi is known for his Shatapatre letters in the weekly Prabhakar."
+  },
+  "3771": {
+   "o": [
+    "Prabhakar — Bhau Mahajan (Govind Kunte)",
+    "Sudharak — Gopal Ganesh Agarkar",
+    "Darpan — Gopal Hari Deshmukh (Lokhitwadi)",
+    "Satyaprakash — Karsondas Mulji"
+   ],
+   "e": "Darpan (1832) was started by Bal Shastri Jambhekar and is called the first Marathi newspaper. Lokhitwadi wrote the Shatapatre letters in Prabhakar."
+  },
+  "3784": {
+   "o": [
+    "Satyaprakash — Bal Shastri Jambhekar",
+    "Prabhakar — Bhau Mahajan (Govind Kunte)",
+    "Darpan — Karsondas Mulji",
+    "Sudharak — Gopal Hari Deshmukh (Lokhitwadi)"
+   ],
+   "e": "Bhau Mahajan started the weekly Prabhakar in 1841 and printed Lokhitwadi's letters in it. Darpan was Jambhekar's, Satyaprakash Karsondas Mulji's and Sudharak Agarkar's."
+  },
+  "3788": {
+   "q": "Which founder-editor of the newspaper Mathrubhumi led the Vaikom Satyagraha when it began in 1924?",
+   "e": "K. P. Kesava Menon, Congress secretary in Kerala and founder of Mathrubhumi, led the first batch of protest in March 1924. Periyar joined the struggle later."
+  },
+  "3794": {
+   "o": [
+    "Darpan — Bal Shastri Jambhekar",
+    "Satyaprakash — Gopal Ganesh Agarkar",
+    "Sudharak — Gopal Ganesh Agarkar",
+    "Prabhakar — Bhau Mahajan (Govind Kunte)"
+   ],
+   "e": "Satyaprakash was the Gujarati paper of Karsondas Mulji. Agarkar's paper was Sudharak."
+  },
+  "3807": {
+   "o": [
+    "Ladies Social Conference — Ramabai Ranade",
+    "Women's Indian Association — Ramabai Ranade",
+    "Arya Mahila Samaj — Pandita Ramabai",
+    "Bharat Stree Mahamandal — Sarla Devi Chaudhurani"
+   ],
+   "e": "The Women's Indian Association (1917) was founded by Annie Besant, Margaret Cousins and Dorothy Jinarajadasa. Ramabai Ranade is linked with the Ladies Social Conference."
+  },
+  "3822": {
+   "o": [
+    "Cultured party",
+    "Mahatma group",
+    "College party",
+    "Sanatan party"
+   ],
+   "e": "The Mahatma group under Munshi Ram (Swami Shraddhanand) favoured vegetarian food and gurukul education. The College or 'cultured' party supported the DAV schools."
+  },
+  "3883": {
+   "o": [
+    "Satyaprakash",
+    "Shatapatre",
+    "Darpan",
+    "Sudharak"
+   ],
+   "e": "Lokhitwadi wrote the Shatapatre, a hundred letters attacking caste and other social evils. Darpan was Jambhekar's paper, Satyaprakash Karsondas Mulji's and Sudharak Agarkar's."
+  },
+  "4152": {
+   "q": "The report of the Deccan Riots Commission was presented to the British Parliament in:",
+   "e": "The Bombay government appointed the commission in 1875, soon after the riots. Its report blaming the peasants' debt to moneylenders was laid before Parliament in 1878."
+  },
+  "4175": {
+   "q": "In his speech of 1888, Lord Dufferin said that the Congress represented only a:",
+   "o": [
+    "Loyal opposition",
+    "Princely class",
+    "Martial race",
+    "Microscopic minority"
+   ],
+   "a": 3,
+   "e": "In a speech at Calcutta in November 1888, just before leaving India, Dufferin said the Congress spoke only for a microscopic minority of Indians."
+  },
+  "4199": {
+   "q": "Who was elected President of the INC four times, for the sessions of 1909, 1918, 1932 and 1933?",
+   "e": "Malaviya presided at Lahore (1909) and Delhi (1918), and was also elected for 1932 and 1933, when he was under arrest."
+  },
+  "4262": {
+   "o": [
+    "Rast Goftar — Sisir Kumar Ghosh",
+    "Sudharak — Gopal Ganesh Agarkar",
+    "Darpan — Bal Shastri Jambhekar",
+    "Prabhakar — Bhau Mahajan (Govind Kunte)"
+   ],
+   "e": "Rast Goftar was started by Dadabhai Naoroji in 1851 to spread reform among the Parsis. Sisir Kumar Ghosh founded the Amrita Bazar Patrika."
+  },
+  "4418": {
+   "o": [
+    "India House — Shyamji Krishna Varma",
+    "Berlin Committee — Virendranath Chattopadhyay",
+    "Mitra Mela — G. D. Kumar",
+    "Jugantar — Barindra Kumar Ghosh"
+   ],
+   "e": "Mitra Mela was founded at Nashik in 1899 by the Savarkar brothers. G. D. Kumar was a founder of United India House in Seattle."
+  },
+  "4429": {
+   "o": [
+    "Berlin Committee",
+    "Jugantar",
+    "Anushilan Samiti",
+    "Abhinav Bharat"
+   ],
+   "e": "V. D. Savarkar turned the Mitra Mela into Abhinav Bharat, a secret revolutionary society, in 1904. Jugantar and Anushilan Samiti were Bengal groups."
+  },
+  "4455": {
+   "o": [
+    "India House — Pramathanath Mitra",
+    "United India House — G. D. Kumar",
+    "Abhinav Bharat — Barindra Kumar Ghosh",
+    "Anushilan Samiti — Virendranath Chattopadhyay"
+   ],
+   "e": "United India House was set up at Seattle by Taraknath Das and G. D. Kumar. Barindra Kumar Ghosh is linked with Jugantar and Pramathanath Mitra with Anushilan Samiti."
+  },
+  "4595": {
+   "o": [
+    "22%",
+    "40%",
+    "12%",
+    "50%"
+   ],
+   "e": "A 30% rise was first proposed and then cut to about 22% in 1927. After the 1928 satyagraha an enquiry brought it down to about 6%."
+  },
+  "4629": {
+   "q": "Which statement of October 1929 said that dominion status was the natural outcome of India's constitutional progress?",
+   "o": [
+    "Montagu Declaration",
+    "August Offer",
+    "Wavell Plan",
+    "Irwin Declaration"
+   ],
+   "e": "On 31 October 1929 Viceroy Irwin said dominion status was the natural outcome of India's constitutional progress, and promised a Round Table Conference."
+  },
+  "4655": {
+   "q": "Which woman was NOT associated with the Chittagong revolutionaries?",
+   "o": [
+    "Pritilata Waddedar",
+    "Kalpana Dutta",
+    "Suhasini Ganguly",
+    "Aruna Asaf Ali"
+   ],
+   "e": "Pritilata Waddedar and Kalpana Dutta worked with Surya Sen, and Suhasini Ganguly sheltered the Chittagong rebels. Aruna Asaf Ali is known for the Quit India Movement."
+  },
+  "4735": {
+   "q": "Which Assam freedom fighter was hanged in 1943 for his alleged role in the Quit India Movement?",
+   "e": "Kushal Konwar was hanged in Jorhat jail on 15 June 1943 in the Sarupathar train derailment case. Kanaklata Barua was shot while leading a procession."
+  },
+  "4746": {
+   "o": [
+    "Wardha",
+    "Sabarmati",
+    "Calcutta (Beliaghata)",
+    "Delhi"
+   ],
+   "e": "Gandhi stayed at Beliaghata in Calcutta, fasting and praying for communal peace, and took no part in the celebrations in Delhi."
+  }
+ },
+ "parmar-gk": {
+  "27": {
+   "q": "The nearest large spiral galaxy to the Milky Way is:",
+   "e": "Andromeda is about 25 lakh light years away and is the closest large galaxy. The Magellanic Clouds are nearer, but they are small satellite galaxies."
+  },
+  "34": {
+   "q": "The tallest mountain on the Moon is:",
+   "o": [
+    "Olympus Mons",
+    "Tycho crater",
+    "Mons Ampère",
+    "Mons Huygens"
+   ],
+   "e": "Mons Huygens, in the Montes Apenninus range, rises about 5.5 km. Olympus Mons is on Mars, and Tycho is a lunar crater."
+  },
+  "60": {
+   "q": "India's Mars Orbiter Mission (Mangalyaan) entered orbit around Mars on:",
+   "e": "Mangalyaan was launched on 5 November 2013 and reached Mars orbit on 24 September 2014. ISRO lost contact with it in 2022."
+  },
+  "115": {
+   "q": "Which place in India has the highest estimated potential for tidal energy because of its funnel shape?",
+   "o": [
+    "Palk Bay",
+    "Gulf of Khambhat",
+    "Gulf of Mannar",
+    "Chilika Lake"
+   ],
+   "e": "The Gulf of Khambhat narrows like a funnel, which raises the tides. Its potential is put at about 7,000 MW, against about 1,200 MW in the Gulf of Kutch."
+  },
+  "171": {
+   "q": "The density at the centre of the Earth is about:",
+   "e": "Density rises with depth, reaching about 13 g/cm³ in the solid iron-nickel inner core. The Earth's average density is only about 5.5 g/cm³."
+  },
+  "271": {
+   "q": "The Greek word 'tropos', from which the troposphere gets its name, means:",
+   "o": [
+    "Turn or change",
+    "Layer",
+    "Heat",
+    "Weight"
+   ],
+   "a": 0,
+   "e": "The Greek word means a turn or change. It suits this layer because rising and sinking air keeps mixing it, causing clouds, rain and storms."
+  },
+  "366": {
+   "q": "Which of these state capitals lies north of the Tropic of Cancer?",
+   "e": "The Tropic of Cancer lies at about 23.4° N and Jaipur is at about 26.9° N. Ranchi and Bhopal are slightly south of the line and Raipur farther south."
+  },
+  "370": {
+   "q": "The first phase of the Vibrant Villages Programme (2023) covered villages along the border with:",
+   "e": "The first phase, approved in 2023, covered villages near the northern border with China. A second phase, approved in 2025, takes in villages along the other land borders."
+  },
+  "391": {
+   "q": "India's two nearest island-country neighbours in the Indian Ocean are Sri Lanka and:",
+   "o": [
+    "Mauritius",
+    "Maldives",
+    "Seychelles",
+    "Madagascar"
+   ],
+   "e": "The Maldives lies south-west of the tip of India, beyond Minicoy island. Mauritius, Seychelles and Madagascar are much farther away, near Africa."
+  },
+  "406": {
+   "q": "Which of these mountain passes is the highest?",
+   "e": "Karakoram Pass is at about 5,540 m. Nathu La is about 4,310 m, Shipki La about 3,930 m and Zoji La about 3,530 m."
+  },
+  "507": {
+   "q": "Which of these major ports is the southernmost?",
+   "o": [
+    "New Mangalore",
+    "Chennai",
+    "Kochi",
+    "Tuticorin (V.O. Chidambaranar)"
+   ],
+   "e": "Tuticorin, on the Gulf of Mannar in Tamil Nadu, is at about 8.8° N. Kochi is at about 10° N, and Mangaluru and Chennai at about 13° N."
+  },
+  "552": {
+   "o": [
+    "Ganga",
+    "Sarayu",
+    "Yamuna",
+    "Gomti"
+   ],
+   "e": "The Ghaghra is known as the Sarayu at Ayodhya in Uttar Pradesh. Lucknow is on the Gomti."
+  },
+  "602": {
+   "o": [
+    "Mahabaleshwar",
+    "Trimbakeshwar (Nashik)",
+    "Amarkantak",
+    "Nandi Hills"
+   ],
+   "e": "The Godavari rises on Brahmagiri hill near Trimbakeshwar in Maharashtra. The Krishna rises near Mahabaleshwar and the Narmada at Amarkantak."
+  },
+  "616": {
+   "q": "Which of these rivers is the southernmost?",
+   "a": 2,
+   "e": "The Tamraparni flows through Tirunelveli and Thoothukudi and meets the Gulf of Mannar at about 8.6° N. The Vaigai reaches the sea farther north, in Ramanathapuram."
+  },
+  "630": {
+   "q": "The largest hydroelectric project in Maharashtra is at which dam?",
+   "e": "Koyna, on a tributary of the Krishna in Satara district, has a capacity of 1,960 MW. Ujjani on the Bhima and Jayakwadi on the Godavari are mainly for irrigation."
+  },
+  "656": {
+   "q": "Which of these was among India's first Ramsar sites, listed in 1981?",
+   "o": [
+    "Chilika",
+    "Vembanad",
+    "Wular",
+    "Loktak"
+   ],
+   "e": "Chilika lake in Odisha and Keoladeo in Rajasthan were the first Indian sites listed, on 1 October 1981. The other three were added later."
+  },
+  "673": {
+   "q": "Koeppen first published his climate classification in:",
+   "e": "Wladimir Koeppen brought out the first version in 1884, using plants as a guide to climate. He revised it in 1900 and 1918."
+  },
+  "748": {
+   "o": [
+    "Green gold",
+    "Golden fibre",
+    "Silver fibre",
+    "Brown fibre"
+   ],
+   "e": "Cotton is called the silver fibre because of its shine and value. Jute is the golden fibre and coir is often called the brown fibre."
+  },
+  "751": {
+   "q": "In 2025 India became the world's largest producer of rice, overtaking:",
+   "e": "India's output was put at 150.18 million tonnes, ahead of China's 145.28 million tonnes. The Agriculture Minister announced this in January 2026."
+  },
+  "775": {
+   "q": "Which of these crops or products is related to the Pink Revolution?",
+   "o": [
+    "Onion",
+    "Milk",
+    "Tomato",
+    "Jute"
+   ],
+   "e": "Pink Revolution is linked with onion output in this list. Milk belongs to the White Revolution, jute to the Golden Fibre Revolution and tomato to the Red Revolution."
+  },
+  "777": {
+   "q": "The top groundnut-producing state of India is:",
+   "e": "Gujarat leads in groundnut, mostly grown in Saurashtra. Rajasthan is the leading state for mustard and Madhya Pradesh for soybean."
+  },
+  "813": {
+   "q": "The world's largest producer of bauxite in 2025 was:",
+   "a": 1,
+   "e": "US Geological Survey estimates put Guinea first with about 150 million tonnes in 2025 and Australia second with about 97 million tonnes. Bauxite is the ore of aluminium."
+  },
+  "846": {
+   "q": "The state with the highest coal production in 2024–25 was:",
+   "a": 1,
+   "e": "Odisha led in 2024–25, ahead of Chhattisgarh and Jharkhand. Its output comes mainly from the Talcher and Ib Valley coalfields."
+  },
+  "970": {
+   "q": "The National Highways Authority of India became operational in:",
+   "e": "Parliament passed the NHAI Act in 1988, but the authority started work only in February 1995. It is under the Ministry of Road Transport and Highways."
+  },
+  "991": {
+   "q": "Under the old numbering, the Sher Shah Suri Marg from Delhi to Amritsar was:",
+   "o": [
+    "NH 8",
+    "NH 1",
+    "NH 44",
+    "NH 7"
+   ],
+   "e": "The Grand Trunk Road from Delhi to Amritsar was numbered NH 1. Its Delhi–Kolkata part was NH 2, before the highways were renumbered in 2010."
+  },
+  "1130": {
+   "q": "In nominal GDP for 2026 (IMF, October 2026), India ranks:",
+   "o": [
+    "4th",
+    "6th",
+    "3rd",
+    "7th"
+   ],
+   "e": "The IMF put India's 2026 GDP at a little over 4 trillion dollars, behind the USA, China, Germany, Japan and the UK. A weaker rupee lowered the rank."
+  },
+  "1176": {
+   "q": "The Railway Budget was separated from the General Budget in 1924 on the recommendation of the:",
+   "e": "The Acworth Committee (1920–21) advised separate railway finances, and this began in 1924. The two budgets were merged again from 2017–18."
+  },
+  "1211": {
+   "q": "The industry with the highest weight in the Index of Core Industries (base 2022–23) is:",
+   "a": 0,
+   "e": "Electricity has a weight of about 31% and refinery products about 23%. Under the 2011–12 base, refinery products were first with 28%."
+  },
+  "1242": {
+   "q": "Under the RBI's scale-based rules (from October 2022), the minimum net owned fund for a new NBFC-MFI is:",
+   "a": 2,
+   "e": "The RBI raised the entry level for a new NBFC-MFI from ₹5 crore to ₹10 crore. Older companies were given time to reach it."
+  },
+  "1252": {
+   "q": "The RBI gets its main powers to license, inspect and regulate banks from the:",
+   "e": "This Act lets the RBI license, inspect and control banks. The RBI Act, 1934 set up the RBI itself and provides for note issue and the cash reserve ratio."
+  },
+  "1286": {
+   "q": "Regional Rural Banks have a priority sector lending target of:",
+   "e": "RRBs must give 75% of adjusted net bank credit to the priority sector. Small Finance Banks had the same target until the RBI cut it to 60% from 2025–26."
+  },
+  "1293": {
+   "q": "Since June 2025, microfinance loans must be at least what share of an NBFC-MFI's total assets (net of intangible assets)?",
+   "o": [
+    "60%",
+    "85%",
+    "25%",
+    "50%"
+   ],
+   "e": "In June 2025 the RBI lowered this qualifying-asset limit from 75% to 60% of total assets, net of intangible assets, so that these lenders could diversify."
+  },
+  "1360": {
+   "q": "The capital adequacy ratio required of Indian banks, including the capital conservation buffer, is:",
+   "e": "The RBI requires 9% capital against risk-weighted assets, plus a capital conservation buffer of 2.5%. The Basel III minimum without the buffer is 8%."
+  },
+  "1394": {
+   "q": "Under the Income-tax Act, 1961, Minimum Alternate Tax was levied under Section:",
+   "e": "Section 115JB taxed companies with large book profits but little taxable income. From April 2026 this tax is under Section 206 of the Income-tax Act, 2025."
+  },
+  "1426": {
+   "q": "The 'basic needs' approach to development was put forward in 1976 by the:",
+   "o": [
+    "ILO",
+    "IMF",
+    "GATT",
+    "UNIDO"
+   ],
+   "e": "The ILO's World Employment Conference of 1976 put basic needs such as food, shelter, clothing, health and education at the centre of development policy."
+  },
+  "1430": {
+   "q": "From tax year 2026–27, MAT applies when a company's normal tax is less than what share of its book profit?",
+   "o": [
+    "10%",
+    "30%",
+    "25%",
+    "14%"
+   ],
+   "e": "The Finance Act, 2026 cut the rate from 15% to 14%. A company pays MAT when its normal tax is less than this share of book profit."
+  },
+  "1462": {
+   "q": "The Third Five Year Plan (1961–66) is also known as the:",
+   "o": [
+    "Mahalanobis Plan",
+    "Gadgil Yojana",
+    "Rolling Plan",
+    "Bombay Plan"
+   ],
+   "a": 1,
+   "e": "The Third Plan is called the Gadgil Yojana after D.R. Gadgil. The Gadgil formula for sharing plan money among states came later, with the Fourth Plan."
+  },
+  "1463": {
+   "q": "Which company became the 14th Maharatna in October 2024?",
+   "o": [
+    "Hindustan Aeronautics Limited",
+    "Mazagon Dock Shipbuilders",
+    "Bharat Electronics Limited",
+    "Rail Vikas Nigam Limited"
+   ],
+   "e": "HAL became a Maharatna in October 2024. This status allows a company to invest up to ₹5,000 crore in one project without government approval."
+  },
+  "1466": {
+   "q": "Which private bank, given RBI approval in 1994, was promoted by a housing finance company?",
+   "e": "HDFC Bank was promoted by the Housing Development Finance Corporation. It received RBI approval in 1994 and opened in 1995. UTI Bank, now Axis Bank, began in 1994."
+  },
+  "1499": {
+   "o": [
+    "Fourth Plan — Gadgil formula",
+    "Second Plan — D.P. Dhar model",
+    "Fifth Plan — D.P. Dhar model",
+    "First Plan — Harrod–Domar model"
+   ],
+   "e": "The Second Plan followed the Mahalanobis model, which stressed heavy industry. D. P. Dhar prepared the draft of the Fifth Plan."
+  },
+  "1507": {
+   "q": "For which status of public sector company is the limit on investment in one project without government approval ₹1,000 crore (or 15% of net worth)?",
+   "o": [
+    "Maharatna",
+    "Navratna",
+    "Miniratna Category I",
+    "Miniratna Category II"
+   ],
+   "e": "A Navratna may invest up to ₹1,000 crore or 15% of net worth without approval. The limit is ₹5,000 crore for Maharatnas and ₹500 crore for Miniratna-I companies."
+  },
+  "1795": {
+   "o": [
+    "Fluid between cornea and lens — Aqueous humour",
+    "Transparent front, most refraction — Retina",
+    "Regulates light entry — Lens",
+    "Image formation — Pupil"
+   ],
+   "e": "Aqueous humour is the watery fluid in front of the lens. The cornea does most of the refraction and the image forms on the retina."
+  },
+  "1830": {
+   "o": [
+    "Controls pupil size",
+    "Image formation",
+    "Jelly maintaining shape",
+    "Transparent front, most refraction"
+   ],
+   "e": "The iris is the coloured muscular ring that makes the pupil smaller in bright light and larger in dim light. The image forms on the retina."
+  },
+  "1852": {
+   "o": [
+    "Regulates light entry — Optic nerve",
+    "Transparent front, most refraction — Cornea",
+    "Image formation — Retina",
+    "Fluid between cornea and lens — Aqueous humour"
+   ],
+   "e": "The optic nerve carries signals from the retina to the brain. Light entry is regulated by the pupil, whose size is set by the iris."
+  },
+  "1856": {
+   "o": [
+    "Fluid between cornea and lens — Retina",
+    "Regulates light entry — Retina",
+    "Jelly maintaining shape — Vitreous humour",
+    "Image formation — Cornea"
+   ],
+   "e": "Vitreous humour is the clear jelly behind the lens that keeps the eyeball in shape. The fluid in front of the lens is aqueous humour."
+  },
+  "1927": {
+   "q": "A solution of common salt in water is an example of which type of mixture?",
+   "o": [
+    "Heterogeneous",
+    "Homogeneous",
+    "Suspension",
+    "Colloid"
+   ],
+   "e": "Dissolved salt spreads evenly, so every part of the solution has the same composition. Sand in water or oil in water would be heterogeneous."
+  },
+  "2135": {
+   "q": "Which of these metals has the highest electrical resistivity?",
+   "o": [
+    "Aluminium",
+    "Mercury",
+    "Silver",
+    "Copper"
+   ],
+   "a": 1,
+   "e": "Mercury's resistivity is about 96 × 10⁻⁸ ohm-metre, far above that of aluminium, copper or silver. Silver has the lowest resistivity of all metals."
+  },
+  "2168": {
+   "q": "Which of these metals is the least reactive?",
+   "o": [
+    "Silver",
+    "Platinum",
+    "Mercury",
+    "Copper"
+   ],
+   "e": "Platinum hardly reacts with air, water or common acids and is attacked only by aqua regia. Silver, mercury and copper all react with nitric acid."
+  },
+  "2468": {
+   "q": "Chlamydomonas and Chlorella are:",
+   "e": "Both are single-celled members of Chlorophyceae with chlorophyll a and b. Spirulina, often sold with Chlorella as food, is a cyanobacterium."
+  },
+  "2517": {
+   "q": "The six-kingdom classification of 1998 was given by:",
+   "o": [
+    "Linnaeus",
+    "Whittaker",
+    "Ernst Haeckel",
+    "Cavalier-Smith"
+   ],
+   "e": "Thomas Cavalier-Smith's 1998 scheme had Bacteria, Protozoa, Chromista, Plantae, Fungi and Animalia. Whittaker gave five kingdoms and Linnaeus two."
+  },
+  "2688": {
+   "q": "Frogs and most bony fishes show:",
+   "e": "Females release eggs into water and males shed sperm over them, so fusion takes place outside the body. Reptiles, birds and mammals have internal fertilisation."
+  },
+  "2807": {
+   "q": "India's first large pulse polio campaign, held in Delhi, took place on:",
+   "o": [
+    "2 October 1985",
+    "1 January 2000",
+    "2 October 1994",
+    "15 August 1990"
+   ],
+   "e": "About 12 lakh children in Delhi were given drops that day. The nationwide programme followed in 1995, with the first round on 9 December."
+  },
+  "2974": {
+   "q": "The theory of natural selection was jointly presented in 1858 by Darwin and:",
+   "e": "Papers by Darwin and Wallace were read together at the Linnean Society of London on 1 July 1858. Darwin's On the Origin of Species came out in 1859."
+  },
+  "3138": {
+   "q": "Project Snow Leopard, launched in 2009, covers which landscape?",
+   "o": [
+    "Western Ghats",
+    "Thar Desert",
+    "High Himalayas",
+    "Sundarbans"
+   ],
+   "e": "The snow leopard lives above about 3,000 metres. The project of 2009 covers Ladakh and Jammu & Kashmir, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh."
+  },
+  "3189": {
+   "o": [
+    "Ghazal",
+    "Dhrupad",
+    "Khayal",
+    "Thumri"
+   ],
+   "e": "Mewati is a khayal gharana founded by Ghagge Nazir Khan. Pandit Jasraj, its best-known singer, added a devotional touch to it."
+  },
+  "3198": {
+   "q": "The 2024 Grammy for Best Global Music Album ('This Moment') was won by the fusion group:",
+   "o": [
+    "Shakti",
+    "Mekaal Hasan Band",
+    "Indus Creed",
+    "Indian Ocean"
+   ],
+   "e": "Shakti, with Zakir Hussain, Shankar Mahadevan and John McLaughlin, won for the album This Moment. Zakir Hussain won two more Grammys that night with other artists."
+  },
+  "3200": {
+   "o": [
+    "Manipur",
+    "Kerala",
+    "Ladakh",
+    "Gujarat"
+   ],
+   "e": "The gyaling is a double-reed horn played in Tibetan Buddhist monasteries, such as those of Ladakh. The other three states do not have this monastic tradition."
+  },
+  "3266": {
+   "q": "The precursor of Odissi performed by young boys dressed as girls is:",
+   "e": "Gotipua boys dress as girls and perform acrobatic dances for Jagannath. The Maharis were women temple dancers, whose own style also fed into Odissi."
+  },
+  "3276": {
+   "q": "Which Bharatanatyam and Odissi dancer received the Padma Vibhushan in 2003?",
+   "e": "Sonal Mansingh, a dancer of Bharatanatyam and Odissi, got the Padma Vibhushan in 2003. She was nominated to the Rajya Sabha in 2018."
+  },
+  "3368": {
+   "q": "Terah Taali of the Kamad community, devotees of Baba Ramdev, is from:",
+   "o": [
+    "Kerala",
+    "Gujarat",
+    "Rajasthan",
+    "Punjab"
+   ],
+   "e": "Kamad women tie thirteen small cymbals (manjiras) to their bodies and strike them while sitting. The dance honours the folk deity Baba Ramdev."
+  },
+  "3397": {
+   "q": "The Shahidi Divas observed in May–June commemorates the martyrdom of:",
+   "e": "Guru Arjan Dev, the fifth Guru, was put to death at Lahore in 1606 under Jahangir. Guru Tegh Bahadur's martyrdom day falls in November."
+  },
+  "3473": {
+   "q": "Sunburn, the electronic dance music festival launched in 2007, was first held in:",
+   "e": "Sunburn began on Candolim beach in Goa in December 2007. It has since moved, with the 2025 edition held in Mumbai."
+  },
+  "3545": {
+   "q": "The All India Congress Committee passed the Quit India resolution at Bombay in 1942 on:",
+   "e": "The All India Congress Committee passed the resolution at Gowalia Tank on 8 August 1942. Leaders were arrested early on 9 August, now kept as August Kranti Day."
+  },
+  "3734": {
+   "q": "The first Indian woman to win a Commonwealth Games singles gold in table tennis (2018) is:",
+   "e": "Manika Batra won the women's singles at the 2018 Gold Coast Commonwealth Games. She also led India to the women's team gold there."
+  },
+  "3786": {
+   "o": [
+    "Golden Girl of Punjab",
+    "Dhing Express",
+    "Payyoli Express",
+    "Flying Sikh"
+   ],
+   "e": "Payyoli is her home place in Kozhikode district, Kerala. Dhing Express is Hima Das of Assam and Flying Sikh is Milkha Singh."
+  },
+  "3803": {
+   "q": "The first Indian tennis player to win an Olympic medal is:",
+   "e": "Leander Paes won the men's singles bronze at Atlanta in 1996. It was also India's first individual Olympic medal since K. D. Jadhav's in 1952."
+  },
+  "3838": {
+   "q": "The first Indian to earn the Woman Grandmaster (WGM) title is:",
+   "e": "S. Vijayalakshmi earned the WGM title in 2001. Koneru Humpy, in 2002, was the first Indian woman to earn the full Grandmaster (GM) title."
+  },
+  "3859": {
+   "q": "The UN Secretary-General from January 2017 to December 2026 was:",
+   "e": "António Guterres of Portugal served two five-year terms from 1 January 2017. Ban Ki-moon held the post before him, and Kofi Annan before that."
+  },
+  "3959": {
+   "a": 0,
+   "e": "Ann Lumsden, a hockey player, got the award in 1961, its very first year. Meena Shah of badminton received it in 1962."
+  },
+  "3986": {
+   "q": "The Dadasaheb Phalke Award for 2022 (announced in 2024) went to:",
+   "e": "His award, for the year 2022, was announced in September 2024 and given at the 70th National Film Awards. Waheeda Rehman had the award for 2021."
+  }
+ },
+ "polity-society": {
+  "216": {
+   "q": "After the 104th Amendment ended the nomination of Anglo-Indian members in 2020, the maximum strength of the Lok Sabha became:",
+   "qt": "104వ సవరణ 2020లో ఆంగ్లో-ఇండియన్ సభ్యుల నామినేషన్‌ను ముగించిన తరువాత, లోక్‌సభ గరిష్ట సభ్యుల సంఖ్య ఎంత అయింది?",
+   "a": 2,
+   "e": "Article 81 allowed 530 members from states and 20 from union territories, 550 in all. It was 552 with two nominated Anglo-Indian members. In December 2026 Parliament passed a bill to raise the limit to 850, so check the latest position.",
+   "et": "ఆర్టికల్ 81 ప్రకారం రాష్ట్రాల నుంచి 530, కేంద్రపాలిత ప్రాంతాల నుంచి 20, మొత్తం 550 మంది. ఇద్దరు నామినేటెడ్ ఆంగ్లో-ఇండియన్ సభ్యులతో కలిపి ఇది 552గా ఉండేది. ఈ పరిమితిని 850కి పెంచే బిల్లును పార్లమెంటు 2026 డిసెంబరులో ఆమోదించింది; తాజా స్థితిని చూసుకోండి."
+  },
+  "289": {
+   "o": [
+    "Graduates",
+    "Local bodies",
+    "MLAs",
+    "Members of Parliament"
+   ],
+   "ot": [
+    "పట్టభద్రులు",
+    "స్థానిక సంస్థలు",
+    "శాసనసభ్యులు",
+    "పార్లమెంటు సభ్యులు"
+   ],
+   "e": "Article 171 gives graduates one-twelfth of the seats, and teachers another one-twelfth. Local bodies and MLAs elect one-third each, and the Governor nominates the rest.",
+   "et": "ఆర్టికల్ 171 ప్రకారం పట్టభద్రులు పన్నెండో వంతు, ఉపాధ్యాయులు మరో పన్నెండో వంతు సభ్యులను ఎన్నుకుంటారు. స్థానిక సంస్థలు, శాసనసభ్యులు మూడో వంతు చొప్పున ఎన్నుకుంటారు; మిగిలిన వారిని గవర్నర్ నామినేట్ చేస్తారు."
+  },
+  "381": {
+   "q": "As per Census 2011, which State has the highest literacy rate in India?",
+   "qt": "2011 జనాభా లెక్కల ప్రకారం భారతదేశంలో అత్యధిక అక్షరాస్యత గల రాష్ట్రం ఏది?",
+   "e": "Kerala had about 94% literacy in Census 2011, against 74.04% for India. Among all states and union territories, Lakshadweep was second and Mizoram third.",
+   "et": "2011 జనాభా లెక్కల ప్రకారం కేరళ అక్షరాస్యత సుమారు 94%; దేశ సగటు 74.04%. రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలన్నింటిలో లక్షద్వీప్ రెండో స్థానంలో, మిజోరం మూడో స్థానంలో ఉన్నాయి."
+  },
+  "468": {
+   "q": "Article 164(1) requires a Minister in charge of tribal welfare in:",
+   "o": [
+    "Punjab, Haryana and Rajasthan",
+    "Assam, Meghalaya and Tripura",
+    "Andhra Pradesh, Kerala and Tamil Nadu",
+    "Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha"
+   ],
+   "qt": "ఆర్టికల్ 164(1) ఏ రాష్ట్రాల్లో గిరిజన సంక్షేమ మంత్రి ఉండాలని నిర్దేశిస్తుంది?",
+   "ot": [
+    "పంజాబ్, హర్యానా, రాజస్థాన్",
+    "అస్సాం, మేఘాలయ, త్రిపుర",
+    "ఆంధ్రప్రదేశ్, కేరళ, తమిళనాడు",
+    "ఛత్తీస్‌గఢ్, జార్ఖండ్, మధ్యప్రదేశ్, ఒడిశా"
+   ],
+   "e": "The 94th Amendment (2006) removed Bihar from this list and added Chhattisgarh and Jharkhand, because the tribal areas of the older states had gone to these new states.",
+   "et": "94వ సవరణ (2006) ఈ జాబితా నుంచి బీహార్‌ను తొలగించి ఛత్తీస్‌గఢ్, జార్ఖండ్‌లను చేర్చింది. పాత రాష్ట్రాల్లోని గిరిజన ప్రాంతాలు ఈ కొత్త రాష్ట్రాలకు వెళ్లడమే దీనికి కారణం."
+  },
+  "474": {
+   "q": "Since January 2026, NSFDC loans are open to SC families with an annual income of up to:",
+   "o": [
+    "₹5 lakh",
+    "₹1 lakh",
+    "₹3 lakh",
+    "₹8 lakh"
+   ],
+   "qt": "2026 జనవరి నుంచి ఎంత వార్షిక ఆదాయం వరకు ఉన్న ఎస్సీ కుటుంబాలు ఎన్‌ఎస్‌ఎఫ్‌డీసీ రుణాలకు అర్హులు?",
+   "ot": [
+    "₹5 లక్షలు",
+    "₹1 లక్ష",
+    "₹3 లక్షలు",
+    "₹8 లక్షలు"
+   ],
+   "e": "The family income limit was raised from ₹3 lakh to ₹5 lakh a year in January 2026. Earlier still, the test was income below double the poverty line.",
+   "et": "2026 జనవరిలో కుటుంబ వార్షిక ఆదాయ పరిమితిని ₹3 లక్షల నుంచి ₹5 లక్షలకు పెంచారు. అంతకుముందు దారిద్ర్యరేఖకు రెట్టింపు కంటే తక్కువ ఆదాయం అనే ప్రమాణం ఉండేది."
+  },
+  "494": {
+   "q": "The ILO's 'World Employment Programme', launched in 1969, promoted the basic needs approach mainly in the:",
+   "qt": "1969లో ప్రారంభమైన ఐఎల్‌ఓ 'ప్రపంచ ఉపాధి కార్యక్రమం' ప్రాథమిక అవసరాల విధానాన్ని ప్రధానంగా ఏ దశకంలో ప్రోత్సహించింది?",
+   "e": "The programme led to the World Employment Conference of 1976, where the ILO presented the basic needs strategy. The World Bank under McNamara also supported it in that decade.",
+   "et": "ఈ కార్యక్రమం 1976 ప్రపంచ ఉపాధి సదస్సుకు దారితీసింది; ఐఎల్‌ఓ అక్కడే ప్రాథమిక అవసరాల వ్యూహాన్ని ప్రతిపాదించింది. మెక్‌నమారా నాయకత్వంలోని ప్రపంచ బ్యాంకు కూడా అదే దశకంలో దీనిని సమర్థించింది."
+  },
+  "530": {
+   "q": "Under MGNREGA, 2005, social audit of works was to be conducted by the:",
+   "qt": "ఉపాధి హామీ చట్టం (MGNREGA), 2005 ప్రకారం పనుల సామాజిక తనిఖీని ఎవరు నిర్వహించాలి?",
+   "e": "Section 17 of the 2005 Act asked the Gram Sabha to check all works in the panchayat through regular social audits. A new law replaced the Act in July 2026.",
+   "et": "2005 చట్టంలోని సెక్షన్ 17 ప్రకారం పంచాయతీలోని పనులన్నింటినీ గ్రామసభ క్రమం తప్పకుండా సామాజిక తనిఖీ చేయాలి. 2026 జులైలో ఈ చట్టం స్థానంలో కొత్త చట్టం వచ్చింది."
+  },
+  "532": {
+   "q": "MGNREGA, 2005 guaranteed how many days of wage employment per rural household per year?",
+   "qt": "ఉపాధి హామీ చట్టం (MGNREGA), 2005 గ్రామీణ కుటుంబానికి సంవత్సరానికి ఎన్ని రోజుల ఉపాధికి హామీ ఇచ్చింది?",
+   "e": "The 2005 Act promised at least 100 days of unskilled work a year to each rural household. The VB-G RAM G Act, which replaced it in July 2026, promises 125 days.",
+   "et": "2005 చట్టం ప్రతి గ్రామీణ కుటుంబానికి ఏడాదికి కనీసం 100 రోజుల నైపుణ్యరహిత పనికి హామీ ఇచ్చింది. 2026 జులైలో దాని స్థానంలో వచ్చిన వీబీ-జీ రామ్ జీ చట్టం 125 రోజులకు హామీ ఇస్తుంది."
+  },
+  "540": {
+   "q": "The scheme for improving the merit of SC students in residential/non-residential schools covers students of classes:",
+   "o": [
+    "6 to 10",
+    "9 to 12",
+    "1 to 5",
+    "6 to 8"
+   ],
+   "qt": "రెసిడెన్షియల్/నాన్-రెసిడెన్షియల్ పాఠశాలల్లో ఎస్సీ విద్యార్థుల ప్రతిభను మెరుగుపరిచే పథకం ఏ తరగతుల విద్యార్థులకు వర్తిస్తుంది?",
+   "ot": [
+    "6 నుంచి 10వ తరగతులు",
+    "9 నుంచి 12వ తరగతులు",
+    "1 నుంచి 5వ తరగతులు",
+    "6 నుంచి 8వ తరగతులు"
+   ],
+   "e": "The scheme gives remedial and special coaching from class 9 until the student completes class 12. It prepares them for entrance tests to engineering and medical courses.",
+   "et": "ఈ పథకం 9వ తరగతి నుంచి 12వ తరగతి పూర్తయ్యే వరకు ప్రత్యేక శిక్షణ ఇస్తుంది. ఇంజినీరింగ్, వైద్య కోర్సుల ప్రవేశ పరీక్షలకు ఇది విద్యార్థులను సిద్ధం చేస్తుంది."
+  },
+  "563": {
+   "q": "After the revision adopted in 2025, India's coastline length is about:",
+   "o": [
+    "11,099 km",
+    "7,517 km",
+    "8,500 km",
+    "5,422 km"
+   ],
+   "qt": "2025లో ఆమోదించిన సవరణ తరువాత భారత తీరరేఖ పొడవు సుమారు ఎంత?",
+   "ot": [
+    "11,099 కి.మీ.",
+    "7,517 కి.మీ.",
+    "8,500 కి.మీ.",
+    "5,422 కి.మీ."
+   ],
+   "e": "A finer-scale survey gave 11,098.81 km, adopted in 2025. The old figure of about 7,517 km dated from the 1970s.",
+   "et": "సూక్ష్మ స్థాయి సర్వే ప్రకారం ఇది 11,098.81 కి.మీ.; దీనిని 2025లో ఆమోదించారు. సుమారు 7,517 కి.మీ. అనే పాత సంఖ్య 1970ల నాటిది."
+  },
+  "607": {
+   "q": "Global navigation systems like GPS, GLONASS and Galileo mostly use which orbit?",
+   "qt": "జీపీఎస్, గ్లోనాస్, గెలీలియో వంటి ప్రపంచ నావిగేషన్ వ్యవస్థలు ఎక్కువగా ఏ కక్ష్యను ఉపయోగిస్తాయి?",
+   "e": "GPS, GLONASS and Galileo satellites circle at about 19,000 to 24,000 km. NavIC is different, as it uses geostationary and inclined geosynchronous orbits.",
+   "et": "జీపీఎస్, గ్లోనాస్, గెలీలియో ఉపగ్రహాలు సుమారు 19,000 నుంచి 24,000 కి.మీ. ఎత్తులో తిరుగుతాయి. నావిక్ మాత్రం భూస్థిర, వాలు భూసమకాలిక కక్ష్యలను ఉపయోగిస్తుంది."
+  },
+  "619": {
+   "q": "The GEMINI device, which receives data through GAGAN satellites, is meant for:",
+   "qt": "గగన్ ఉపగ్రహాల ద్వారా సమాచారం అందుకునే జెమినీ (GEMINI) పరికరం ఎవరి కోసం?",
+   "e": "GEMINI passes cyclone warnings and fishing-zone advice to a mobile phone, far beyond network range. INCOIS and the Airports Authority of India developed it in 2019.",
+   "et": "మొబైల్ నెట్‌వర్క్ అందని దూర సముద్రంలో కూడా జెమినీ తుపాను హెచ్చరికలు, చేపలు లభించే ప్రాంతాల సమాచారాన్ని ఫోన్‌కు పంపుతుంది. ఇన్‌కాయిస్, భారత విమానాశ్రయాల ప్రాధికార సంస్థ దీనిని 2019లో అభివృద్ధి చేశాయి."
+  },
+  "666": {
+   "o": [
+    "Energy Conservation Act, 2001",
+    "Motor Vehicles Act, 1988",
+    "Environment (Protection) Act, 1986",
+    "Air Act, 1981"
+   ],
+   "a": 1,
+   "ot": [
+    "ఇంధన సంరక్షణ చట్టం, 2001",
+    "మోటారు వాహనాల చట్టం, 1988",
+    "పర్యావరణ (పరిరక్షణ) చట్టం, 1986",
+    "వాయు చట్టం, 1981"
+   ],
+   "e": "The road transport ministry notifies these limits by amending the Central Motor Vehicles Rules, 1989. The rules are made under Section 110 of this Act.",
+   "et": "రోడ్డు రవాణా మంత్రిత్వ శాఖ కేంద్ర మోటారు వాహనాల నియమాలు, 1989ను సవరించి ఈ పరిమితులను నోటిఫై చేస్తుంది. ఈ నియమాలను ఈ చట్టంలోని సెక్షన్ 110 కింద రూపొందిస్తారు."
+  },
+  "693": {
+   "q": "The Solid Waste Management Rules that replaced the 2016 rules were notified in:",
+   "o": [
+    "2019",
+    "2026",
+    "2022",
+    "2011"
+   ],
+   "qt": "2016 నియమాల స్థానంలో వచ్చిన ఘన వ్యర్థాల నిర్వహణ నియమాలు ఎప్పుడు నోటిఫై చేయబడ్డాయి?",
+   "ot": [
+    "2019",
+    "2026",
+    "2022",
+    "2011"
+   ],
+   "e": "The 2026 rules were notified in January and replaced the 2016 rules from 1 April 2026. They require waste to be sorted into four streams at source.",
+   "et": "2026 నియమాలు జనవరిలో నోటిఫై అయ్యాయి; 2026 ఏప్రిల్ 1 నుంచి 2016 నియమాల స్థానంలో అమల్లోకి వచ్చాయి. చెత్తను పుట్టిన చోటే నాలుగు రకాలుగా వేరు చేయాలని ఇవి నిర్దేశిస్తాయి."
+  }
+ },
+ "science-tech": {
+  "50": {
+   "q": "How many chip design projects had been sanctioned under the Design Linked Incentive (DLI) scheme by January 2026?",
+   "a": 2,
+   "e": "The government had sanctioned 24 chip design projects by January 2026. Many more firms, close to 100, were given only design software (EDA tools)."
+  },
+  "79": {
+   "q": "The Draft STIP 2020 was prepared jointly by the Office of the Principal Scientific Adviser and the:",
+   "o": [
+    "DRDO",
+    "Department of Space",
+    "Department of Science and Technology",
+    "Department of Atomic Energy"
+   ],
+   "e": "The policy was drafted jointly by the DST and the Office of the Principal Scientific Adviser after wide public consultation. It would be India's fifth such policy."
+  },
+  "92": {
+   "q": "C-DOT (Centre for Development of Telematics) was established in:",
+   "e": "C-DOT was set up in August 1984 as the government's telecom research centre, and it developed rural telephone exchanges. Sam Pitroda played the leading part."
+  },
+  "103": {
+   "q": "Under which theme does the Draft STIP 2020 deal with AYUSH and tribal knowledge?",
+   "o": [
+    "Traditional Knowledge Systems",
+    "Open Science",
+    "Science Diplomacy",
+    "Strategic Technologies"
+   ],
+   "e": "The draft proposes a system to link traditional knowledge and grassroots innovation with education and research. This includes AYUSH and the knowledge of tribal communities."
+  },
+  "168": {
+   "o": [
+    "LVM3 first commercial mission — TV-D1",
+    "First TLI by LVM3 — GSAT-24",
+    "OneWeb per mission — CARE mission",
+    "LVM3 first developmental orbital flight — GSAT-19"
+   ],
+   "e": "GSAT-19 flew on GSLV Mk III-D1 in June 2017. TV-D1 tested the crew escape system in 2023, and CARE was the experimental flight of 2014."
+  },
+  "169": {
+   "q": "The SARA instrument on Chandrayaan-1 showed that up to what fraction of solar wind protons is reflected from the Moon as neutral hydrogen?",
+   "e": "SARA found in 2009 that up to a fifth of the protons bounce back as hydrogen atoms. Earlier it was believed that lunar soil absorbed almost all of them."
+  },
+  "179": {
+   "o": [
+    "LVM3 first commercial mission — OneWeb India-1",
+    "LVM3 first operational mission — TV-D1",
+    "First TLI by LVM3 — Chandrayaan-2",
+    "OneWeb per mission — 36"
+   ],
+   "e": "TV-D1 (October 2023) tested the Gaganyaan crew escape system on a small test vehicle. LVM3's first operational mission was Chandrayaan-2 in 2019."
+  },
+  "196": {
+   "q": "The first developmental orbital flight of LVM3 (GSLV Mk III-D1, June 2017) carried:",
+   "e": "GSAT-19 went up on 5 June 2017, followed by GSAT-29 in 2018. Chandrayaan-2 in 2019 was the first operational mission, and CARE flew in 2014."
+  },
+  "201": {
+   "o": [
+    "First TLI by LVM3",
+    "OneWeb per mission",
+    "LVM3 first experimental flight",
+    "Crew Escape System test"
+   ],
+   "e": "Each of the two OneWeb launches, in October 2022 and March 2023, carried 36 broadband satellites, making 72 in all."
+  },
+  "239": {
+   "o": [
+    "First TLI by LVM3",
+    "OneWeb per mission",
+    "LVM3 first developmental orbital flight",
+    "LVM3 first commercial mission"
+   ],
+   "e": "GSLV Mk III-D1 put GSAT-19 into orbit in June 2017. The first operational mission was Chandrayaan-2 and the first commercial one was OneWeb India-1."
+  },
+  "243": {
+   "q": "The first orbital launch of LVM3 (then called GSLV Mk III) took place in:",
+   "e": "The first orbital launch, GSLV Mk III-D1 with GSAT-19, was in June 2017. The 2014 CARE flight was suborbital, with a passive upper stage."
+  },
+  "244": {
+   "o": [
+    "Crew Escape System test — 36",
+    "LVM3 first experimental flight — CARE mission",
+    "LVM3 first developmental orbital flight — GSAT-19",
+    "LVM3 first commercial mission — OneWeb India-1"
+   ],
+   "e": "The crew escape system was tested in the TV-D1 mission of October 2023. The number 36 refers to OneWeb satellites carried in each launch."
+  },
+  "260": {
+   "q": "Global navigation systems like GPS, GLONASS and Galileo mostly use which orbit?",
+   "e": "GPS, GLONASS and Galileo satellites circle at about 19,000 to 24,000 km. NavIC is different, as it uses geostationary and inclined geosynchronous orbits."
+  },
+  "271": {
+   "o": [
+    "LVM3 first experimental flight — CARE mission",
+    "Crew Escape System test — 36",
+    "LVM3 first operational mission — TV-D1",
+    "OneWeb per mission — GSAT-24"
+   ],
+   "e": "The December 2014 flight carried the unmanned crew module CARE, which came down in the Bay of Bengal. TV-D1 was the crew escape test."
+  },
+  "281": {
+   "q": "The GEMINI device, which receives data through GAGAN satellites, sends alerts to:",
+   "e": "GEMINI receives warnings and fishing-zone advice through GAGAN satellites and passes them to a mobile phone. It works far beyond mobile network range at sea."
+  },
+  "302": {
+   "q": "The first commercial mission of LVM3 (October 2022) launched satellites of:",
+   "o": [
+    "OneWeb",
+    "Tata Play",
+    "Starlink",
+    "Iridium"
+   ],
+   "a": 0,
+   "e": "On 23 October 2022 LVM3-M2 placed 36 OneWeb satellites in low Earth orbit. GSAT-24 was launched by an Ariane 5 rocket in June 2022."
+  },
+  "440": {
+   "o": [
+    "Motor Vehicles Act, 1988",
+    "Air Act, 1981",
+    "Energy Conservation Act, 2001",
+    "Environment (Protection) Act, 1986"
+   ],
+   "e": "The road transport ministry notifies these limits by amending the Central Motor Vehicles Rules, 1989. The rules are made under Section 110 of this Act."
+  },
+  "444": {
+   "o": [
+    "Diagnostic imaging — Technetium-99m",
+    "Groundwater dating — Tritium (H-3)",
+    "Archaeological dating — Carbon-14",
+    "Weld inspection — Tritium (H-3)"
+   ],
+   "e": "Tritium gives only weak beta rays, which cannot pass through metal. Welds are checked with gamma rays from iridium-192 or cobalt-60."
+  },
+  "491": {
+   "q": "After the revision adopted in 2025, India's coastline length is about:",
+   "o": [
+    "5,422 km",
+    "11,099 km",
+    "7,517 km",
+    "8,500 km"
+   ],
+   "e": "A finer-scale survey gave 11,098.81 km, adopted in 2025. The old figure of about 7,517 km dated from the 1970s and missed many bends and inlets."
+  },
+  "502": {
+   "a": 0,
+   "e": "The limits are set by amending the Central Motor Vehicles Rules, 1989, made under Section 110 of this Act. The road transport ministry issues them."
+  },
+  "513": {
+   "q": "As reported in 2025, India's thorium oxide resources are about:",
+   "o": [
+    "1.18 million tonnes",
+    "5 million tonnes",
+    "20,000 tonnes",
+    "25 million tonnes"
+   ],
+   "e": "The Atomic Minerals Directorate has found 1.18 million tonnes of thorium oxide in about 13 million tonnes of monazite, mostly in coastal beach sands."
+  },
+  "529": {
+   "o": [
+    "Red Panda & Snow Leopard — Indo-Burma",
+    "Hoolock Gibbon — Western Ghats and Sri Lanka",
+    "Nicobar Islands — Sundaland",
+    "Purple Frog — Himalaya"
+   ],
+   "e": "The Nicobar Islands are the Indian part of the Sundaland hotspot. The Purple Frog is from the Western Ghats and the Hoolock Gibbon from Indo-Burma."
+  },
+  "584": {
+   "q": "The Solid Waste Management Rules that replaced the 2016 rules were notified in:",
+   "o": [
+    "2011",
+    "2022",
+    "2026",
+    "2019"
+   ],
+   "e": "The 2026 rules were notified in January and replaced the 2016 rules from 1 April 2026. They require waste to be sorted into four streams at source."
+  },
+  "780": {
+   "q": "The first major pollution-control law of independent India is the:",
+   "e": "The Water Act of 1974 created the central and state pollution control boards. The Air Act came in 1981 and the umbrella Environment Act in 1986."
+  },
+  "904": {
+   "q": "COP30 (2025) called for efforts to at least triple adaptation finance by:",
+   "o": [
+    "2028",
+    "2030",
+    "2035",
+    "2050"
+   ],
+   "e": "The main decision at Belém asked for efforts to at least triple adaptation finance by 2035. Developing countries had wanted this to be done by 2030."
+  },
+  "992": {
+   "q": "The WHO Constitution, which contains the WHO definition of health, came into force in:",
+   "e": "The Constitution was signed in July 1946 and took effect on 7 April 1948, now World Health Day. It defines health as complete physical, mental and social well-being."
+  }
+ }
+}
