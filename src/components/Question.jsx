@@ -3,7 +3,8 @@ import Icon from './Icon.jsx'
 import { LEVELS } from '../lib/content.js'
 
 // The formula library is large, so only papers with formulas load it.
-const MathText = lazy(() => import('./MathText.jsx'))
+// If it cannot load, for example just after an update, show the plain text.
+const MathText = lazy(() => import('./MathText.jsx').catch(() => ({ default: ({ text }) => text })))
 
 export const LETTERS = ['A', 'B', 'C', 'D']
 

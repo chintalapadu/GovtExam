@@ -175,7 +175,7 @@ The Commodities Transaction Tax was reintroduced in Union Budget 2013-14 for non
 The Securities Transaction Tax came into effect on:|1 October 2004|1 April 2008|1 July 2017|1 April 1991|STT is collected by stock exchanges for the Government.
 Short-term capital gains tax on shares since 2008 stands at:|15 per cent|10 per cent|20 per cent|30 per cent|Initially reduced to 10 per cent, later raised to 15 per cent since 2008.
 For shares and mutual funds, a short-term capital gain applies if sold within:|12 months|36 months|24 months|6 months|For other assets the period is 36 months.
-MAT is imposed on zero tax companies at what rate of book profit?|18.5 per cent|10 per cent|25 per cent|30 per cent|MAT was first imposed in 1997-98 under Section 115JB.
+At what rate of book profit was MAT imposed on zero tax companies from 2012 to 2019?|18.5 per cent|10 per cent|25 per cent|30 per cent|The rate was 18.5 per cent of book profit in those years. It was cut to 15 per cent in 2019 and has been reduced again since.
 MAT credit can be carried forward for how many years after the extension?|15 years|5 years|10 years|3 years|The period was increased from 10 to 15 years.
 #Corporate tax and international taxation
 In September 2019, the base corporate tax for existing companies was cut to:|22 per cent|30 per cent|25 per cent|15 per cent|The effective rate fell from 34.61 to 25.17 per cent.

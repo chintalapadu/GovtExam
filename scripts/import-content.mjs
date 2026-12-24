@@ -383,7 +383,7 @@ simple('Science_Technology.html', {
       exam: {
         order: 2, overall: 'Moderate',
         pattern: 'Screening test: 30 of the 150 questions, about one minute each. A wrong answer costs one third of a mark.',
-        tests: [{ name: 'Exam-style test', count: 30, minutes: 30, negative: 0.33, mix: [0.3, 0.5, 0.2] }],
+        tests: [{ name: 'Exam-style test', count: 30, minutes: 30, negative: 1 / 3, mix: [0.3, 0.5, 0.2] }],
       },
     },
     {
@@ -392,7 +392,7 @@ simple('Science_Technology.html', {
       exam: {
         order: 5, overall: 'Moderate to hard',
         pattern: 'Paper II: 60 of the 120 questions, about one minute each. A wrong answer costs one third of a mark.',
-        tests: [{ name: 'Exam-style test', count: 60, minutes: 60, negative: 0.33, mix: [0.15, 0.5, 0.35] }],
+        tests: [{ name: 'Exam-style test', count: 60, minutes: 60, negative: 1 / 3, mix: [0.15, 0.5, 0.35] }],
       },
     },
     {

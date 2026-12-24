@@ -77,20 +77,22 @@
   "281": {
    "o": [
     "Delhi–Kolkata (GQ) — NH 19 (erstwhile NH 2)",
-    "Sher Shah Suri Marg — National Highway 1",
+    "Sher Shah Suri Marg (Delhi–Amritsar) — old NH 1",
     "Chennai–Kolkata (GQ) — NH 16 (erstwhile NH 5)",
     "Shortest National Highway — NH 48 (erstwhile NH 4)"
    ],
-   "e": "NH 48 is a long highway from Delhi to Chennai through Mumbai. The shortest highways are NH 548 and NH 118, about 5 km each."
+   "e": "NH 48 is a long highway from Delhi to Chennai through Mumbai. The shortest highways are NH 548 and NH 118, about 5 km each.",
+   "a": 3
   },
   "291": {
    "o": [
     "Delhi–Kolkata (GQ) — NH 19 (erstwhile NH 2)",
-    "Sher Shah Suri Marg — National Highway 1",
+    "Sher Shah Suri Marg (Delhi–Amritsar) — old NH 1",
     "Mumbai–Chennai (GQ) — NH 48 (erstwhile NH 4)",
     "Chennai–Kolkata (GQ) — NH 548 & NH 118"
    ],
-   "e": "NH 548 and NH 118 are only about 5 km each, so they cannot join two metros. The Chennai–Kolkata side is on NH 16."
+   "e": "NH 548 and NH 118 are only about 5 km each, so they cannot join two metros. The Chennai–Kolkata side is on NH 16.",
+   "a": 3
   },
   "330": {
    "q": "The Chennai–Kolkata section of the Golden Quadrilateral is:",
@@ -117,7 +119,14 @@
   },
   "640": {
    "q": "Which of these animals are not shown on Harappan seals?",
-   "e": "Seals show the humped bull, buffalo, elephant, tiger and rhinoceros, but never the cow or the horse. Cattle bones are nevertheless common at Harappan sites."
+   "e": "Seals show the humped bull, buffalo, elephant, tiger, rhinoceros and goat, but never the cow or the horse. Cattle bones are nevertheless common at Harappan sites.",
+   "o": [
+    "Bull and elephant",
+    "Buffalo and tiger",
+    "Horse and cow",
+    "Rhinoceros and goat"
+   ],
+   "a": 2
   },
   "664": {
    "q": "Which river is praised in the Rigveda as 'Naditama', the best of rivers?",
@@ -1063,7 +1072,7 @@
   },
   "3788": {
    "q": "Which founder-editor of the newspaper Mathrubhumi led the Vaikom Satyagraha when it began in 1924?",
-   "e": "K. P. Kesava Menon, Congress secretary in Kerala and founder of Mathrubhumi, led the first batch of protest in March 1924. Periyar joined the struggle later."
+   "e": "K. P. Kesava Menon, Congress secretary in Kerala and founder of Mathrubhumi, was a leader of the protest that opened on 30 March 1924 and was arrested on 7 April. The first three volunteers were Kunjappu, Bahuleyan and Govinda Panikkar. Periyar joined later."
   },
   "3794": {
    "o": [
@@ -1337,7 +1346,7 @@
     "Tomato",
     "Jute"
    ],
-   "e": "Pink Revolution is linked with onion output in this list. Milk belongs to the White Revolution, jute to the Golden Fibre Revolution and tomato to the Red Revolution."
+   "e": "Pink Revolution is linked with onion output; the name is also used for prawns, meat and medicines. Milk belongs to the White Revolution, jute to the Golden Fibre Revolution and tomato to the Red Revolution."
   },
   "777": {
    "q": "The top groundnut-producing state of India is:",
@@ -1680,6 +1689,22 @@
   "3986": {
    "q": "The Dadasaheb Phalke Award for 2022 (announced in 2024) went to:",
    "e": "His award, for the year 2022, was announced in September 2024 and given at the 70th National Film Awards. Waheeda Rehman had the award for 2021."
+  },
+  "804": {
+   "q": "Which of these is the largest solar park?",
+   "e": "Bhadla, in Phalodi (earlier Jodhpur) district, has a capacity of about 2,245 MW. The newer Khavda renewable energy park in Gujarat, not in this list, is much bigger."
+  },
+  "3705": {
+   "q": "'My Music, My Life' is the autobiography of:",
+   "e": "Ravi Shankar first published it in 1968, explaining his life and Indian music for Western readers. His later autobiography is 'Raga Mala'."
+  },
+  "3790": {
+   "q": "The 2026 Commonwealth Games were hosted by:",
+   "e": "Glasgow held a smaller, ten-sport Games in July–August 2026 after the Australian state of Victoria withdrew in 2023 because of cost. Ahmedabad will host in 2030."
+  },
+  "3843": {
+   "q": "The 2026 Asian Games were hosted by:",
+   "e": "Aichi Prefecture and its capital Nagoya held the 20th Asian Games from 19 September to 4 October 2026. Hangzhou hosted the previous edition, and Doha has the 2030 Games."
   }
  },
  "polity-society": {
@@ -1687,8 +1712,8 @@
    "q": "After the 104th Amendment ended the nomination of Anglo-Indian members in 2020, the maximum strength of the Lok Sabha became:",
    "qt": "104వ సవరణ 2020లో ఆంగ్లో-ఇండియన్ సభ్యుల నామినేషన్‌ను ముగించిన తరువాత, లోక్‌సభ గరిష్ట సభ్యుల సంఖ్య ఎంత అయింది?",
    "a": 2,
-   "e": "Article 81 allowed 530 members from states and 20 from union territories, 550 in all. It was 552 with two nominated Anglo-Indian members. In December 2026 Parliament passed a bill to raise the limit to 850, so check the latest position.",
-   "et": "ఆర్టికల్ 81 ప్రకారం రాష్ట్రాల నుంచి 530, కేంద్రపాలిత ప్రాంతాల నుంచి 20, మొత్తం 550 మంది. ఇద్దరు నామినేటెడ్ ఆంగ్లో-ఇండియన్ సభ్యులతో కలిపి ఇది 552గా ఉండేది. ఈ పరిమితిని 850కి పెంచే బిల్లును పార్లమెంటు 2026 డిసెంబరులో ఆమోదించింది; తాజా స్థితిని చూసుకోండి."
+   "e": "Article 81 then allowed 530 members from states and 20 from union territories, 550 in all. It was 552 with two nominated Anglo-Indian members. The 107th Amendment, in force from 12 December 2026, has since raised the limit to 850: 815 from states and 35 from union territories.",
+   "et": "అప్పటి ఆర్టికల్ 81 ప్రకారం రాష్ట్రాల నుంచి 530, కేంద్రపాలిత ప్రాంతాల నుంచి 20, మొత్తం 550 మంది. ఇద్దరు నామినేటెడ్ ఆంగ్లో-ఇండియన్ సభ్యులతో కలిపి ఇది 552గా ఉండేది. 2026 డిసెంబరు 12 నుంచి అమల్లోకి వచ్చిన 107వ సవరణ ఈ పరిమితిని 850కి పెంచింది: రాష్ట్రాల నుంచి 815, కేంద్రపాలిత ప్రాంతాల నుంచి 35."
   },
   "289": {
    "o": [
@@ -2043,6 +2068,24 @@
   "992": {
    "q": "The WHO Constitution, which contains the WHO definition of health, came into force in:",
    "e": "The Constitution was signed in July 1946 and took effect on 7 April 1948, now World Health Day. It defines health as complete physical, mental and social well-being."
+  },
+  "880": {
+   "q": "UNEP was the first UN agency to be headquartered in the:",
+   "e": "It has been based in Nairobi, Kenya, since the 1970s, giving developing countries a stronger place in the UN system. UN-Habitat later set up its headquarters there too."
+  }
+ },
+ "group-2": {
+  "1555": {
+   "q": "Which of these countries produces the most bauxite?",
+   "qt": "ఈ దేశాలలో బాక్సైట్‌ను అత్యధికంగా ఉత్పత్తి చేసేది ఏది?",
+   "e": "Australia leads the countries listed here. Guinea, which is not in the list, has now passed it to become the world's largest producer.",
+   "et": "ఇక్కడ ఇచ్చిన దేశాలలో ఆస్ట్రేలియా ముందుంది. ఈ జాబితాలో లేని గినియా ఇప్పుడు ప్రపంచంలో అతిపెద్ద ఉత్పత్తిదారుగా ఉంది."
+  },
+  "1726": {
+   "q": "In the Class 10 textbook, India is described as the ______ largest producer of rice in the world, after China.",
+   "qt": "10వ తరగతి పాఠ్యపుస్తకం ప్రకారం, చైనా తర్వాత ప్రపంచంలో వరి ఉత్పత్తిలో భారతదేశం ______ స్థానంలో ఉంది.",
+   "e": "India was second to China for decades. Recent government figures put India first, so check the year when a question asks this.",
+   "et": "దశాబ్దాల పాటు భారతదేశం చైనా తర్వాత రెండవ స్థానంలో ఉంది. ఇటీవలి ప్రభుత్వ గణాంకాల ప్రకారం భారతదేశం మొదటి స్థానంలో ఉంది; ప్రశ్నలో ఏ సంవత్సరం అడిగారో చూసుకోండి."
   }
  }
 }
