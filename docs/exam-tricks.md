@@ -62,7 +62,7 @@ Words such as "only" and "never" deserve a second look, but they do not prove a 
 | Feature | How to use it |
 | --- | --- |
 | **Timed test** or **Make a test** | Choose 10, 25, 50, 100 or 150 questions; 30, 45, 60 or 72 seconds each; and a penalty of none, 1/4, 1/3 or 1/2. The penalty starts at *None*, so set it every time. |
-| **Test this part** | Tests one section. Use it on the day you study that section. |
+| **Timed test** inside a topic | Tests one section. Use it on the day you study that section. |
 | Exam-style tests | Constable, SI, Group 2, Group 1 and bank papers have ready-made tests with the right number of questions, time and penalty. |
 | **Easy, Medium, Hard** | On an exam paper, practise one level at a time. Move up when you get about 8 in 10 right. |
 | Mock tests | Field Officer: 100 questions in 90 minutes, with no penalty in the app. RGUKT Mathematics: 30 questions in 45 minutes, 0.33 lost per wrong answer. |
@@ -320,7 +320,7 @@ Each day has four blocks, about 2 to 2.5 hours in all. Cut the number of questio
 
 1. **Recall (15 min):** write yesterday's lists from memory, then **Redo mistakes**.
 2. **GK (45 min):** 40 to 50 questions from the day's topics, with **Practise** and the *Not answered* filter.
-3. **Aptitude (45 min):** learn the shortcut, do 10 questions slowly, then **Test this part** with 25 questions at 45 seconds each.
+3. **Aptitude (45 min):** learn the shortcut, do 10 questions slowly, then that topic's **Timed test** with 25 questions at 45 seconds each.
 4. **Close (15 min):** label the mistakes and save lucky guesses.
 
 | Day | GK or subject block | Aptitude or test block |
