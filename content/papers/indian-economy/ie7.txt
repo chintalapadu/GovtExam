@@ -175,7 +175,7 @@ The Commodities Transaction Tax was reintroduced in Union Budget 2013-14 for non
 The Securities Transaction Tax came into effect on:|1 October 2004|1 April 2008|1 July 2017|1 April 1991|STT is collected by stock exchanges for the Government.
 Short-term capital gains tax on shares since 2008 stands at:|15 per cent|10 per cent|20 per cent|30 per cent|Initially reduced to 10 per cent, later raised to 15 per cent since 2008.
 For shares and mutual funds, a short-term capital gain applies if sold within:|12 months|36 months|24 months|6 months|For other assets the period is 36 months.
-MAT is imposed on zero tax companies at what rate of book profit?|18.5 per cent|10 per cent|25 per cent|30 per cent|MAT was first imposed in 1997-98 under Section 115JB.
+At what rate of book profit was MAT imposed on zero tax companies from 2012 to 2019?|18.5 per cent|10 per cent|25 per cent|30 per cent|The rate was 18.5 per cent of book profit in those years. It was cut to 15 per cent in 2019 and has been reduced again since.
 MAT credit can be carried forward for how many years after the extension?|15 years|5 years|10 years|3 years|The period was increased from 10 to 15 years.
 #Corporate tax and international taxation
 In September 2019, the base corporate tax for existing companies was cut to:|22 per cent|30 per cent|25 per cent|15 per cent|The effective rate fell from 34.61 to 25.17 per cent.
@@ -237,7 +237,7 @@ The IMF advised India in 1990-91 to keep fiscal deficit at about:|4.5 per cent o
 Why are external borrowings preferred over internal ones?|They avoid the crowding out effect and bring foreign currency|They are always interest-free|They increase inflation|They need no repayment|Internal borrowing crowds out private investment.
 Which means of deficit financing is the last resort and causes inflation?|Printing currency|External aid|External borrowings|Internal borrowings|It also creates pressure for upward wage revisions, leading to a vicious cycle.
 Sovereign Green Bonds of three-year tenure raising 20,000 crore from the external market were issued in:|2023-24|2019-20|2015-16|2021-22|The proceeds finance green public infrastructure.
-Which composition of fiscal deficit is considered the best?|Fiscal deficit with a revenue surplus or zero revenue expenditure|Deficit used wholly for revenue expenditure|Deficit used mostly for subsidies|Deficit used for interest payments|Using deficit for capital expenditure is better than for revenue expenditure.
+Which composition of fiscal deficit is considered the best?|Fiscal deficit with a revenue surplus or zero revenue deficit|Deficit used wholly for revenue expenditure|Deficit used mostly for subsidies|Deficit used for interest payments|Using deficit for capital expenditure is better than for revenue expenditure.
 Fiscal policy was first linked to economic performance in theory by:|J. M. Keynes|Adam Smith|Milton Friedman|Alfred Marshall|Keynes developed the first theory linking fiscal policy and economic performance.
 Government transfer payments are:|Income support to the poor, unemployed and elderly|Purchase of foodgrains|Salaries to employees|Construction of roads|They differ from expenditure on goods and services.
 In which phase did India's deficits appear as Budgetary Deficits with no concept of deficit financing?|First phase 1947-70|Second phase 1970-91|Third phase after 1991|Fourth phase after 2003|The first phase also saw bank nationalisation and large PSUs.

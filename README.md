@@ -1,33 +1,45 @@
 # Govt Exam Practice
 
-A React app for students preparing for government exams. It has 29,325 questions in 12 papers. Four papers are in English and Telugu.
-
-| Paper | Questions |
-| --- | --- |
-| Group 2 (English and Telugu) | 6,909 |
-| History & Geography GK | 5,072 |
-| Parmar GK | 4,094 |
-| UGC NET History, Paper II | 1,500 |
-| Science & Technology | 1,059 |
-| Polity, Society, S&T (English and Telugu) | 792 |
-| Field Officer (Level 4), 5 mock tests | 500 |
-| RGUKT Mathematics, 20 mock tests | 600 |
-| A.P. Economy, Telugu notes (English and Telugu) | 383 |
-| Indian Economy, 31 sections | 4,058 |
-| Social Studies Teaching Methods, B.Ed. (English and Telugu) | 1,020 |
-| Aptitude & Reasoning, 27 topics | 3,338 |
+A React app for students preparing for government exams: aptitude papers for each exam, general studies,
+mock tests and teaching papers. Some papers are in English and Telugu. The home page shows every paper
+with its number of questions.
 
 ## What students can do
 
-- Open a paper, pick a topic and tap an option to see the answer.
+- Search for a topic, or open a paper and pick one, then tap an option to see the answer.
+- Practise easy, medium or hard questions.
+- Filter questions by topic, level, words, not answered, mistakes or saved.
 - Take timed tests, with or without minus marking.
-- Take the five 90-minute Field Officer mock tests or the twenty 45-minute RGUKT Mathematics mock tests.
+- Take ready-made tests in the style of each exam, and full mock tests.
 - Redo mistakes, save questions and see progress.
-- Switch between English, Telugu or both, dark theme and larger text.
+- Switch between English, Telugu or both.
+- Choose light or dark mode, one of six colour themes and one of four text sizes.
 
 Progress is saved in the browser. There is no login and no server.
 
 Study tips, shortcuts and a 30-day plan are in [docs/exam-tricks.md](docs/exam-tricks.md).
+Each exam's pattern, level and sources are in [docs/exam-patterns.md](docs/exam-patterns.md).
+
+## Levels and exam papers
+
+Aptitude questions have a level, `d`: 1 easy, 2 medium, 3 hard. A paper with one level has `level` in
+`src/manifest.json`. A paper that mixes levels has an `exam` field:
+
+- `order`: place on the home page, easiest exam first. `overall`: difficulty in words. `pattern`: the text about the exam.
+- `tests`: ready-made tests, each with `name`, `count`, `minutes`, `negative` (marks lost for a wrong answer) and
+  `mix`, the shares of easy, medium and hard questions.
+
+Its sections have `levels`, the number of easy, medium and hard questions. The importer writes all of this from the
+paper list at the end of `scripts/import-content.mjs`. `drawQuestions` in `src/lib/tests.js` picks the test questions.
+
+## Themes
+
+Colours are in `src/themes.css`: one light and one dark block for each theme, all with the same names.
+To add a theme, add its two blocks there and its name in `src/lib/look.js`. Keep text contrast at 4.5:1 or more.
+A small script in `index.html` sets the saved look before the first paint.
+
+The groups on the home page, and the short line under each paper, are in `src/lib/groups.js`.
+Papers with an `exam` field always come first. Any other paper that is not listed there shows under "More papers".
 
 ## Run it
 
@@ -49,13 +61,20 @@ The finished site is in `dist`. Any static web host can serve it.
 
 ## Update the questions
 
-Put the new HTML files in one folder, with the same file names, then run:
+Papers from HTML files: put the new files in one folder, with the same file names.
+Papers written from notes: edit `content/papers/<paper>/*.txt`. The line format is described in
+`scripts/import-content.mjs`. In both cases, then run:
 
 ```
-npm run import-content -- "path/to/that/folder"
+npm run import-content -- "path/to/the/html/folder"
 ```
 
 This rebuilds `public/data` and `src/manifest.json`.
+
+Two folders change questions that come from the HTML files, by question id:
+
+- `content/explanations/<paper>.json`: explanations for papers whose source has none.
+- `content/corrections/corrections.json`: fixed wording, options or answers. These win over everything else.
 
 ## Replacement questions for Group 2
 

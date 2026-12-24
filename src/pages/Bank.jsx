@@ -3,7 +3,8 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Crumb, NoPaper, RowLink, RowText, Search } from '../components/Bits.jsx'
 import Icon from '../components/Icon.jsx'
 import useStartTest from '../components/useStartTest.jsx'
-import { findBank, num, plural } from '../lib/content.js'
+import { findBank, LEVELS, levelCounts, num, plural } from '../lib/content.js'
+import { penalty } from '../lib/tests.js'
 import { bankTally, countSaved, percent, tally, useStore } from '../lib/store.js'
 
 export default function Bank() {
@@ -58,10 +59,11 @@ function TopicPaper({ bank }) {
         {(practise) => (
           <>
             <Link className="btn" to={practise}>Practise</Link>
-            <Link className="btn ghost" to={`/paper/${bank.id}/new-test`}>Timed test</Link>
+            <Link className="btn ghost" to={`/paper/${bank.id}/new-test`}>{bank.exam ? 'Make a test' : 'Timed test'}</Link>
           </>
         )}
       </Head>
+      {bank.exam && <Exam bank={bank} />}
       <section>
         <h2 className="h-sec">{bank.sectionLabel}</h2>
         {bank.sections.length > 8 && <Search label={`Find in ${bank.sections.length} ${bank.sectionLabel.toLowerCase()}`} value={text} onChange={setText} />}
@@ -85,6 +87,65 @@ function TopicPaper({ bank }) {
       </section>
     </>
   )
+}
+
+/** About the exam, its ready-made tests, and practice by level. */
+function Exam({ bank }) {
+  const { overall, pattern, tests } = bank.exam
+  const run = useReadyTest(bank, 'exam')
+  const counts = levelCounts(bank)
+  return (
+    <>
+      <p className="about"><b>About this exam</b> {pattern} <span className="about-level">Level: {overall}.</span></p>
+      <section>
+        <h2 className="h-sec">Like the real exam</h2>
+        {run.notice}
+        <ul className="rows">
+          {tests.map((t) => {
+            const { best, verb } = run.of(t.name)
+            const count = Math.min(t.count, bank.count)
+            return (
+              <li key={t.name} className="mock">
+                <RowText title={t.name} sub={`${count} questions · ${t.minutes} minutes · ${penalty(t.negative)}`} />
+                <span className="mock-go">
+                  {best >= 0 && <span className="n">Best {best}/{count}</span>}
+                  <button className="btn small ghost" disabled={run.busy} aria-label={`${verb} ${t.name}`}
+                    onClick={() => run.go(t.name, { sectionIds: bank.sections.map((s) => s.id), count, minutes: t.minutes, negative: t.negative, mix: t.mix })}>
+                    {verb}
+                  </button>
+                </span>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+      <section>
+        <h2 className="h-sec">Practise by level</h2>
+        <div className="levels">
+          {LEVELS.map((name, i) => counts[i] > 0 && (
+            <Link key={name} className="btn ghost" to={`/paper/${bank.id}/practice?level=${i + 1}`}>{name} <span className="n">{num(counts[i])}</span></Link>
+          ))}
+        </div>
+      </section>
+    </>
+  )
+}
+
+/** Tests with a fixed name: mock tests (kind 'mock') and exam-style tests (kind 'exam'). */
+function useReadyTest(bank, kind) {
+  const navigate = useNavigate()
+  const active = useStore((s) => s.active)
+  const tests = useStore((s) => s.tests)
+  const { start, busy, notice } = useStartTest()
+  const of = (key) => {
+    const isOpen = active?.bank === bank.id && active[kind] === key
+    const best = tests.filter((x) => x[kind] === key && x.bank === bank.id).reduce((m, x) => Math.max(m, x.right), -1)
+    return { isOpen, best, verb: isOpen ? 'Resume' : best >= 0 ? 'Retake' : 'Start' }
+  }
+  const go = (key, options, name = key) => (of(key).isOpen
+    ? navigate('/test')
+    : start({ bank, title: `${bank.title}: ${name}`, [kind]: key, ...options }))
+  return { of, go, busy, notice }
 }
 
 function Topics({ bank, section, find }) {
@@ -116,21 +177,10 @@ function Topics({ bank, section, find }) {
 }
 
 function MockPaper({ bank }) {
-  const navigate = useNavigate()
-  const active = useStore((s) => s.active)
-  const tests = useStore((s) => s.tests)
-  const { start, busy, notice } = useStartTest()
   const { minutes, negative = 0 } = bank.mock
-
-  const rows = bank.sections.map((s) => ({
-    s,
-    best: tests.filter((x) => x.mock === s.id && x.bank === bank.id).reduce((m, x) => Math.max(m, x.right), -1),
-    isOpen: active?.bank === bank.id && active.mock === s.id,
-  }))
-  const run = ({ s, isOpen }) => (isOpen
-    ? navigate('/test')
-    : start({ bank, sectionIds: [s.id], minutes, negative, title: `${bank.title}: ${s.name}`, mock: s.id }))
-  const verb = (r) => (r.isOpen ? 'Resume' : r.best >= 0 ? 'Retake' : 'Start')
+  const { of, go, busy, notice } = useReadyTest(bank, 'mock')
+  const rows = bank.sections.map((s) => ({ s, ...of(s.id) }))
+  const run = ({ s }) => go(s.id, { sectionIds: [s.id], minutes, negative }, s.name)
   // The one main button: the open test, else the first one not taken, else the first.
   const next = rows.find((r) => r.isOpen) || rows.find((r) => r.best < 0) || rows[0]
 
@@ -139,7 +189,7 @@ function MockPaper({ bank }) {
       <Head bank={bank}>
         {(practise) => (
           <>
-            <button className="btn" disabled={busy} onClick={() => run(next)}>{verb(next)} {next.s.name}</button>
+            <button className="btn" disabled={busy} onClick={() => run(next)}>{next.verb} {next.s.name}</button>
             <Link className="btn ghost" to={practise}>Practise</Link>
           </>
         )}
@@ -149,7 +199,7 @@ function MockPaper({ bank }) {
         <div className="sec-head">
           <h2 className="h-sec">{bank.sectionLabel}</h2>
           <p className="facts">
-            {bank.sections[0].count} questions · {minutes} minutes{negative > 0 && ` · −${negative} per wrong answer`}
+            {bank.sections[0].count} questions · {minutes} minutes{negative > 0 && ` · ${penalty(negative)}`}
           </p>
         </div>
         <ul className="rows">
@@ -159,7 +209,7 @@ function MockPaper({ bank }) {
               {r.best >= 0 && <span className="n">Best {r.best}/{r.s.count}</span>}
               <span className="mock-go">
                 <Link className="link" to={`/paper/${bank.id}/practice?s=${r.s.id}`} aria-label={`Practise ${r.s.name}`}>Practise</Link>
-                <button className="btn small ghost" disabled={busy} aria-label={`${verb(r)} ${r.s.name}`} onClick={() => run(r)}>{verb(r)}</button>
+                <button className="btn small ghost" disabled={busy} aria-label={`${r.verb} ${r.s.name}`} onClick={() => run(r)}>{r.verb}</button>
               </span>
             </li>
           ))}

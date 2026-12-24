@@ -1,8 +1,10 @@
 import { lazy, Suspense } from 'react'
 import Icon from './Icon.jsx'
+import { LEVELS } from '../lib/content.js'
 
 // The formula library is large, so only papers with formulas load it.
-const MathText = lazy(() => import('./MathText.jsx'))
+// If it cannot load, for example just after an update, show the plain text.
+const MathText = lazy(() => import('./MathText.jsx').catch(() => ({ default: ({ text }) => text })))
 
 export const LETTERS = ['A', 'B', 'C', 'D']
 
@@ -20,16 +22,36 @@ function Text({ en, te, lang, math }) {
   ))
 }
 
+// A long set of clues or data, then the question itself in the last sentence.
+const LONG = /^([\s\S]{90,}[.:;\n])\s+((?:[A-Z]|\p{Script=Telugu})[^.\n]{10,}\?)$/u
+
+// Numbered clues, such as ". (2) ", start on a new line.
+const inLines = (clues) => clues.replace(/([.:;])\s+(?=\((\d|[a-e])\)\s)/g, '$1\n')
+
+/** Question text. In a long one the clues are plain and only the question at the end is bold. */
+function Ask({ q, lang }) {
+  if (q.m) return <Text en={q.q} math />
+  return texts(q.q, q.qt, lang).map((t) => {
+    const [, clues, ask] = t.text.match(LONG) || []
+    return (
+      <span key={t.lang} className={`t t-${t.lang}`} lang={t.lang}>
+        {ask ? <><span className="clues">{inLines(clues)}</span><span className="ask">{ask}</span></> : t.text}
+      </span>
+    )
+  })
+}
+
 /**
  * One question with its options.
- * reveal: show the right answer. chosen: option index the student picked.
+ * level: show how hard it is, when known. reveal: show the right answer. chosen: option index the student picked.
  */
-export default function Question({ q, label, meta, lang, chosen, reveal, onChoose, saved, onSave, children }) {
+export default function Question({ q, label, meta, lang, chosen, reveal, level = true, onChoose, saved, onSave, children }) {
   return (
     <article className="q">
       <div className="q-head">
         <span className="q-no">{label}</span>
         <span className="q-meta">{meta}</span>
+        {level && q.d && <span className="level">{LEVELS[q.d - 1]}</span>}
         {onSave && (
           <button className="icon-btn" aria-pressed={!!saved} aria-label={saved ? 'Remove from saved' : 'Save question'}
             title={saved ? 'Remove from saved' : 'Save question'} onClick={onSave}>
@@ -37,7 +59,7 @@ export default function Question({ q, label, meta, lang, chosen, reveal, onChoos
           </button>
         )}
       </div>
-      <div className="q-text"><Text en={q.q} te={q.qt} lang={lang} math={q.m} /></div>
+      <div className="q-text"><Ask q={q} lang={lang} /></div>
       <ul className="opts">
         {q.o.map((o, i) => {
           const right = reveal && i === q.a

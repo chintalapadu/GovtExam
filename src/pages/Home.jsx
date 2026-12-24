@@ -9,7 +9,7 @@ const groups = groupPapers(banks)
 // Everything the search looks through: papers, their sections and their topics.
 const entry = (to, title, sub, count, te = '') => ({ to, title, sub, count, hay: `${title} ${te}`.toLowerCase() })
 const index = [
-  ...banks.map((b) => entry(`/paper/${b.id}`, b.title, 'Paper', b.count)),
+  ...groups.flatMap((g) => g.papers.map(({ bank: b, line }) => entry(`/paper/${b.id}`, b.title, line ? `Paper · ${line}` : 'Paper', b.count))),
   ...banks.filter((b) => !b.mock).flatMap((b) => b.sections.flatMap((s) => {
     const to = `/paper/${b.id}/practice?s=${s.id}`
     return [
@@ -76,9 +76,9 @@ function Papers() {
         <section key={title}>
           <h2 className="h-sec">{title}</h2>
           <ul className="rows">
-            {papers.map(({ bank, line }) => (
+            {papers.map(({ bank, line, level }) => (
               <li key={bank.id}>
-                <RowLink to={`/paper/${bank.id}`} title={bank.title} sub={line} end={num(bank.count)}
+                <RowLink to={`/paper/${bank.id}`} title={bank.title} sub={[line, level].filter(Boolean).join(' · ')} end={num(bank.count)}
                   done={bankTally(answers[bank.id]).done} total={bank.count} />
               </li>
             ))}
